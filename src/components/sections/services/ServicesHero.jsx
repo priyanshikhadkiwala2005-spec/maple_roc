@@ -1,101 +1,172 @@
-import { ArrowRight, ArrowUpRight, CheckCircle2 } from 'lucide-react';
+import { ArrowRight, ArrowUpRight } from 'lucide-react';
+import CountUp from '../../common/CountUp';
+
+const disciplines = [
+  {
+    id: '01',
+    tag: 'FURNITURE',
+    title: 'Integrated Furniture',
+    desc: 'Office, home, hospital, laboratory and institutional furniture from leading brands — ready made or customized.',
+    src: '/images/hd/image-10-office-cabin.jpg',
+    href: '#disciplines-grid',
+  },
+  {
+    id: '02',
+    tag: 'INTERIORS',
+    title: 'Interiors',
+    desc: 'Office spaces, retail environments and hospitality venues designed for productivity, brand identity and customer experience.',
+    src: '/images/hd/image-18-clinic-lobby-reception.jpg',
+    href: '#disciplines-grid',
+  },
+  {
+    id: '03',
+    tag: 'ARCHITECTURE',
+    title: 'Architecture',
+    desc: 'Residential, commercial and institutional architecture, delivered with our associate firm Amaltas Design Works.',
+    src: '/images/hd/image-3-conference-hall.jpg',
+    href: '#disciplines-grid',
+  },
+  {
+    id: '04',
+    tag: 'TURNKEY',
+    title: 'Turnkey Solutions',
+    desc: 'End-to-end execution covering civil, electrical, fire safety, false ceiling, custom furniture and AV integration.',
+    src: '/images/hd/image-2-pantry-breakout.jpg',
+    href: '#disciplines-grid',
+  },
+];
+
+const stats = [
+  { v: '25+', l: 'Years Execution Heritage', sub: 'Serving customers across India since 2000' },
+  { v: '4', l: 'Core Disciplines', sub: 'Furniture, interiors, architecture & turnkey' },
+  { v: '3', l: 'Associate Brands', sub: 'Haworth, Geeken & Spacewood Office Solutions' },
+  { v: '7', l: 'Turnkey Expertise Areas', sub: 'Civil, electrical, fire safety, AV & more' },
+];
 
 export default function ServicesHero() {
   return (
-    <section className="relative pt-6 sm:pt-10 pb-10 sm:pb-16 overflow-hidden">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
-          
-          {/* Left Column: Heading & Description */}
-          <div className="lg:col-span-7 flex flex-col justify-center">
-            
-            {/* Top Pill Badge */}
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#EAF3EE] border border-[#D1E5D9] text-[#2F6146] text-[11px] sm:text-xs font-semibold tracking-wider uppercase mb-5 w-fit">
-              <span className="w-1.5 h-1.5 rounded-full bg-[#2F6146]"></span>
-              <span>Turnkey Commercial Interior Solutions</span>
-            </div>
+    <section className="relative overflow-hidden bg-[#F4F8F5] pt-28 pb-16 sm:pt-36 sm:pb-20">
+      {/* Subtle ambient lighting */}
+      <div
+        className="pointer-events-none absolute -top-40 right-0 h-[500px] w-[500px] rounded-full opacity-40 blur-3xl"
+        style={{ background: 'radial-gradient(circle, rgba(52,211,153,0.2) 0%, rgba(13,59,46,0) 70%)' }}
+      />
 
-            {/* Main Headline */}
-            <h1 className="font-serif text-3xl sm:text-4xl lg:text-[46px] xl:text-[52px] font-normal tracking-tight text-[#132A1C] leading-[1.15] mb-5">
-              Comprehensive spatial execution from{' '}
-              <span className="italic text-[#2F6146]">concept through handover.</span>
-            </h1>
-
-            {/* Paragraph Subtitle */}
-            <p className="text-stone-600 text-sm sm:text-base leading-relaxed mb-7 max-w-2xl">
-              At MapleRoc, we unify full-lifecycle design-build expertise under one roof: workplace strategy, bespoke joinery, MEP engineering, and on-site delivery without vendor handoffs. We take total single-contract accountability for design integrity, schedules, and transparent budgets.
-            </p>
-
-            {/* Action Buttons */}
-            <div className="flex flex-wrap items-center gap-3.5 mb-8">
-              <a
-                href="#disciplines-grid"
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#1F3D2B] hover:bg-[#142A1D] text-white text-xs sm:text-sm font-medium transition-colors shadow-xs"
-              >
-                <span>Explore Our Discipline Matrix</span>
-                <ArrowRight className="w-4 h-4" />
-              </a>
-
-              <a
-                href="#contact"
-                className="inline-flex items-center gap-2 px-5 py-3 rounded-full border border-stone-300 hover:border-stone-400 bg-white text-stone-800 text-xs sm:text-sm font-medium transition-colors shadow-xs"
-              >
-                <span>Download Brochure</span>
-                <ArrowUpRight className="w-4 h-4 text-stone-500" />
-              </a>
-            </div>
-
-            {/* 3 Indicators */}
-            <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-5 border-t border-stone-200/80">
-              <div className="flex items-center gap-2 text-xs sm:text-[13px] font-medium text-stone-700">
-                <CheckCircle2 className="w-4 h-4 text-[#2F6146] shrink-0" />
-                <span>25+ Years Experience</span>
-              </div>
-              <div className="flex items-center gap-2 text-xs sm:text-[13px] font-medium text-stone-700">
-                <CheckCircle2 className="w-4 h-4 text-[#2F6146] shrink-0" />
-                <span>Single Point Accountability</span>
-              </div>
-              <div className="flex items-center gap-2 text-xs sm:text-[13px] font-medium text-stone-700">
-                <CheckCircle2 className="w-4 h-4 text-[#2F6146] shrink-0" />
-                <span>Fixed Price & Handover</span>
-              </div>
-            </div>
-
+      <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        {/* Header: Headline & Paragraph in ONE single line on desktop */}
+        <div className="mb-12 sm:mb-16">
+          <div className="inline-flex items-center gap-2 rounded-full border border-emerald-800/20 bg-emerald-900/10 px-3.5 py-1 text-[11px] font-semibold uppercase tracking-wider text-emerald-800 mb-2">
+            <span className="h-1.5 w-1.5 rounded-full bg-emerald-600 animate-pulse" />
+            What We Do · Turnkey Capabilities
           </div>
 
-          {/* Right Column: Hero Visual Card */}
-          <div className="lg:col-span-5">
-            <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden shadow-xl border border-stone-200/80 bg-stone-100 aspect-4/3 sm:aspect-5/4 lg:aspect-4/3">
-              <img
-                src="/images/image-27-office-reception-fitout.jpg"
-                alt="MapleRoc Commercial Fitout and Joinery Execution"
-                className="w-full h-full object-cover"
-                loading="eager"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-stone-900/40 via-transparent to-transparent pointer-events-none" />
+          <h1 className="mt-2 font-serif text-2xl sm:text-3xl md:text-4xl lg:text-[34px] xl:text-[40px] 2xl:text-[44px] font-medium tracking-tight text-[#0D3B2E] leading-tight lg:leading-none whitespace-normal lg-force-nowrap">
+            Spatial execution from{' '}
+            <span className="italic text-emerald-700">
+              concept to handover.
+            </span>
+          </h1>
 
-              {/* Floating Pill Badge */}
-              <div className="absolute bottom-4 left-4 right-4 sm:bottom-6 sm:left-6 sm:right-6 bg-white/95 backdrop-blur-md rounded-2xl p-4 border border-white/80 shadow-lg flex items-center justify-between gap-3">
-                <div className="flex items-center gap-2.5">
-                  <span className="w-2.5 h-2.5 rounded-full bg-emerald-500 shrink-0"></span>
-                  <p className="text-xs sm:text-[13px] font-semibold text-stone-900 leading-tight">
-                    Single-point accountability from survey to turnkey delivery
+          <p className="mt-3.5 text-sm sm:text-base lg:text-[15px] xl:text-[16px] 2xl:text-[17px] leading-relaxed text-stone-600 whitespace-normal lg-force-nowrap">
+            Integrated furniture, interiors, architecture and turnkey solutions — one partner, every solution.
+          </p>
+
+          <div className="mt-7 flex flex-wrap items-center gap-3.5">
+            <a
+              href="#disciplines-grid"
+              className="group inline-flex items-center gap-2.5 rounded-full bg-[#0D3B2E] px-7 py-3.5 text-sm font-semibold text-white shadow-md transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#08281E] hover:shadow-xl"
+            >
+              <span>Explore All Disciplines</span>
+              <ArrowRight className="h-4 w-4 text-emerald-300 transition-transform group-hover:translate-x-1" />
+            </a>
+            <a
+              href="#contact"
+              className="inline-flex items-center gap-2.5 rounded-full border border-[#0D3B2E]/25 bg-white/90 px-7 py-3.5 text-sm font-semibold text-[#0D3B2E] backdrop-blur-sm transition-all duration-300 hover:-translate-y-0.5 hover:border-emerald-600 hover:bg-white hover:shadow-md"
+            >
+              <span>Request Space Feasibility</span>
+              <ArrowUpRight className="h-4 w-4 text-emerald-700" />
+            </a>
+          </div>
+        </div>
+
+        {/* 4 Clean, Simple, Uncluttered Architectural Cards - Photo on top, clean text below, ZERO messy overlays */}
+        <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4 sm:gap-6">
+          {disciplines.map((d) => (
+            <a
+              key={d.id}
+              href={d.href}
+              className="group flex flex-col overflow-hidden rounded-2xl sm:rounded-3xl border border-stone-200/90 bg-white shadow-sm transition-all duration-400 hover:-translate-y-1.5 hover:border-emerald-400/60 hover:shadow-xl cursor-pointer"
+            >
+              {/* Photo Box - Clean, no text covering the photo */}
+              <div className="relative aspect-[16/11] w-full overflow-hidden bg-stone-100">
+                <img
+                  src={d.src}
+                  alt={d.title}
+                  loading="lazy"
+                  className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
+                />
+                <span className="absolute left-3 top-3 flex h-7 w-7 items-center justify-center rounded-full bg-white/95 font-serif text-xs font-bold text-[#0D3B2E] shadow-sm">
+                  {d.id}
+                </span>
+                <span className="rounded-full border border-white/20 bg-black/50 px-2.5 py-0.5 text-[9px] font-bold uppercase tracking-widest text-emerald-200 backdrop-blur-md absolute right-3 top-3">
+                  {d.tag}
+                </span>
+              </div>
+
+              {/* Clean White Content Area - Zero clutter, pure readability */}
+              <div className="flex flex-1 flex-col justify-between p-5">
+                <div>
+                  <h3 className="font-serif text-lg font-semibold text-[#0D3B2E] group-hover:text-emerald-700 transition-colors leading-snug">
+                    {d.title}
+                  </h3>
+                  <p className="mt-2 text-xs leading-relaxed text-stone-500 line-clamp-2">
+                    {d.desc}
                   </p>
                 </div>
-                <a
-                  href="#contact"
-                  className="w-8 h-8 rounded-full bg-[#1F3D2B] hover:bg-[#142A1D] text-white flex items-center justify-center shrink-0 transition-colors shadow-xs"
-                  aria-label="Inquire now"
-                >
-                  <ArrowUpRight className="w-4 h-4" />
-                </a>
+
+                <div className="mt-4 flex items-center justify-between border-t border-stone-100 pt-3 text-xs font-semibold text-emerald-800">
+                  <span className="group-hover:text-emerald-600 transition-colors">Explore capability</span>
+                  <ArrowUpRight className="h-4 w-4 text-emerald-700 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                </div>
               </div>
-            </div>
+            </a>
+          ))}
+        </div>
+
+        {/* 4 Bottom Metrics - Dedicated Luxury Container Box */}
+        <div className="mt-14 sm:mt-16 relative isolate overflow-hidden rounded-2xl sm:rounded-3xl bg-gradient-to-br from-[#0D3B2E] via-[#083327] to-[#041D16] text-white p-7 sm:p-9 lg:p-10 shadow-2xl border border-emerald-500/25">
+          {/* Subtle Ambient Glow */}
+          <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10 overflow-hidden">
+            <div className="absolute -right-16 -top-16 h-64 w-64 rounded-full bg-emerald-400/15 blur-3xl" />
+            <div className="absolute -left-16 -bottom-16 h-64 w-64 rounded-full bg-emerald-950/60 blur-3xl" />
           </div>
 
+          <div className="grid grid-cols-2 gap-6 sm:gap-0 lg:grid-cols-4 sm:divide-x divide-white/15">
+            {stats.map((s, idx) => (
+              <div
+                key={s.l}
+                className={`group flex flex-col justify-center ${
+                  idx === 0
+                    ? 'sm:pr-6 lg:pr-8'
+                    : idx === stats.length - 1
+                    ? 'pt-6 sm:pt-0 sm:pl-6 lg:pl-8'
+                    : 'pt-6 sm:pt-0 sm:px-6 lg:px-8'
+                }`}
+              >
+                <div className="font-serif text-3xl sm:text-4xl lg:text-5xl font-semibold text-gold tracking-tight transition-transform duration-300 group-hover:scale-105">
+                  <CountUp value={s.v} />
+                </div>
+                <div className="mt-2 text-xs sm:text-sm font-semibold uppercase tracking-wider text-emerald-100">
+                  {s.l}
+                </div>
+                <div className="mt-0.5 text-[11px] text-emerald-200/65 font-medium leading-tight">
+                  {s.sub}
+                </div>
+              </div>
+            ))}
+          </div>
         </div>
       </div>
     </section>
   );
 }
-

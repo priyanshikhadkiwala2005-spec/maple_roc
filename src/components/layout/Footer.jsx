@@ -1,4 +1,5 @@
 import { navLinks } from '../../data/siteData';
+import ClientLogoWall from './ClientLogoWall';
 import { ArrowUp, Phone, MapPin } from 'lucide-react';
 
 export default function Footer({ onNavigate }) {
@@ -43,6 +44,8 @@ export default function Footer({ onNavigate }) {
   };
 
   return (
+    <>
+    <ClientLogoWall />
     <footer className="bg-[#051C14] text-stone-300 border-t border-emerald-950">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 sm:pt-16 pb-10 sm:pb-12">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-8 lg:gap-8">
@@ -62,17 +65,17 @@ export default function Footer({ onNavigate }) {
                   MapleRoc
                 </span>
                 <span className="text-[9px] sm:text-[10px] uppercase tracking-widest font-semibold text-emerald-400">
-                  Commercial Interiors
+                  Furniture · Interiors · Architecture
                 </span>
               </div>
             </div>
 
             <p className="text-xs sm:text-sm text-stone-400 leading-relaxed max-w-sm">
-              Integrated turnkey commercial interior solutions. From strategic workplace programming to precision architectural manufacturing and on-site delivery.
+              One partner. Every solution. From concept to completion — fully integrated furniture, interiors, architecture and turnkey solutions since 2000 (formerly Shaleen Decor).
             </p>
 
             <div className="text-xs text-emerald-400/80 font-medium">
-              ISO 9001:2015 & ISO 14001 Certified Practice
+              Associate Brands: Haworth · Geeken · Spacewood (SOS)
             </div>
           </div>
 
@@ -104,27 +107,27 @@ export default function Footer({ onNavigate }) {
             <ul className="space-y-2 text-xs sm:text-sm text-stone-400">
               <li>
                 <a href="#disciplines" className="hover:text-emerald-400 transition-colors">
-                  Workplace Strategy
+                  Integrated Furniture
                 </a>
               </li>
               <li>
                 <a href="#disciplines" className="hover:text-emerald-400 transition-colors">
-                  Commercial Architecture
+                  Interiors
                 </a>
               </li>
               <li>
                 <a href="#disciplines" className="hover:text-emerald-400 transition-colors">
-                  Turnkey Contracting & PMC
+                  Architecture
                 </a>
               </li>
               <li>
                 <a href="#disciplines" className="hover:text-emerald-400 transition-colors">
-                  Bespoke Joinery & Workstations
+                  Turnkey Solutions
                 </a>
               </li>
               <li>
                 <a href="#disciplines" className="hover:text-emerald-400 transition-colors">
-                  Acoustic Design & AV Integration
+                  Civil, Electrical & AV Integration
                 </a>
               </li>
             </ul>
@@ -156,7 +159,7 @@ export default function Footer({ onNavigate }) {
         {/* Bottom Bar */}
         <div className="mt-10 sm:mt-12 pt-6 sm:pt-8 border-t border-emerald-950/80 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-stone-400 text-center sm:text-left">
           <div>
-            © 2026 MapleRoc Commercial Interiors. All rights reserved.
+            © 2026 MapleRoc. All rights reserved.
           </div>
 
           <div className="flex items-center gap-4 sm:gap-6">
@@ -175,5 +178,6 @@ export default function Footer({ onNavigate }) {
         </div>
       </div>
     </footer>
+    </>
   );
 }

@@ -1,5 +1,6 @@
 import { useState } from 'react';
-import { Mail, Check } from 'lucide-react';
+import { Mail, Check, ShieldCheck } from 'lucide-react';
+import Reveal from '../../common/Reveal';
 
 export default function NewsletterSection() {
   const [email, setEmail] = useState('');
@@ -14,57 +15,63 @@ export default function NewsletterSection() {
   };
 
   return (
-    <section id="newsletter" className="py-10 sm:py-14">
+    <section id="newsletter" className="py-16 sm:py-20 bg-[#FAFCF9]">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="bg-[#F7FAF8] rounded-2xl sm:rounded-3xl border border-[#DCE8E0] p-8 sm:p-12 text-center shadow-xs">
-          
+        <Reveal
+          direction="zoom"
+          className="relative overflow-hidden bg-white rounded-3xl border border-stone-200/90 p-8 sm:p-12 lg:p-16 text-center shadow-lg"
+        >
+          {/* Subtle ambient lighting */}
+          <div aria-hidden="true" className="pointer-events-none absolute -top-24 left-1/2 -translate-x-1/2 h-64 w-64 rounded-full bg-emerald-400/10 blur-3xl" />
+
           {/* Top Icon */}
-          <div className="w-12 h-12 rounded-2xl bg-[#EAF3EE] text-[#2F6146] flex items-center justify-center mx-auto mb-5 shadow-xs">
-            <Mail className="w-6 h-6 text-[#2F6146]" />
+          <div className="w-14 h-14 rounded-2xl bg-emerald-50 border border-emerald-100 text-emerald-800 flex items-center justify-center mx-auto mb-6 shadow-xs">
+            <Mail className="w-6 h-6 text-emerald-700" />
           </div>
 
           {/* Heading */}
-          <h3 className="font-serif text-2xl sm:text-3xl text-[#1F3D2B] font-normal tracking-tight mb-3">
-            Receive MapleRoc&apos;s Quarterly Spatial Engineering Dossier
+          <h3 className="font-serif text-2xl sm:text-3xl lg:text-4xl text-[#0D3B2E] font-medium tracking-tight mb-3">
+            Receive MapleRoc&apos;s Quarterly{' '}
+            <span className="italic text-emerald-700">Spatial Engineering Dossier</span>
           </h3>
 
           {/* Subtitle */}
           <p className="text-stone-600 text-xs sm:text-sm leading-relaxed max-w-xl mx-auto mb-8">
-            Join 1,200+ facility directors, corporate real estate heads, and principal architects who receive our quarterly research compendium directly in their inbox. No spam, purely peer-reviewed spatial insights.
+            Receive MapleRoc&apos;s quarterly insights on furniture, interiors, architecture and turnkey execution directly in your inbox.
           </p>
 
           {/* Form */}
           {subscribed ? (
-            <div className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-emerald-100 text-[#1F3D2B] text-xs sm:text-sm font-semibold">
+            <div className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-emerald-50 border border-emerald-200 text-[#0D3B2E] text-xs sm:text-sm font-semibold shadow-xs">
               <Check className="w-4 h-4 text-emerald-600" />
               <span>Thank you! You are subscribed to our quarterly research dossier.</span>
             </div>
           ) : (
-            <form onSubmit={handleSubmit} className="flex flex-col sm:flex-row items-center justify-center gap-3 max-w-md mx-auto mb-4">
+            <form onSubmit={handleSubmit} className="flex flex-col sm:flex-row items-center justify-center gap-3 max-w-md mx-auto mb-5">
               <input
                 type="email"
                 required
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 placeholder="Enter your corporate email address..."
-                className="w-full sm:flex-1 px-5 py-3 rounded-full bg-white border border-stone-300 text-stone-900 placeholder:text-stone-400 text-xs sm:text-sm focus:outline-none focus:border-[#2F6146] shadow-xs"
+                className="w-full sm:flex-1 px-5 py-3.5 rounded-full bg-stone-50 border border-stone-300 text-stone-900 placeholder:text-stone-400 text-xs sm:text-sm focus:outline-none focus:border-emerald-600 focus:bg-white shadow-xs transition-colors"
               />
               <button
                 type="submit"
-                className="w-full sm:w-auto px-6 py-3 rounded-full bg-[#1F3D2B] hover:bg-[#142A1D] text-white text-xs sm:text-sm font-medium transition-colors shadow-xs cursor-pointer whitespace-nowrap"
+                className="w-full sm:w-auto px-7 py-3.5 rounded-full bg-[#0D3B2E] hover:bg-[#08281E] text-white text-xs sm:text-sm font-semibold transition-all shadow-md hover:shadow-lg cursor-pointer whitespace-nowrap"
               >
                 Subscribe to Dossier
               </button>
             </form>
           )}
 
-          <p className="text-[11px] text-stone-400">
-            Strict confidentiality guaranteed. We never share your corporate contact information.
-          </p>
+          <div className="flex items-center justify-center gap-2 text-[11px] text-stone-400">
+            <ShieldCheck className="w-3.5 h-3.5 text-emerald-600" />
+            <span>Strict confidentiality guaranteed. We never share your corporate email.</span>
+          </div>
 
-        </div>
+        </Reveal>
       </div>
     </section>
   );
 }
-

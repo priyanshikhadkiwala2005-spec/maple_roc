@@ -23,7 +23,7 @@ export default function ServicesCtaBanner() {
 
             {/* Description */}
             <p className="text-stone-300 text-sm sm:text-base leading-relaxed mb-8 max-w-2xl">
-              From initial workplace audit to turnkey handover, speak directly with our senior interior consultants. Schedule a site walk or download our spatial capability brochure.
+              From the first site survey to the final handover, speak directly with our team. Whether you are planning a new office, renovating an existing facility, or need a complete turnkey solution, we are here to help.
             </p>
 
             {/* Action Buttons */}
@@ -49,15 +49,15 @@ export default function ServicesCtaBanner() {
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-6 border-t border-white/15">
               <div className="flex items-center gap-2 text-xs sm:text-[13px] text-stone-300 font-medium">
                 <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
-                <span>Fixed Budget Delivery</span>
+                <span>Cost-Efficient Solutions</span>
               </div>
               <div className="flex items-center gap-2 text-xs sm:text-[13px] text-stone-300 font-medium">
                 <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
-                <span>Guaranteed Handover SLA</span>
+                <span>Time-Bound Delivery</span>
               </div>
               <div className="flex items-center gap-2 text-xs sm:text-[13px] text-stone-300 font-medium">
                 <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
-                <span>Single Contract Accountability</span>
+                <span>Single-Window Execution</span>
               </div>
             </div>
 

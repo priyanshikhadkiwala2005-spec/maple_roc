@@ -1,62 +1,103 @@
-import { Quote, ArrowRight } from 'lucide-react';
+import { ArrowRight, Quote } from 'lucide-react';
+import Reveal from '../../common/Reveal';
 
 export default function FounderQuoteSection() {
   return (
-    <section className="py-12 sm:py-16 md:py-20 bg-white">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="bg-[#FAFCF9] rounded-3xl p-6 sm:p-10 lg:p-14 border border-stone-200/80 shadow-sm">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
-            
-            {/* Left Column: Founder Photo & Profile */}
-            <div className="lg:col-span-4 flex flex-col items-center lg:items-start text-center lg:text-left border-b lg:border-b-0 lg:border-r border-stone-200/80 pb-6 lg:pb-0 lg:pr-8">
-              <div className="w-28 h-28 sm:w-36 sm:h-36 rounded-full overflow-hidden ring-4 ring-emerald-100 shadow-md mb-4 bg-stone-100">
-                <img
-                  src="/images/dharmendra-surelia.jpg"
-                  alt="Dharmendra Surelia - MapleRoc Founder & Managing Director"
-                  className="w-full h-full object-cover object-top"
-                />
-              </div>
+    <section className="relative isolate overflow-hidden bg-gradient-to-br from-[#041B14] via-[#06221A] to-[#0A2E24] py-20 text-white sm:py-28 border-t border-emerald-950/80">
+      <div aria-hidden="true" className="absolute inset-0 -z-10">
+        <img
+          src="/images/hd/image-14-luxury-lounge-2.jpg"
+          alt=""
+          className="h-full w-full object-cover opacity-15"
+          loading="lazy"
+        />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#041B14] via-[#06221A]/95 to-[#06221A]/80" />
+        <div className="absolute -right-20 top-0 h-96 w-96 rounded-full bg-emerald-500/10 blur-3xl animate-glow" />
+        <div className="absolute -left-20 bottom-0 h-80 w-80 rounded-full bg-emerald-600/10 blur-3xl" />
+      </div>
 
-              <h3 className="font-serif text-xl sm:text-2xl font-bold text-[#0D3B2E] mb-1">
+      <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-12 px-4 sm:px-6 lg:grid-cols-12 lg:gap-16 lg:px-8">
+        
+        {/* Left Column: Founder Portrait */}
+        <Reveal direction="left" className="lg:col-span-5 flex justify-center">
+          <div className="relative">
+            {/* Outer decorative emerald accent ring */}
+            <div className="absolute -inset-3 rounded-full border-2 border-emerald-400/30 pointer-events-none" />
+            <div className="absolute -inset-1 rounded-full border border-emerald-500/20 pointer-events-none animate-pulse" />
+
+            {/* Circular portrait container */}
+            <div className="relative w-56 h-56 sm:w-68 sm:h-68 lg:w-76 lg:h-76 rounded-full overflow-hidden p-1.5 border-2 border-emerald-400/60 shadow-2xl bg-[#06221A]">
+              <img
+                src="/images/dharmendra-surelia.jpg"
+                alt="Dharmendra Surelia, Founder & Proprietor"
+                className="w-full h-full rounded-full object-cover object-top"
+                loading="lazy"
+              />
+            </div>
+
+            {/* Centered Name Tag Pill under the Circle */}
+            <div className="absolute -bottom-5 left-1/2 -translate-x-1/2 w-[92%] rounded-2xl border border-emerald-400/30 bg-[#06221A]/95 px-5 py-2.5 text-center backdrop-blur-xl shadow-2xl">
+              <div className="font-serif text-base sm:text-lg font-bold text-white whitespace-nowrap">
                 Dharmendra Surelia
-              </h3>
-              <p className="text-xs font-bold uppercase tracking-wider text-emerald-700 mb-2">
-                Founder & Managing Director
-              </p>
-              <p className="text-xs text-stone-500 leading-relaxed max-w-xs">
-                Over 25+ years of pioneering turnkey commercial interiors, institutional campuses, and bespoke furniture manufacturing across India.
-              </p>
-            </div>
-
-            {/* Right Column: Inspiring Quote & Story */}
-            <div className="lg:col-span-8 space-y-5">
-              <div className="w-10 h-10 rounded-full bg-emerald-100 text-emerald-800 flex items-center justify-center">
-                <Quote className="w-5 h-5 fill-emerald-800" />
               </div>
-
-              <blockquote className="font-serif text-xl sm:text-2xl lg:text-3xl text-[#0D3B2E] italic font-normal leading-snug">
-                “True turnkey architecture isn't simply handing over keys — it is honoring every millimeter of intent, so workspaces empower the human mind for decades.”
-              </blockquote>
-
-              <p className="text-xs sm:text-sm text-stone-600 leading-relaxed">
-                When we founded MapleRoc more than 25 years ago in Bharuch, commercial interiors were fragmented between suppliers, local contractors, and multiple consultants. Our vision was clear: to create one single home where design intent, precision joinery, and turnkey contracting meet seamlessly with total accountability.
-              </p>
-
-              <div className="pt-2">
-                <a
-                  href="#contact"
-                  className="inline-flex items-center gap-2 text-xs font-bold text-[#0D3B2E] hover:text-emerald-700 uppercase tracking-wider group"
-                >
-                  <span>Connect With Dharmendra Surelia</span>
-                  <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
-                </a>
+              <div className="text-[10px] sm:text-[11px] uppercase tracking-widest text-emerald-300 font-semibold whitespace-nowrap mt-0.5">
+                Founder &amp; Proprietor
               </div>
             </div>
-
           </div>
-        </div>
+        </Reveal>
+
+        {/* Right Column: Balanced Executive Quote & Vision */}
+        <Reveal direction="right" className="lg:col-span-7">
+          
+          {/* Header Pill */}
+          <div className="inline-flex items-center gap-2 rounded-full border border-emerald-400/30 bg-emerald-950/80 px-3.5 py-1 text-[11px] font-semibold uppercase tracking-wider text-emerald-300 mb-4 backdrop-blur-md">
+            <span className="h-1.5 w-1.5 rounded-full bg-emerald-400 animate-pulse" />
+            Our Commitment
+          </div>
+
+          <Quote className="h-10 w-10 text-emerald-400/70 mb-4" />
+
+          {/* Balanced, Typographically Perfect Quote */}
+          <blockquote className="font-serif text-xl sm:text-2xl md:text-3xl lg:text-[32px] font-normal leading-relaxed tracking-tight text-white [text-wrap:balance]">
+            &ldquo;You don&apos;t need the light… perseverance will{' '}
+            <span className="italic font-semibold text-emerald-300">
+              still take you to <span className="whitespace-nowrap">the top.&rdquo;</span>
+            </span>
+          </blockquote>
+
+          {/* Narrative Paragraph */}
+          <p className="mt-6 max-w-2xl text-sm leading-relaxed text-emerald-100/80 sm:text-base border-t border-emerald-900/60 pt-6">
+            At MapleRoc, our commitment is rooted in a simple yet powerful principle: delivering the best possible solutions backed by exceptional service. Founded in 2000 as Shaleen Decor in Surat, we approach every project with a deep sense of responsibility and dedication — your success is our success.
+          </p>
+
+          {/* Key Credentials Strip */}
+          <div className="mt-5 flex flex-wrap items-center gap-4 sm:gap-6 text-xs text-emerald-200/80">
+            <div className="flex items-center gap-2">
+              <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
+              <span>25+ Years Industry Leadership</span>
+            </div>
+            <span className="hidden sm:inline text-emerald-700">•</span>
+            <div className="flex items-center gap-2">
+              <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
+              <span>In-House Design & Coordination Team</span>
+            </div>
+          </div>
+
+          {/* CTA Button */}
+          <div className="mt-7">
+            <a
+              href="#contact"
+              className="group inline-flex items-center gap-2.5 rounded-full bg-emerald-400 px-6 py-3 text-sm font-semibold text-[#06221A] transition-all hover:-translate-y-0.5 hover:bg-emerald-300 shadow-lg shadow-emerald-950/50"
+            >
+              <span>Connect With Dharmendra Surelia</span>
+              <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+            </a>
+          </div>
+
+        </Reveal>
+
       </div>
     </section>
   );
 }
-

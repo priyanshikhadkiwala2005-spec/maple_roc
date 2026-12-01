@@ -1,83 +1,39 @@
-import { CheckCircle2 } from 'lucide-react';
+import Reveal from '../../common/Reveal';
+
+const steps = [
+  { num: '01', title: 'Requirement Analysis & Concept', description: 'Gathering client needs and site data, then defining the project scope and concepts.' },
+  { num: '02', title: 'Design & 3D Visualization', description: 'Detailed design with visual mockups, so you see your space before it is built.' },
+  { num: '03', title: 'Cost Estimation', description: 'Quantifying budgets and resources with transparent, cost-efficient planning.' },
+  { num: '04', title: 'Planning & Scheduling', description: 'Creating timelines and work plans, with clear milestones and rigorous quality control at each stage.' },
+];
 
 export default function ProjectsDeliveryAssurance() {
-  const steps = [
-    {
-      num: '01',
-      title: '10-Day Pre-Audit & Locked BOQ',
-      description:
-        'Comprehensive site laser survey, 3D clash-detection, and locked-in line-item procurement before physical construction begins.',
-    },
-    {
-      num: '02',
-      title: 'Non-Stop Schedule Tracking',
-      description:
-        'Real-time milestone dashboard with weekly client site walk-throughs, live photo logs, and verified material testing certificates.',
-    },
-    {
-      num: '03',
-      title: 'Factory-Controlled Joinery',
-      description:
-        'High-density desking and bespoke millwork pre-assembled and inspected in our factory before white-glove on-site delivery.',
-    },
-    {
-      num: '04',
-      title: 'Snag-Free Handover & 12-Month SLA',
-      description:
-        'Pre-commissioned MEP, complete as-built CAD drawings, operational manuals, and dedicated 12-month post-handover warranty team.',
-    },
-  ];
-
   return (
-    <section className="py-12 sm:py-16 bg-[#F7FAF8] border-y border-[#E3ECE6]">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
-        {/* Header */}
-        <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10 sm:mb-12">
-          <div>
-            <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#EAF3EE] text-[#2F6146] text-[11px] font-semibold uppercase tracking-wider mb-3">
-              <span>Delivery Rigor & Assurance</span>
-            </div>
-            <h2 className="font-serif text-3xl sm:text-4xl text-[#1F3D2B] font-normal tracking-tight">
-              How we deliver spatial rigour with zero schedule overrun
-            </h2>
-          </div>
-          <p className="text-stone-600 text-xs sm:text-sm max-w-md">
-            From strict critical-path tracking to factory-controlled joinery, our turnkey methodology eliminates the common delays of commercial construction.
-          </p>
-        </div>
-
-        {/* 4 Cards */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-          {steps.map((step) => (
-            <div
-              key={step.num}
-              className="bg-white rounded-2xl p-6 border border-stone-200/90 shadow-xs flex flex-col justify-between"
-            >
-              <div>
-                <div className="flex items-center justify-between mb-4">
-                  <span className="font-serif text-2xl font-bold text-[#2F6146]">
-                    {step.num}
-                  </span>
-                  <div className="w-6 h-6 rounded-full bg-[#EAF3EE] text-[#2F6146] flex items-center justify-center">
-                    <CheckCircle2 className="w-3.5 h-3.5" />
-                  </div>
-                </div>
-
-                <h4 className="text-sm sm:text-[15px] font-semibold text-stone-900 mb-2 leading-snug">
-                  {step.title}
-                </h4>
-
-                <p className="text-stone-500 text-xs sm:text-[12.5px] leading-relaxed">
-                  {step.description}
-                </p>
+    <section className="relative isolate overflow-hidden bg-[#06221A] py-20 text-white sm:py-28">
+      <div aria-hidden="true" className="absolute inset-0 -z-10">
+        <img src="/images/hd/image-34-brick-arch-building-night.jpg" alt="" className="h-full w-full object-cover opacity-25" loading="lazy" />
+        <div className="absolute inset-0 bg-gradient-to-b from-[#06221A] via-[#06221A]/85 to-[#06221A]" />
+      </div>
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <Reveal className="mx-auto mb-16 max-w-3xl text-center">
+          <span className="text-[11px] font-semibold uppercase tracking-[0.25em] text-gold">Our Turnkey Process</span>
+          <h2 className="mt-3 font-serif text-3xl font-medium leading-tight sm:text-5xl">
+            How every project moves from <span className="italic text-gold-gradient">concept to completion.</span>
+          </h2>
+        </Reveal>
+        <div className="relative grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-4 lg:gap-6">
+          <div className="absolute left-0 right-0 top-8 hidden h-px bg-gradient-to-r from-transparent via-gold/50 to-transparent lg:block" />
+          {steps.map((s, i) => (
+            <Reveal key={s.num} delay={i * 130} className="group relative text-center lg:text-left">
+              <div className="relative mx-auto mb-5 flex h-16 w-16 items-center justify-center rounded-full border border-gold/50 bg-[#0D3B2E] font-serif text-xl font-semibold text-gold transition-all duration-500 group-hover:scale-110 group-hover:bg-gold group-hover:text-[#06221A] lg:mx-0">
+                {s.num}
               </div>
-            </div>
+              <h3 className="font-serif text-lg font-semibold leading-snug">{s.title}</h3>
+              <p className="mt-2 text-sm leading-relaxed text-emerald-50/70">{s.description}</p>
+            </Reveal>
           ))}
         </div>
-
       </div>
     </section>
   );
 }
-

@@ -1,133 +1,134 @@
-import { ArrowRight, ArrowUpRight, User } from 'lucide-react';
+import { ArrowRight, ArrowUpRight, User, ShieldCheck, CheckCircle2, Clock } from 'lucide-react';
+import Reveal from '../../common/Reveal';
 
-export default function FeaturedInsightCard({ activeFilter, onSelectFilter }) {
-  const filters = [
-    { id: 'all', label: 'All Articles (18)' },
-    { id: 'mep', label: 'Turnkey & MEP Engineering (6)' },
-    { id: 'ergonomics', label: 'Workplace Ergonomics & Wellness (5)' },
-    { id: 'governance', label: 'Governance & Procurement Protocols (4)' },
-    { id: 'standards', label: 'Regulatory & Standards (3)' },
-  ];
-
+export default function FeaturedInsightCard() {
   return (
-    <section id="featured-insight" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-12 sm:mb-16">
-      
-      {/* Filter Tabs Bar */}
-      <div className="flex items-center gap-2 overflow-x-auto pb-2 mb-8 sm:mb-10 scrollbar-none touch-pan-x -mx-4 px-4 sm:mx-0 sm:px-0">
-        {filters.map((tab) => {
-          const isActive = activeFilter === tab.id;
-          return (
-            <button
-              key={tab.id}
-              type="button"
-              onClick={() => onSelectFilter(tab.id)}
-              className={`px-4 sm:px-5 py-2 rounded-full text-xs sm:text-[13px] font-medium transition-colors whitespace-nowrap cursor-pointer shrink-0 ${
-                isActive
-                  ? 'bg-[#1F3D2B] text-white shadow-xs'
-                  : 'bg-white hover:bg-stone-100 text-stone-700 border border-stone-200/90'
-              }`}
-            >
-              {tab.label}
-            </button>
-          );
-        })}
-      </div>
-
-      {/* Featured Lead Card */}
-      <div className="bg-white rounded-2xl sm:rounded-3xl border border-stone-200/90 shadow-xs p-6 sm:p-8 lg:p-10">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+    <section id="featured-insight" className="bg-[#FAFCF9] py-12 sm:py-16">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        
+        {/* Main Featured Dossier Card with Crystal-Clear Photo */}
+        <Reveal direction="zoom" className="grid overflow-hidden rounded-[2rem] sm:rounded-[2.5rem] bg-[#06221A] text-white shadow-2xl lg:grid-cols-12 border border-emerald-500/20">
           
-          {/* Left Column: Official Spatial Whitepaper Dossier Cover */}
-          <div className="lg:col-span-5">
-            <div className="relative rounded-2xl overflow-hidden aspect-4/3 sm:aspect-5/4 bg-gradient-to-br from-[#0D3B2E] via-[#164738] to-[#0A2920] p-6 sm:p-8 flex flex-col justify-between text-white shadow-md border border-emerald-900/60">
-              <div className="flex items-center justify-between">
-                <span className="bg-emerald-800/80 text-emerald-200 border border-emerald-600/50 text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full shadow-xs">
-                  Technical White Paper
-                </span>
-                <span className="text-[10px] font-mono text-emerald-300/80">
-                  REF: MR-WP-2026
-                </span>
-              </div>
+          {/* Left Photo Stage - 100% Crystal-Clear HD Image, Zero Opacity Dimming */}
+          <div className="group relative min-h-[340px] sm:min-h-[420px] lg:col-span-5 overflow-hidden bg-stone-900">
+            <img
+              src="/images/hd/image-27-office-reception-fitout.jpg"
+              alt="Resident MEP Superintendent Governance and Turnkey Execution"
+              className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
+              loading="eager"
+            />
+            {/* Subtle Gradient only at the edges for contrast */}
+            <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-black/40 pointer-events-none" />
 
-              <div className="my-auto py-4">
-                <div className="w-12 h-12 rounded-2xl bg-white/10 backdrop-blur-xs flex items-center justify-center p-2 mb-4 border border-white/20 shadow-sm">
-                  <img
-                    src="/images/mapleroc-logo-icon.png"
-                    alt="MapleRoc Logo"
-                    className="w-full h-auto object-contain"
-                  />
+            {/* Top Floating Badge */}
+            <div className="absolute top-4 left-4 right-4 flex items-center justify-between gap-2 z-10">
+              <span className="flex items-center gap-1.5 rounded-full bg-[#0D3B2E]/90 px-3.5 py-1 text-[10px] font-bold uppercase tracking-wider text-gold backdrop-blur-md shadow-md border border-white/10">
+                <span className="h-1.5 w-1.5 rounded-full bg-gold animate-pulse" />
+                Featured Whitepaper
+              </span>
+              <span className="rounded-full border border-white/20 bg-black/60 px-3 py-1 text-[10px] font-bold uppercase tracking-wider text-emerald-200 backdrop-blur-md">
+                REF: MR-WP-2026
+              </span>
+            </div>
+
+            {/* Bottom Overlay Glass Card */}
+            <div className="absolute bottom-4 left-4 right-4 z-10">
+              <div className="rounded-2xl bg-black/70 backdrop-blur-md p-4 border border-white/20 shadow-xl">
+                <div className="flex items-center gap-2 mb-1">
+                  <ShieldCheck className="h-3.5 w-3.5 text-gold" />
+                  <span className="text-[10px] font-bold text-gold uppercase tracking-wider">
+                    Empirical Field Research
+                  </span>
                 </div>
-                <h4 className="font-serif text-lg sm:text-xl font-bold text-white leading-snug mb-2">
-                  Resident MEP Superintendent Governance
-                </h4>
-                <p className="text-xs text-emerald-100/70 line-clamp-2">
-                  Critical-path scheduling and single-contract delivery protocols in commercial fitouts.
+                <p className="text-xs text-white/95 font-medium leading-relaxed">
+                  Resident MEP Superintendence & Fast-Track Critical-Path Delivery.
                 </p>
-              </div>
-
-              <div className="pt-3 border-t border-emerald-800/60 flex items-center justify-between text-[11px] text-emerald-200/90 font-medium">
-                <span>MapleRoc Spatial Directorate</span>
-                <span className="text-white font-semibold">12-Min Full Brief</span>
               </div>
             </div>
           </div>
 
-          {/* Right Column: Content, Byline & CTAs */}
-          <div className="lg:col-span-7 flex flex-col justify-between">
+          {/* Right Information & Content Stage */}
+          <div className="flex flex-col justify-between p-7 sm:p-10 lg:col-span-7 lg:p-12">
+            
             <div>
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#EAF3EE] text-[#2F6146] text-[10px] font-bold uppercase tracking-wider mb-3 w-fit">
-                <span>Commercial Fitout Project Management</span>
+              <div className="flex items-center gap-2">
+                <span className="inline-block rounded-full border border-emerald-400/40 bg-emerald-950/60 px-3.5 py-1 text-[10px] font-bold uppercase tracking-widest text-emerald-300">
+                  Commercial Fitout Project Management
+                </span>
+                <span className="text-[11px] text-emerald-100/60 flex items-center gap-1">
+                  <Clock className="h-3 w-3 text-gold" />
+                  12 Min Read
+                </span>
               </div>
 
-              <h2 className="font-serif text-2xl sm:text-3xl text-[#1F3D2B] font-normal tracking-tight leading-tight mb-4">
-                Mitigating Schedule Slippage in Multi-Trade EPC Fitouts: The Resident MEP Superintendent Model
+              <h2 className="mt-4 font-serif text-2xl sm:text-3xl lg:text-4xl font-medium leading-tight text-white">
+                Mitigating schedule slippage in multi-trade EPC fitouts:{' '}
+                <span className="italic font-normal text-gold-gradient block sm:inline">
+                  the Resident MEP Superintendent model.
+                </span>
               </h2>
 
-              {/* Author Byline */}
-              <div className="flex items-center gap-3 mb-5 pb-4 border-b border-stone-100">
-                <div className="w-8 h-8 rounded-full bg-[#EAF3EE] text-[#2F6146] flex items-center justify-center shrink-0">
-                  <User className="w-4 h-4" />
-                </div>
+              {/* Author & Peer Review Row */}
+              <div className="mt-5 flex items-center gap-3 pb-5 border-b border-white/10">
+                <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-white/10 text-gold border border-white/10 shrink-0">
+                  <User className="h-5 w-5" />
+                </span>
                 <div>
-                  <p className="text-xs font-semibold text-stone-900">
-                    Dharmendra Surelia & Engineering Team
+                  <p className="text-sm font-semibold text-white">
+                    Dharmendra Surelia & Senior Engineering Directorate
                   </p>
-                  <p className="text-[11px] text-stone-400">
-                    12 min read • Published Q1 2026 • Peer Reviewed
+                  <p className="text-[11px] text-emerald-100/60">
+                    Peer-Reviewed by PMC Directors · Published Q1 2026
                   </p>
                 </div>
               </div>
 
-              <p className="text-stone-600 text-xs sm:text-[13.5px] leading-relaxed mb-7">
-                Analysis of 45 multi-contractor fitouts reveal an average schedule overrun of 22% due to handoff friction between electrical, civil, and furniture contractors. This paper explores how single-contract accountability and resident MEP superintendence compresses critical-path delivery by 35%.
+              <p className="mt-5 text-sm sm:text-base leading-relaxed text-emerald-50/80">
+                Analysis of 45 multi-contractor fitouts reveals an average schedule overrun of 22% due to handoff friction between civil, electrical, HVAC, and furniture vendors. This paper explores how single-contract accountability and resident MEP superintendence compresses critical-path delivery by 35%.
               </p>
+
+              {/* 3 Key Takeaways Pills */}
+              <div className="mt-6 flex flex-wrap gap-2">
+                {[
+                  '35% Critical-Path Compression',
+                  'Single-Contract MEP Governance',
+                  'Zero Handover Snag Disputes',
+                ].map((pill) => (
+                  <span
+                    key={pill}
+                    className="inline-flex items-center gap-1.5 rounded-full bg-white/10 px-3 py-1 text-[11px] font-semibold text-emerald-200 border border-white/10"
+                  >
+                    <CheckCircle2 className="h-3 w-3 text-gold" />
+                    {pill}
+                  </span>
+                ))}
+              </div>
             </div>
 
             {/* Action Buttons */}
-            <div className="flex flex-wrap items-center gap-3.5">
+            <div className="mt-8 flex flex-wrap items-center gap-3.5 pt-6 border-t border-white/10">
               <a
                 href="#publications-grid"
-                className="inline-flex items-center gap-2 px-6 py-2.5 rounded-full bg-[#1F3D2B] hover:bg-[#142A1D] text-white text-xs sm:text-sm font-medium transition-colors shadow-xs"
+                className="group inline-flex items-center gap-2 rounded-full bg-gold px-7 py-3.5 text-sm font-semibold text-[#04170F] shadow-[0_10px_35px_-10px_rgba(52,211,153,0.6)] transition-all duration-300 hover:bg-[#6ee7b7] hover:-translate-y-0.5"
               >
                 <span>Read Full White Paper</span>
-                <ArrowRight className="w-4 h-4" />
+                <ArrowRight className="h-4 w-4 text-[#04170F] transition-transform group-hover:translate-x-1" />
               </a>
 
               <a
                 href="#newsletter"
-                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full border border-stone-300 hover:border-stone-400 bg-white text-stone-800 text-xs sm:text-sm font-medium transition-colors shadow-xs"
+                className="group inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/10 hover:bg-white/20 px-6 py-3.5 text-sm font-semibold text-white backdrop-blur-md transition-all duration-300 hover:border-gold/50 hover:-translate-y-0.5"
               >
                 <span>Download PDF Report</span>
-                <ArrowUpRight className="w-4 h-4 text-stone-500" />
+                <ArrowUpRight className="h-4 w-4 text-emerald-300 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
               </a>
             </div>
 
           </div>
 
-        </div>
-      </div>
+        </Reveal>
 
+      </div>
     </section>
   );
 }
-

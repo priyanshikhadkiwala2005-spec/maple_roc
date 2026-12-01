@@ -14,7 +14,7 @@ export default function BrandPartnersSection() {
             Our Trusted Brand Partners
           </h2>
           <p className="text-xs sm:text-base text-stone-500 leading-relaxed">
-            We collaborate with premier international manufacturers to bring certified ergonomic furniture, acoustic panels, and sustainable workspace systems directly to your project.
+            We are associated with multiple brands for providing furniture solutions as per requirement — ready made as well as customized ranges, as per your choice and budget.
           </p>
         </div>
 
@@ -23,35 +23,51 @@ export default function BrandPartnersSection() {
           {brandPartners.map((partner, idx) => (
             <div
               key={idx}
-              className="bg-[#FAFCF9] rounded-2xl sm:rounded-3xl p-6 sm:p-8 border border-stone-200/80 hover:border-emerald-300 hover:shadow-md transition-all flex flex-col justify-between group"
+              className="bg-white rounded-2xl sm:rounded-3xl overflow-hidden border border-stone-200 shadow-xs hover:border-emerald-300 hover:shadow-md transition-all flex flex-col justify-between group"
             >
               <div>
-                {/* Brand Name / Logo display */}
-                <div className="h-12 sm:h-14 flex items-center justify-between border-b border-stone-200 pb-3 sm:pb-4 mb-4 sm:mb-5">
-                  <span className="font-serif text-xl sm:text-2xl font-black tracking-widest text-[#0D3B2E] uppercase">
-                    {partner.name}
-                  </span>
-                  <span className="w-2.5 h-2.5 rounded-full bg-emerald-500"></span>
-                </div>
+                {/* Brand Showcase Photo */}
+                {partner.image && (
+                  <div className="relative aspect-16/10 sm:aspect-16/9 overflow-hidden bg-stone-100">
+                    <img
+                      src={partner.image}
+                      alt={`${partner.name} - ${partner.subtitle}`}
+                      className="w-full h-full object-cover group-hover:scale-102 transition-transform duration-300"
+                      loading="lazy"
+                    />
+                  </div>
+                )}
 
-                <div className="text-[10px] font-bold uppercase tracking-wider text-emerald-800 mb-2">
-                  {partner.category}
-                </div>
+                {/* Content */}
+                <div className="p-5 sm:p-6 lg:p-7">
+                  {/* Brand Title & Subtitle line on ONE single line */}
+                  <div className="flex items-baseline justify-between gap-2 pb-3 mb-3 border-b border-stone-100 whitespace-nowrap overflow-hidden">
+                    <h3 className="font-sans font-bold text-lg sm:text-xl lg:text-2xl text-[#0D3B2E] tracking-tight shrink-0">
+                      {partner.name}
+                    </h3>
+                    <span className="font-sans text-xs sm:text-[13px] text-stone-500 font-medium truncate">
+                      {partner.subtitle}
+                    </span>
+                  </div>
 
-                <p className="text-xs sm:text-sm text-stone-600 leading-relaxed mb-6">
-                  {partner.description}
-                </p>
+                  <p className="font-sans text-xs sm:text-[13.5px] text-stone-600 leading-relaxed">
+                    {partner.description}
+                  </p>
+                </div>
               </div>
 
-              <a
-                href={partner.website}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 text-xs font-bold text-[#0D3B2E] group-hover:text-emerald-700 uppercase tracking-wider pt-4 border-t border-stone-200/60"
-              >
-                <span>Explore Partner</span>
-                <ArrowUpRight className="w-3.5 h-3.5" />
-              </a>
+              {/* Bottom Explore Link */}
+              <div className="px-5 sm:px-6 lg:px-7 pb-5 sm:pb-6 pt-1">
+                <a
+                  href={partner.website}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 text-xs font-bold text-[#0D3B2E] group-hover:text-emerald-700 uppercase tracking-wider pt-3 border-t border-stone-100 w-full"
+                >
+                  <span>Explore Partner</span>
+                  <ArrowUpRight className="w-3.5 h-3.5 ml-auto" />
+                </a>
+              </div>
             </div>
           ))}
         </div>

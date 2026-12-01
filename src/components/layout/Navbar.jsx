@@ -48,9 +48,9 @@ export default function Navbar({ currentPage = 'home', onNavigate }) {
   };
 
   return (
-    <header className="sticky top-2 sm:top-4 z-50 w-full px-2.5 sm:px-6 lg:px-8 xl:px-12">
+    <header className="fixed inset-x-0 top-2 sm:top-4 z-50 w-full px-2.5 sm:px-6 lg:px-8 xl:px-12">
       {/* Full-width Wide Pill Container */}
-      <div className="w-full bg-white rounded-full px-3.5 sm:px-7 lg:px-11 py-2 sm:py-3 shadow-[0_4px_24px_rgba(0,0,0,0.07)] border border-stone-200/70 flex items-center justify-between gap-2 sm:gap-4 lg:gap-6">
+      <div className="w-full bg-white/90 backdrop-blur-xl rounded-full px-3.5 sm:px-7 lg:px-11 py-2 sm:py-3 shadow-[0_4px_24px_rgba(0,0,0,0.07)] border border-stone-200/70 flex items-center justify-between gap-2 sm:gap-4 lg:gap-6">
         
         {/* Brand Logo with Icon */}
         <button

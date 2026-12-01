@@ -1,91 +1,50 @@
 import { DollarSign, ShieldCheck, Cpu, Box, Clock, HeartHandshake } from 'lucide-react';
+import Reveal from '../../common/Reveal';
+
+const values = [
+  { icon: DollarSign, big: '3 Brands', title: 'Choice Across Premium Brands', description: 'Haworth, Geeken and Spacewood Office Solutions — we fulfil the majority of requirements for ready made as well as customized products, as per your choice and budget.' },
+  { icon: ShieldCheck, title: 'Global Certifications', description: 'The brands carry ISO 9001, ISO 14001, ISO 45001, ISO 50001, ISO 13485, ISO 22301, ISO 27001, BIS, Green Building, BIFMA, AIOTA, GREENGUARD and GREENPRO certifications.' },
+  { icon: Cpu, title: 'Integrated Interiors & Turnkey', description: 'Furniture is coordinated with civil, electrical, LAN cabling, fire safety, false ceiling and AV works — all under one contract.' },
+  { icon: Box, title: 'Furniture for Every Sector', description: 'Office, home, hospital, laboratory and institutional furniture, plus appliances, audio-video, security and storage systems.' },
+  { icon: Clock, title: 'Time-Bound Delivery', description: 'Single-window execution so your furniture and fitout arrive on schedule.' },
+  { icon: HeartHandshake, title: 'Prompt Post-Sales Service', description: 'Responsive after-sales support for Government, SME, Corporate, Industrial and Institutional customers across India.' },
+];
 
 export default function PartnerValueSection() {
-  const values = [
-    {
-      icon: DollarSign,
-      title: 'Direct Factory Pricing',
-      description:
-        'Eliminate dealer markups and middleman margins. Save 15-25% on volume commercial furniture procurement through our direct master OEM agreements.',
-    },
-    {
-      icon: ShieldCheck,
-      title: 'Genuine & Certified Warranty',
-      description:
-        'Every workstation, ergonomic task chair, and acoustic system comes backed by authentic manufacturer warranty certificates and traceable serial numbers.',
-    },
-    {
-      icon: Cpu,
-      title: 'Integrated Civil & MEP Fitout',
-      description:
-        'Zero disputes between furniture vendors and site contractors. We coordinate in-floor raceways, electrical power feeds, and data drops directly.',
-    },
-    {
-      icon: Box,
-      title: 'On-Site Mockups & Live Demos',
-      description:
-        'Evaluate ergonomics and finishes before placing volume orders. We build full-scale mockups right inside your actual site shell space.',
-    },
-    {
-      icon: Clock,
-      title: 'Global Lead-Time Assurance',
-      description:
-        'Priority container allocation and direct factory dispatch ensure guaranteed delivery dates that align with your overall project handover SLA.',
-    },
-    {
-      icon: HeartHandshake,
-      title: 'Dedicated OEM Maintenance SLA',
-      description:
-        'Trained technicians provide rapid-response warranty servicing, reconfigurations, fabric protection, and genuine OEM spare parts availability.',
-    },
-  ];
-
+  const [lead, ...rest] = values;
   return (
-    <section className="py-12 sm:py-16 bg-[#FAFCF9]">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
-        {/* Section Header */}
-        <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10 sm:mb-12">
-          <div>
-            <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#EAF3EE] text-[#2F6146] text-[11px] font-semibold uppercase tracking-wider mb-3">
-              <span>Direct Procurement Value</span>
-            </div>
-            <h2 className="font-serif text-3xl sm:text-4xl text-[#1F3D2B] font-normal tracking-tight">
-              Why Enterprise Clients Choose Direct MapleRoc Execution
-            </h2>
-          </div>
-          <p className="text-stone-600 text-xs sm:text-sm max-w-md">
-            Bypassing multi-tier dealers and distributors gives our clients significant cost advantages, authentic warranties, and seamless turnkey coordination.
+    <section className="relative isolate overflow-hidden bg-[#06221A] py-20 text-white sm:py-28">
+      <div aria-hidden="true" className="absolute inset-0 -z-10">
+        <div className="absolute inset-0 bg-grid-lines" />
+        <div className="absolute -right-24 top-10 h-[26rem] w-[26rem] rounded-full bg-gold/10 blur-3xl animate-glow" />
+      </div>
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <Reveal className="mb-12 sm:mb-16">
+          <span className="text-[11px] font-semibold uppercase tracking-[0.25em] text-gold">The Partnership Advantage</span>
+          <h2 className="mt-2.5 font-serif text-3xl sm:text-4xl lg:text-[44px] font-medium leading-tight tracking-tight text-white whitespace-normal lg:whitespace-nowrap [text-wrap:nowrap]">
+            Why choose MapleRoc <span className="italic text-gold-gradient">for your furniture.</span>
+          </h2>
+          <p className="mt-3 text-sm sm:text-base leading-relaxed text-emerald-100/70 whitespace-normal lg:whitespace-nowrap [text-wrap:nowrap]">
+            Single-point accountability, trusted brand partners, and zero friction between your interiors and your furniture.
           </p>
-        </div>
+        </Reveal>
 
-        {/* 6 Grid Cards */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-7">
-          {values.map((item) => {
-            const Icon = item.icon;
-            return (
-              <div
-                key={item.title}
-                className="bg-white rounded-2xl sm:rounded-3xl border border-stone-200/90 p-6 sm:p-7 shadow-xs hover:shadow-md transition-shadow flex flex-col justify-between"
-              >
-                <div>
-                  <div className="w-10 h-10 rounded-xl bg-[#EAF3EE] text-[#2F6146] flex items-center justify-center mb-4">
-                    <Icon className="w-5 h-5 text-[#2F6146]" />
-                  </div>
-                  <h3 className="text-base sm:text-[17px] font-semibold text-stone-900 mb-2">
-                    {item.title}
-                  </h3>
-                  <p className="text-stone-600 text-xs sm:text-[13.5px] leading-relaxed">
-                    {item.description}
-                  </p>
-                </div>
-              </div>
-            );
-          })}
+        <div className="grid grid-cols-1 gap-4 md:grid-cols-6">
+          <Reveal direction="zoom" className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-gold to-[#059669] p-8 text-[#06221A] md:col-span-3 md:row-span-2 sm:p-10">
+            <lead.icon className="h-12 w-12" />
+            <div className="mt-24 font-serif text-6xl font-semibold sm:text-7xl">{lead.big}</div>
+            <h3 className="mt-2 font-serif text-2xl font-semibold">{lead.title}</h3>
+            <p className="mt-3 max-w-md text-sm leading-relaxed text-[#06221A]/80">{lead.description}</p>
+          </Reveal>
+          {rest.map((v, i) => (
+            <Reveal key={v.title} delay={(i + 1) * 90} className={`group rounded-3xl border border-white/15 bg-white/[0.06] p-6 backdrop-blur-md transition-all duration-300 hover:-translate-y-1.5 hover:border-gold/60 hover:bg-white/[0.12] ${i < 2 ? 'md:col-span-3' : 'md:col-span-2'}`}>
+              <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-gold/15 text-gold transition-colors group-hover:bg-gold group-hover:text-[#06221A]"><v.icon className="h-5 w-5" /></span>
+              <h3 className="mt-4 font-serif text-lg font-semibold">{v.title}</h3>
+              <p className="mt-2 text-xs leading-relaxed text-emerald-50/70 sm:text-[13px]">{v.description}</p>
+            </Reveal>
+          ))}
         </div>
-
       </div>
     </section>
   );
 }
-

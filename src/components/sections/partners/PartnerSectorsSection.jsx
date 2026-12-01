@@ -1,81 +1,58 @@
-import { CheckCircle2 } from 'lucide-react';
+import { useState } from 'react';
+import Reveal from '../../common/Reveal';
+
+const sectors = [
+  { num: '01', title: 'Corporate & Industrial', description: 'Modular office furniture, workstations, collaborative spaces, seating and storage for corporate, SME and industrial customers.', image: 'image-12-open-workstations' },
+  { num: '02', title: 'Executive & Boardrooms', description: 'Executive desking, boardroom furniture and seating — ready made or customized as per your choice and budget.', image: 'image-3-conference-hall' },
+  { num: '03', title: 'Healthcare & Labs', description: 'Hospital and laboratory furniture from our associate brands, backed by prompt post-sales service.', image: 'image-16-hospital-icu-ward' },
+  { num: '04', title: 'Institutions & Education', description: 'Seating for stadiums, auditoriums and schools, along with furniture for education and government sectors.', image: 'image-31-large-auditorium-balcony' },
+];
 
 export default function PartnerSectorsSection() {
-  const sectors = [
-    {
-      num: '01',
-      title: 'Corporate & Tech HQ',
-      description:
-        'High-density open floors, acoustic focus pods, and sit-to-stand motorized desking engineered for 24/7 engineering and tech teams.',
-    },
-    {
-      num: '02',
-      title: 'Executive & Boardrooms',
-      description:
-        'Solid timber veneer board tables, luxury leather seating, and concealed motorized audio-visual presentation hubs.',
-    },
-    {
-      num: '03',
-      title: 'Healthcare & Labs',
-      description:
-        'Antimicrobial vinyl, bleach-cleanable seating, seamless chemical-resistant surfaces, and ergonomic nurse station desking.',
-    },
-    {
-      num: '04',
-      title: 'Institutions & Universities',
-      description:
-        'Heavy-duty lecture hall seating, mobile study tables, and acoustic auditoria seating built for 20-year commercial lifespans.',
-    },
-  ];
-
+  const [active, setActive] = useState(0);
   return (
-    <section className="py-12 sm:py-16 bg-[#F7FAF8] border-y border-[#E3ECE6]">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
-        {/* Header */}
-        <div className="text-center max-w-2xl mx-auto mb-10 sm:mb-12">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#EAF3EE] text-[#2F6146] text-[11px] font-semibold uppercase tracking-wider mb-3">
-            <span>Industry Calibration</span>
-          </div>
-          <h2 className="font-serif text-3xl sm:text-4xl text-[#1F3D2B] font-normal tracking-tight mb-2">
-            Calibrated for Demanding Sectors
+    <section className="bg-[#FAFCF9] py-16 sm:py-24">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <Reveal className="mb-10 sm:mb-14">
+          <span className="text-[11px] font-semibold uppercase tracking-[0.25em] text-emerald-700">Sector Solutions</span>
+          <h2 className="mt-2.5 font-serif text-3xl sm:text-4xl lg:text-[44px] font-medium leading-tight tracking-tight text-[#0D3B2E] whitespace-normal lg:whitespace-nowrap [text-wrap:nowrap]">
+            Engineered for <span className="italic text-emerald-700">every commercial environment.</span>
           </h2>
-          <p className="text-stone-600 text-sm sm:text-base">
-            Our brand partner portfolio is mapped to meet the specific technical and regulatory demands of varied commercial industries.
+          <p className="mt-3 text-sm sm:text-base leading-relaxed text-stone-600 whitespace-normal lg:whitespace-nowrap [text-wrap:nowrap]">
+            From corporate offices and executive boardrooms to hospitals, laboratories and educational institutions.
           </p>
-        </div>
+        </Reveal>
 
-        {/* 4 Sector Cards */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-          {sectors.map((sec) => (
-            <div
-              key={sec.num}
-              className="bg-white rounded-2xl p-6 border border-stone-200/90 shadow-xs flex flex-col justify-between"
-            >
-              <div>
-                <div className="flex items-center justify-between mb-4">
-                  <span className="font-serif text-2xl font-bold text-[#2F6146]">
-                    {sec.num}
-                  </span>
-                  <div className="w-6 h-6 rounded-full bg-[#EAF3EE] text-[#2F6146] flex items-center justify-center">
-                    <CheckCircle2 className="w-3.5 h-3.5" />
-                  </div>
+        <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:gap-14">
+          <div className="lg:col-span-6">
+            {sectors.map((s, i) => (
+              <button
+                key={s.num}
+                type="button"
+                onMouseEnter={() => setActive(i)}
+                onClick={() => setActive(i)}
+                className="group block w-full cursor-pointer border-t border-[#0D3B2E]/20 py-6 text-left transition-all last:border-b"
+              >
+                <div className="flex items-center gap-5">
+                  <span className={`font-serif text-3xl font-semibold transition-colors ${active === i ? 'text-gold' : 'text-outline-dark'}`}>{s.num}</span>
+                  <h3 className={`font-serif text-xl font-semibold transition-all duration-300 sm:text-2xl ${active === i ? 'translate-x-2 text-[#0D3B2E]' : 'text-stone-400 group-hover:text-[#0D3B2E]'}`}>{s.title}</h3>
                 </div>
+                <div className={`grid pl-[3.7rem] transition-all duration-500 ${active === i ? 'grid-rows-[1fr] opacity-100' : 'grid-rows-[0fr] opacity-0'}`}>
+                  <p className="overflow-hidden text-sm leading-relaxed text-stone-600"><span className="block pt-3">{s.description}</span></p>
+                </div>
+              </button>
+            ))}
+          </div>
 
-                <h4 className="text-sm sm:text-[15px] font-semibold text-stone-900 mb-2 leading-snug">
-                  {sec.title}
-                </h4>
-
-                <p className="text-stone-500 text-xs sm:text-[12.5px] leading-relaxed">
-                  {sec.description}
-                </p>
-              </div>
-            </div>
-          ))}
+          <div className="relative aspect-[4/3] overflow-hidden rounded-3xl shadow-2xl lg:col-span-6 lg:aspect-auto lg:min-h-[420px]">
+            {sectors.map((s, i) => (
+              <img key={s.num} src={`/images/hd/${s.image}.jpg`} alt={s.title} loading="lazy" className={`absolute inset-0 h-full w-full object-cover transition-all duration-[900ms] ${active === i ? 'scale-100 opacity-100' : 'scale-110 opacity-0'}`} />
+            ))}
+            <div className="absolute inset-0 bg-gradient-to-t from-[#06221A]/70 via-transparent to-transparent" />
+            <span className="absolute bottom-5 left-5 rounded-full bg-gold px-4 py-1.5 text-[11px] font-bold uppercase tracking-widest text-[#06221A]">{sectors[active].title}</span>
+          </div>
         </div>
-
       </div>
     </section>
   );
 }
-

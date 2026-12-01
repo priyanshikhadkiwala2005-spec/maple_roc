@@ -1,5 +1,4 @@
 import ServicesHero from '../components/sections/services/ServicesHero';
-import ServicesStats from '../components/sections/services/ServicesStats';
 import CoreDisciplinesGrid from '../components/sections/services/CoreDisciplinesGrid';
 import FurnitureArchitectureDetail from '../components/sections/services/FurnitureArchitectureDetail';
 import MepCivilDetail from '../components/sections/services/MepCivilDetail';
@@ -10,7 +9,6 @@ export default function ServicesPage() {
   return (
     <div className="w-full">
       <ServicesHero />
-      <ServicesStats />
       <CoreDisciplinesGrid />
       <FurnitureArchitectureDetail />
       <MepCivilDetail />

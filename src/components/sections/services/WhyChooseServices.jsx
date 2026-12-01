@@ -1,89 +1,43 @@
 import { Briefcase, ShieldCheck, Gem, Clock, Cpu, HeartHandshake } from 'lucide-react';
+import Reveal from '../../common/Reveal';
+
+const advantages = [
+  { icon: Briefcase, title: '25+ Years of Proven Experience', description: 'Founded in 2000 as Shaleen Decor, serving government, corporate, industrial and institutional customers across India.' },
+  { icon: ShieldCheck, title: 'Single-Point Accountability', description: 'One partner for everything — from the first site survey to the final handover.' },
+  { icon: Gem, title: 'Curated Brand Alliances', description: 'Associated with Haworth, Geeken and Spacewood Office Solutions for furniture as per your requirement.' },
+  { icon: Clock, title: 'Time-Bound Delivery', description: 'Planning and scheduling with clear milestones so your project stays on schedule.' },
+  { icon: Cpu, title: 'In-House Design & Coordination', description: 'An in-house team that coordinates design, civil, electrical, fire safety and AV works together.' },
+  { icon: HeartHandshake, title: 'Prompt Post-Sales Service', description: 'Responsive after-sales support for Government, SME, Corporate, Industrial and Institutional customers across India.' },
+];
 
 export default function WhyChooseServices() {
-  const advantages = [
-    {
-      icon: Briefcase,
-      title: '25+ Years of Proven Leadership',
-      description:
-        'Delivering spaces across corporate, industrial, and institutional sectors with an unmatched track record across Western India.',
-    },
-    {
-      icon: ShieldCheck,
-      title: 'Single-Point Accountability',
-      description:
-        'One contract, one point of contact, zero blame shifting between architects, MEP vendors, civil contractors, and joiners.',
-    },
-    {
-      icon: Gem,
-      title: 'Curated Brand Alliances',
-      description:
-        'Direct OEM access to premier commercial brands ensuring genuine warranty certificates, volume pricing, and priority dispatch.',
-    },
-    {
-      icon: Clock,
-      title: 'Guaranteed Engineering & Timelines',
-      description:
-        'Strict milestone tracking with guaranteed penalty-backed handover dates committed in our master commercial contract.',
-    },
-    {
-      icon: Cpu,
-      title: 'In-House MEP Coordination',
-      description:
-        'Comprehensive HVAC, electrical, and structured cabling integrated seamlessly into architectural layouts before site work starts.',
-    },
-    {
-      icon: HeartHandshake,
-      title: 'Dedicated Post-Handover Care',
-      description:
-        'Comprehensive 12-month operational warranty with rapid SLA response for any snagging, maintenance, adjustments, or additions.',
-    },
-  ];
-
   return (
-    <section className="py-12 sm:py-16 bg-[#FAFCF9]">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
-        {/* Header */}
-        <div className="text-center max-w-2xl mx-auto mb-10 sm:mb-12">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#EAF3EE] text-[#2F6146] text-[11px] font-semibold uppercase tracking-wider mb-3">
-            <span>The MapleRoc Advantage</span>
-          </div>
-          <h2 className="font-serif text-3xl sm:text-4xl text-[#1F3D2B] font-normal tracking-tight">
-            Why Choose MapleRoc for Spatial Delivery
+    <section className="bg-[#F3F8F5] py-16 sm:py-24">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <Reveal className="mb-12 sm:mb-16">
+          <h2 className="font-serif text-3xl sm:text-4xl lg:text-[42px] xl:text-[46px] font-medium leading-tight tracking-tight text-[#0D3B2E] whitespace-normal lg:whitespace-nowrap [text-wrap:nowrap]">
+            Why leaders <span className="italic text-emerald-700">choose MapleRoc.</span>
           </h2>
-          <p className="text-stone-600 text-sm sm:text-base mt-2">
-            Built on a quarter-century of engineering consistency, our turnkey model delivers complete peace of mind to enterprise facility heads.
+          <p className="mt-3 max-w-xl text-sm sm:text-base leading-relaxed text-stone-500">
+            Six reasons clients trust MapleRoc with their spaces.
           </p>
-        </div>
+        </Reveal>
 
-        {/* 6 Cards Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-7">
-          {advantages.map((item) => {
-            const Icon = item.icon;
-            return (
-              <div
-                key={item.title}
-                className="bg-white rounded-2xl sm:rounded-3xl border border-stone-200/90 p-6 sm:p-7 shadow-xs hover:shadow-md transition-shadow flex flex-col justify-between"
-              >
+        <div className="grid grid-cols-1 gap-x-10 gap-y-2 md:grid-cols-2 lg:grid-cols-3">
+          {advantages.map((a, i) => (
+            <Reveal key={a.title} delay={(i % 3) * 100} className="group relative overflow-hidden border-t border-[#0D3B2E]/20 py-8 transition-colors duration-300 hover:border-gold">
+              <span className="font-serif text-8xl font-semibold leading-none text-outline-dark transition-transform duration-500 group-hover:-translate-y-1">0{i + 1}</span>
+              <div className="mt-2 flex items-start gap-4">
+                <span className="mt-1 flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#0D3B2E] text-gold transition-transform duration-300 group-hover:rotate-6"><a.icon className="h-5 w-5" /></span>
                 <div>
-                  <div className="w-10 h-10 rounded-xl bg-[#EAF3EE] text-[#2F6146] flex items-center justify-center mb-4">
-                    <Icon className="w-5 h-5 text-[#2F6146]" />
-                  </div>
-                  <h3 className="text-base sm:text-[17px] font-semibold text-stone-900 mb-2">
-                    {item.title}
-                  </h3>
-                  <p className="text-stone-600 text-xs sm:text-[13.5px] leading-relaxed">
-                    {item.description}
-                  </p>
+                  <h3 className="font-serif text-lg font-semibold text-[#0D3B2E]">{a.title}</h3>
+                  <p className="mt-1.5 text-sm leading-relaxed text-stone-500">{a.description}</p>
                 </div>
               </div>
-            );
-          })}
+            </Reveal>
+          ))}
         </div>
-
       </div>
     </section>
   );
 }
-

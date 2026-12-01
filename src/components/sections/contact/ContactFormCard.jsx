@@ -1,5 +1,13 @@
 import { useState } from 'react';
-import { ArrowRight, CheckCircle2 } from 'lucide-react';
+import { ArrowRight, CheckCircle2, ShieldCheck } from 'lucide-react';
+
+const scopeOptions = [
+  'Integrated Furniture',
+  'Interiors',
+  'Architecture',
+  'Turnkey Solutions',
+  'General Consultation',
+];
 
 export default function ContactFormCard() {
   const [formData, setFormData] = useState({
@@ -7,240 +15,210 @@ export default function ContactFormCard() {
     enterprise: '',
     email: '',
     phone: '',
-    discipline: '',
-    scale: '',
-    specifications: '',
-    ndaRequired: false,
+    scope: 'Turnkey Solutions',
+    message: '',
   });
 
   const [submitted, setSubmitted] = useState(false);
+  const [isSubmitting, setIsSubmitting] = useState(false);
 
   const handleChange = (e) => {
-    const { name, value, type, checked } = e.target;
-    setFormData((prev) => ({
-      ...prev,
-      [name]: type === 'checkbox' ? checked : value,
-    }));
+    const { name, value } = e.target;
+    setFormData((prev) => ({ ...prev, [name]: value }));
   };
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    setSubmitted(true);
+    setIsSubmitting(true);
+    setTimeout(() => {
+      setIsSubmitting(false);
+      setSubmitted(true);
+    }, 500);
   };
 
   return (
-    <div className="bg-white rounded-2xl sm:rounded-3xl border border-stone-200/90 shadow-sm p-6 sm:p-8 lg:p-10 flex flex-col justify-between">
-      <div>
-        <span className="text-[10px] font-bold uppercase tracking-wider text-[#2F6146] block mb-1">
-          Direct Engagement Dossier
+    <div className="rounded-2xl sm:rounded-3xl border border-stone-200/90 bg-white p-6 sm:p-8 lg:p-9 shadow-xs">
+      {/* Header */}
+      <div className="border-b border-stone-100 pb-5 mb-5 sm:mb-6">
+        <span className="text-[10px] font-bold uppercase tracking-wider text-emerald-800 block mb-1">
+          Direct Project Inquiry
         </span>
-        <h2 className="font-serif text-2xl sm:text-3xl text-[#1F3D2B] font-normal tracking-tight mb-2">
-          Submit Project Brief or Request Consultation
+        <h2 className="font-serif text-2xl sm:text-3xl font-semibold tracking-tight text-[#0D3B2E]">
+          Send Us a Message
         </h2>
-        <p className="text-stone-600 text-xs sm:text-[13px] leading-relaxed mb-6 sm:mb-8">
-          Direct review by principal spatial directors and senior estimators within 24 working hours.
+        <p className="mt-1.5 text-xs sm:text-sm text-stone-600">
+          Direct review by our founder, Dharmendra Surelia, within 24 working hours.
         </p>
-
-        {submitted ? (
-          <div className="py-12 px-6 text-center rounded-2xl bg-[#F7FAF8] border border-[#DCE8E0]">
-            <div className="w-12 h-12 rounded-full bg-emerald-100 text-[#2F6146] flex items-center justify-center mx-auto mb-4">
-              <CheckCircle2 className="w-6 h-6 text-emerald-600" />
-            </div>
-            <h3 className="font-serif text-xl sm:text-2xl text-[#1F3D2B] font-normal mb-2">
-              Consultation Brief Received
-            </h3>
-            <p className="text-stone-600 text-xs sm:text-sm leading-relaxed max-w-md mx-auto mb-6">
-              Thank you, <strong className="text-stone-900">{formData.fullName}</strong>. Your project specifications have been transmitted directly to Dharmendra Surelia and the senior estimation directorate. We will reach out within 24 working hours.
-            </p>
-            <button
-              type="button"
-              onClick={() => {
-                setSubmitted(false);
-                setFormData({
-                  fullName: '',
-                  enterprise: '',
-                  email: '',
-                  phone: '',
-                  discipline: '',
-                  scale: '',
-                  specifications: '',
-                  ndaRequired: false,
-                });
-              }}
-              className="px-6 py-2 rounded-full bg-[#1F3D2B] text-white text-xs font-medium hover:bg-[#142A1D] transition-colors"
-            >
-              Submit Another Inquiry
-            </button>
-          </div>
-        ) : (
-          <form onSubmit={handleSubmit} className="space-y-4 sm:space-y-5">
-            
-            {/* Row 1: Name & Enterprise */}
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-              <div>
-                <label className="block text-xs font-semibold text-stone-800 mb-1.5">
-                  Full Name / Representation *
-                </label>
-                <input
-                  type="text"
-                  required
-                  name="fullName"
-                  value={formData.fullName}
-                  onChange={handleChange}
-                  placeholder="e.g. Dharmendra Patel"
-                  className="w-full px-4 py-2.5 rounded-xl bg-[#F8FAF9] border border-stone-200 text-xs sm:text-[13px] text-stone-900 placeholder:text-stone-400 focus:outline-none focus:border-[#2F6146] focus:bg-white transition-colors"
-                />
-              </div>
-
-              <div>
-                <label className="block text-xs font-semibold text-stone-800 mb-1.5">
-                  Enterprise / Architectural Practice *
-                </label>
-                <input
-                  type="text"
-                  required
-                  name="enterprise"
-                  value={formData.enterprise}
-                  onChange={handleChange}
-                  placeholder="e.g. Adani Logistics / Architect Associates"
-                  className="w-full px-4 py-2.5 rounded-xl bg-[#F8FAF9] border border-stone-200 text-xs sm:text-[13px] text-stone-900 placeholder:text-stone-400 focus:outline-none focus:border-[#2F6146] focus:bg-white transition-colors"
-                />
-              </div>
-            </div>
-
-            {/* Row 2: Email & Phone */}
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-              <div>
-                <label className="block text-xs font-semibold text-stone-800 mb-1.5">
-                  Corporate Email Address *
-                </label>
-                <input
-                  type="email"
-                  required
-                  name="email"
-                  value={formData.email}
-                  onChange={handleChange}
-                  placeholder="corporate@enterprise.com"
-                  className="w-full px-4 py-2.5 rounded-xl bg-[#F8FAF9] border border-stone-200 text-xs sm:text-[13px] text-stone-900 placeholder:text-stone-400 focus:outline-none focus:border-[#2F6146] focus:bg-white transition-colors"
-                />
-              </div>
-
-              <div>
-                <label className="block text-xs font-semibold text-stone-800 mb-1.5">
-                  Direct Phone / Mobile *
-                </label>
-                <input
-                  type="tel"
-                  required
-                  name="phone"
-                  value={formData.phone}
-                  onChange={handleChange}
-                  placeholder="+91 98250 XXXXX"
-                  className="w-full px-4 py-2.5 rounded-xl bg-[#F8FAF9] border border-stone-200 text-xs sm:text-[13px] text-stone-900 placeholder:text-stone-400 focus:outline-none focus:border-[#2F6146] focus:bg-white transition-colors"
-                />
-              </div>
-            </div>
-
-            {/* Row 3: Project Mandate & Scale Dropdowns */}
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-              <div>
-                <label className="block text-xs font-semibold text-stone-800 mb-1.5">
-                  Project Mandate / Sector *
-                </label>
-                <select
-                  required
-                  name="discipline"
-                  value={formData.discipline}
-                  onChange={handleChange}
-                  className="w-full px-4 py-2.5 rounded-xl bg-[#F8FAF9] border border-stone-200 text-xs sm:text-[13px] text-stone-900 focus:outline-none focus:border-[#2F6146] focus:bg-white transition-colors"
-                >
-                  <option value="">Select execution discipline...</option>
-                  <option value="turnkey">Turnkey Corporate Interior Fitout</option>
-                  <option value="joinery">Bespoke Joinery & Workstations</option>
-                  <option value="mep">Integrated MEP & Civil Contracting</option>
-                  <option value="healthcare">Healthcare & Clinical Facility</option>
-                  <option value="institutional">Institutional Campus & Auditorium</option>
-                  <option value="consulting">Architectural Detailing & PMC</option>
-                </select>
-              </div>
-
-              <div>
-                <label className="block text-xs font-semibold text-stone-800 mb-1.5">
-                  Estimated Area / Scope Scale *
-                </label>
-                <select
-                  required
-                  name="scale"
-                  value={formData.scale}
-                  onChange={handleChange}
-                  className="w-full px-4 py-2.5 rounded-xl bg-[#F8FAF9] border border-stone-200 text-xs sm:text-[13px] text-stone-900 focus:outline-none focus:border-[#2F6146] focus:bg-white transition-colors"
-                >
-                  <option value="">Select carpet area threshold...</option>
-                  <option value="under5k">Under 5,000 Sq.Ft.</option>
-                  <option value="5k-15k">5,000 – 15,000 Sq.Ft.</option>
-                  <option value="15k-50k">15,000 – 50,000 Sq.Ft.</option>
-                  <option value="50k-plus">50,000+ Sq.Ft. Enterprise Fitout</option>
-                  <option value="campus">Campus Masterplan Mandate</option>
-                </select>
-              </div>
-            </div>
-
-            {/* Row 4: Spatial Specifications Textarea */}
-            <div>
-              <div className="flex items-center justify-between mb-1.5">
-                <label className="text-xs font-semibold text-stone-800">
-                  Spatial Specifications & Site Readlines
-                </label>
-                <span className="text-[10px] text-stone-400">
-                  500 characters max
-                </span>
-              </div>
-              <textarea
-                rows={4}
-                maxLength={500}
-                name="specifications"
-                value={formData.specifications}
-                onChange={handleChange}
-                placeholder="Specify current site condition (bare shell, warm shell, retrofit), expected handover quarter, civil or workstation constraints, or tender/reference numbers..."
-                className="w-full px-4 py-2.5 rounded-xl bg-[#F8FAF9] border border-stone-200 text-xs sm:text-[13px] text-stone-900 placeholder:text-stone-400 focus:outline-none focus:border-[#2F6146] focus:bg-white transition-colors resize-none"
-              ></textarea>
-            </div>
-
-            {/* Row 5: NDA Checkbox */}
-            <div className="flex items-start gap-2.5 p-3 rounded-xl bg-[#F8FAF9] border border-stone-200/80">
-              <input
-                type="checkbox"
-                id="ndaCheckbox"
-                name="ndaRequired"
-                checked={formData.ndaRequired}
-                onChange={handleChange}
-                className="mt-0.5 w-4 h-4 rounded text-[#2F6146] focus:ring-[#2F6146]"
-              />
-              <label htmlFor="ndaCheckbox" className="text-xs text-stone-700 leading-snug cursor-pointer">
-                Require Mutual Non-Disclosure Agreement (NDA) before sharing proprietary layouts or architectural CAD drawings.
-              </label>
-            </div>
-
-            {/* Row 6: Submit Button */}
-            <button
-              type="submit"
-              className="w-full py-3.5 rounded-full bg-[#1F3D2B] hover:bg-[#142A1D] text-white text-xs sm:text-sm font-semibold uppercase tracking-wider transition-colors shadow-xs flex items-center justify-center gap-2 cursor-pointer"
-            >
-              <span>Transmit Consultation Brief</span>
-              <ArrowRight className="w-4 h-4" />
-            </button>
-
-            {/* Privacy Guarantee Note */}
-            <div className="pt-2 flex items-center justify-center gap-2 text-[11px] text-stone-500 text-center">
-              <CheckCircle2 className="w-3.5 h-3.5 text-[#2F6146] shrink-0" />
-              <span>100% Client Privacy Guarantee. Project drawings and BOQ estimates protected by executive protocol.</span>
-            </div>
-
-          </form>
-        )}
-
       </div>
+
+      {submitted ? (
+        <div className="py-12 px-6 text-center rounded-2xl bg-[#F4F8F5] border border-emerald-200/80">
+          <div className="w-12 h-12 rounded-full bg-emerald-100 text-emerald-800 flex items-center justify-center mx-auto mb-3.5 shadow-xs border border-emerald-300">
+            <CheckCircle2 className="w-6 h-6 text-emerald-700" />
+          </div>
+          <h3 className="font-serif text-xl sm:text-2xl text-[#0D3B2E] font-semibold mb-2">
+            Inquiry Received
+          </h3>
+          <p className="text-stone-700 text-xs sm:text-sm leading-relaxed max-w-md mx-auto mb-6">
+            Thank you, <strong className="text-[#0D3B2E]">{formData.fullName}</strong>. Your project mandate for{' '}
+            <strong className="text-emerald-800">{formData.enterprise || 'your practice'}</strong> has been transmitted directly to our directorate. We will reach out within 24 working hours.
+          </p>
+          <button
+            type="button"
+            onClick={() => {
+              setSubmitted(false);
+              setFormData({
+                fullName: '',
+                enterprise: '',
+                email: '',
+                phone: '',
+                scope: 'Turnkey Solutions',
+                message: '',
+              });
+            }}
+            className="cursor-pointer px-6 py-2.5 rounded-full bg-[#0D3B2E] text-white text-xs font-semibold hover:bg-[#08281E] transition-all"
+          >
+            Send Another Message
+          </button>
+        </div>
+      ) : (
+        <form onSubmit={handleSubmit} className="space-y-4 sm:space-y-5">
+          
+          {/* Quick Scope Pills */}
+          <div>
+            <label className="block text-xs font-semibold text-stone-700 mb-2">
+              Select Execution Scope
+            </label>
+            <div className="flex flex-wrap gap-2">
+              {scopeOptions.map((item) => {
+                const isSelected = formData.scope === item;
+                return (
+                  <button
+                    key={item}
+                    type="button"
+                    onClick={() => setFormData((prev) => ({ ...prev, scope: item }))}
+                    className={`cursor-pointer rounded-full px-3.5 py-1.5 text-xs font-semibold transition-all duration-300 ${
+                      isSelected
+                        ? 'border border-[#0D3B2E] bg-[#0D3B2E] text-white shadow-xs'
+                        : 'border border-stone-200 bg-[#F8FAF9] text-stone-700 hover:border-emerald-600 hover:bg-white'
+                    }`}
+                  >
+                    {item}
+                  </button>
+                );
+              })}
+            </div>
+          </div>
+
+          {/* Row: Name & Enterprise */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+            <div>
+              <label className="block text-xs font-semibold text-stone-700 mb-1">
+                Full Name *
+              </label>
+              <input
+                type="text"
+                required
+                name="fullName"
+                value={formData.fullName}
+                onChange={handleChange}
+                placeholder="e.g. Dharmendra Patel"
+                className="w-full px-3.5 py-2.5 rounded-xl bg-[#F8FAF9] border border-stone-200 text-xs sm:text-[13px] text-stone-900 placeholder:text-stone-400 focus:outline-none focus:border-emerald-700 focus:bg-white transition-all"
+              />
+            </div>
+
+            <div>
+              <label className="block text-xs font-semibold text-stone-700 mb-1">
+                Enterprise / Practice *
+              </label>
+              <input
+                type="text"
+                required
+                name="enterprise"
+                value={formData.enterprise}
+                onChange={handleChange}
+                placeholder="e.g. Your Company / Architect Associates"
+                className="w-full px-3.5 py-2.5 rounded-xl bg-[#F8FAF9] border border-stone-200 text-xs sm:text-[13px] text-stone-900 placeholder:text-stone-400 focus:outline-none focus:border-emerald-700 focus:bg-white transition-all"
+              />
+            </div>
+          </div>
+
+          {/* Row: Email & Phone */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+            <div>
+              <label className="block text-xs font-semibold text-stone-700 mb-1">
+                Email Address *
+              </label>
+              <input
+                type="email"
+                required
+                name="email"
+                value={formData.email}
+                onChange={handleChange}
+                placeholder="director@enterprise.com"
+                className="w-full px-3.5 py-2.5 rounded-xl bg-[#F8FAF9] border border-stone-200 text-xs sm:text-[13px] text-stone-900 placeholder:text-stone-400 focus:outline-none focus:border-emerald-700 focus:bg-white transition-all"
+              />
+            </div>
+
+            <div>
+              <label className="block text-xs font-semibold text-stone-700 mb-1">
+                Phone / WhatsApp *
+              </label>
+              <input
+                type="tel"
+                required
+                name="phone"
+                value={formData.phone}
+                onChange={handleChange}
+                placeholder="+91 98250 XXXXX"
+                className="w-full px-3.5 py-2.5 rounded-xl bg-[#F8FAF9] border border-stone-200 text-xs sm:text-[13px] text-stone-900 placeholder:text-stone-400 focus:outline-none focus:border-emerald-700 focus:bg-white transition-all"
+              />
+            </div>
+          </div>
+
+          {/* Message / Scope Textarea */}
+          <div>
+            <label className="block text-xs font-semibold text-stone-700 mb-1">
+              Project Details / Floorplate Requirements
+            </label>
+            <textarea
+              rows={4}
+              name="message"
+              value={formData.message}
+              onChange={handleChange}
+              placeholder="Tell us about your project location, estimated carpet area, target completion timeline, or any specific workstation requirements..."
+              className="w-full px-3.5 py-2.5 rounded-xl bg-[#F8FAF9] border border-stone-200 text-xs sm:text-[13px] text-stone-900 placeholder:text-stone-400 focus:outline-none focus:border-emerald-700 focus:bg-white transition-all resize-none"
+            ></textarea>
+          </div>
+
+          {/* Submit Button */}
+          <button
+            type="submit"
+            disabled={isSubmitting}
+            className="cursor-pointer group relative w-full rounded-full bg-[#0D3B2E] py-3.5 px-6 text-xs sm:text-sm font-semibold uppercase tracking-wider text-white shadow-md transition-all duration-300 hover:bg-[#08281E] hover:shadow-lg hover:-translate-y-0.5 disabled:opacity-70 flex items-center justify-center gap-2"
+          >
+            {isSubmitting ? (
+              <span className="flex items-center gap-2">
+                <span className="h-4 w-4 animate-spin rounded-full border-2 border-white border-t-transparent" />
+                <span>Sending Message...</span>
+              </span>
+            ) : (
+              <>
+                <span>Send Inquiry to Directorate</span>
+                <ArrowRight className="h-4 w-4 text-gold transition-transform group-hover:translate-x-1" />
+              </>
+            )}
+          </button>
+
+          {/* Simple Reassurance */}
+          <div className="pt-1 flex items-center justify-center gap-2 text-[11px] text-stone-400 text-center">
+            <ShieldCheck className="h-3.5 w-3.5 text-emerald-700 shrink-0" />
+            <span>100% Client Confidentiality · Direct directorate review within 24 hours</span>
+          </div>
+
+        </form>
+      )}
+
     </div>
   );
 }
-

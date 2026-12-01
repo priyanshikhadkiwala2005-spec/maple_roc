@@ -1,6 +1,5 @@
 import AboutHero from '../components/sections/about/AboutHero';
-import AboutStats from '../components/sections/about/AboutStats';
-import CoreEthosSection from '../components/sections/about/CoreEthosSection';
+import AboutStory from '../components/sections/about/AboutStory';
 import TimelineSection from '../components/sections/about/TimelineSection';
 import FourDisciplinesAbout from '../components/sections/about/FourDisciplinesAbout';
 import AccountabilityAbout from '../components/sections/about/AccountabilityAbout';
@@ -11,8 +10,7 @@ export default function AboutPage() {
   return (
     <>
       <AboutHero />
-      <AboutStats />
-      <CoreEthosSection />
+      <AboutStory />
       <TimelineSection />
       <FourDisciplinesAbout />
       <AccountabilityAbout />

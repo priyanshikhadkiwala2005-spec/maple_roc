@@ -1,147 +1,76 @@
-import { ArrowUpRight, CheckCircle2 } from 'lucide-react';
+import { ArrowUpRight, CheckCircle2, Star } from 'lucide-react';
+import Reveal from '../../common/Reveal';
+
+const thumbs = [
+  '/images/hd/image-15-healthcare-clinic.jpg',
+  '/images/hd/image-16-hospital-icu-ward.jpg',
+  '/images/hd/image-18-clinic-lobby-reception.jpg',
+];
+
+const specs = [
+  { t: 'Turnkey Execution', d: 'Civil construction works, electrical systems & LAN cabling, fire safety systems and false ceiling installation.' },
+  { t: 'Custom Furniture Manufacturing', d: 'Custom-made furniture and joinery designed around your space, vision and brand.' },
+  { t: 'Audio-Visual Integration', d: 'Integrated AV, with on-site supervision & project management through to handover.' },
+];
 
 export default function FeaturedProjectCard() {
-  const thumbnails = [
-    { src: '/images/image-15-healthcare-clinic.jpg', alt: 'Healthcare Clinic Facility' },
-    { src: '/images/image-16-hospital-icu-ward.jpg', alt: 'Specialized Ward Fitout' },
-    { src: '/images/image-18-clinic-lobby-reception.jpg', alt: 'Clinic Reception & Waiting Lobby' },
-  ];
-
   return (
-    <section id="featured-project" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-12 sm:mb-16">
-      <div className="bg-white rounded-2xl sm:rounded-3xl border border-stone-200/90 shadow-xs p-6 sm:p-8 lg:p-10">
-        
-        {/* Top Header Row */}
-        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-5 mb-6 sm:mb-8 border-b border-stone-100">
-          <div className="flex items-center gap-2">
-            <span className="text-amber-500 text-sm">★</span>
-            <span className="text-xs font-bold uppercase tracking-wider text-[#2F6146]">
-              Featured Turnkey Build
-            </span>
-          </div>
-          <span className="text-xs text-stone-500 font-medium">
-            Handover Certificate Issued: March 2026
-          </span>
-        </div>
+    <section id="featured-project" className="bg-[#FAFCF9] py-12 sm:py-16">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <Reveal direction="zoom" className="relative isolate overflow-hidden rounded-[2rem] text-white shadow-2xl">
+          <img src="/images/hd/image-3-conference-hall.jpg" alt="Executive Boardroom and Headquarters Suite" className="absolute inset-0 -z-10 h-full w-full object-cover" loading="lazy" />
+          <div className="absolute inset-0 -z-10 bg-gradient-to-r from-[#06221A] via-[#06221A]/88 to-[#06221A]/35" />
 
-        {/* Main 2-Column Content */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
-          
-          {/* Left Column: Main Image + 3 Thumbnails */}
-          <div className="lg:col-span-6 space-y-3 sm:space-y-4">
-            <div className="relative rounded-2xl overflow-hidden aspect-16/10 bg-stone-100 border border-stone-200/80 shadow-xs">
-              <img
-                src="/images/image-3-conference-hall.jpg"
-                alt="Executive Boardroom and Headquarters Suite by MapleRoc"
-                className="w-full h-full object-cover"
-                loading="eager"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-stone-900/50 via-transparent to-transparent pointer-events-none" />
-
-              <div className="absolute bottom-3 left-3 bg-white/95 backdrop-blur-xs px-3 py-1 rounded-full text-[11px] font-semibold text-stone-900 border border-white/70 shadow-xs flex items-center gap-1.5">
-                <span className="w-2 h-2 rounded-full bg-emerald-500"></span>
-                <span>100% On-Time Turnkey Delivery</span>
-              </div>
-            </div>
-
-            {/* 3 Thumbnails Row */}
-            <div className="grid grid-cols-3 gap-3">
-              {thumbnails.map((thumb) => (
-                <div
-                  key={thumb.alt}
-                  className="rounded-xl overflow-hidden aspect-4/3 border border-stone-200/80 bg-stone-100 hover:opacity-90 transition-opacity"
-                >
-                  <img
-                    src={thumb.src}
-                    alt={thumb.alt}
-                    className="w-full h-full object-cover"
-                    loading="lazy"
-                  />
-                </div>
-              ))}
-            </div>
-          </div>
-
-          {/* Right Column: Project Details & Client Testimonial */}
-          <div className="lg:col-span-6 flex flex-col justify-between">
-            <div>
-              <span className="text-[11px] font-bold text-[#2F6146] uppercase tracking-wider block mb-2">
-                Corporate Workplace | Turnkey Fitout
-              </span>
-
-              <h3 className="font-serif text-2xl sm:text-3xl lg:text-[32px] text-[#1F3D2B] font-normal tracking-tight leading-tight mb-3">
-                Executive Boardroom & High-Density Headquarters
-              </h3>
-
-              <p className="text-stone-600 text-xs sm:text-[13.5px] leading-relaxed mb-6">
-                Delivered turnkey in 72 days for a Fortune 500 enterprise. Full scope encompassed architectural layouts, custom acoustic wall panelling, motorized board table with hidden AV connections, HVAC balancing, and 120 ergonomic workstations.
-              </p>
-
-              {/* 3 Spec Callout Cards */}
-              <div className="space-y-3 mb-6">
-                <div className="flex items-start gap-2.5 p-3 rounded-xl bg-[#F7FAF8] border border-stone-200/60">
-                  <CheckCircle2 className="w-4 h-4 text-[#2F6146] shrink-0 mt-0.5" />
-                  <div>
-                    <h5 className="text-xs font-semibold text-stone-900">
-                      18,500 Sq.Ft. Turnkey Execution
-                    </h5>
-                    <p className="text-stone-500 text-[11px] leading-relaxed">
-                      Full civil, electrical, MEP, HVAC, and access-controlled acoustic glass partitions.
-                    </p>
-                  </div>
-                </div>
-
-                <div className="flex items-start gap-2.5 p-3 rounded-xl bg-[#F7FAF8] border border-stone-200/60">
-                  <CheckCircle2 className="w-4 h-4 text-[#2F6146] shrink-0 mt-0.5" />
-                  <div>
-                    <h5 className="text-xs font-semibold text-stone-900">
-                      Custom Joinery & Acoustic Panelling
-                    </h5>
-                    <p className="text-stone-500 text-[11px] leading-relaxed">
-                      Solid American walnut veneer, NRC 0.85 acoustic fabric walls, and motorized pop-up sockets.
-                    </p>
-                  </div>
-                </div>
-
-                <div className="flex items-start gap-2.5 p-3 rounded-xl bg-[#F7FAF8] border border-stone-200/60">
-                  <CheckCircle2 className="w-4 h-4 text-[#2F6146] shrink-0 mt-0.5" />
-                  <div>
-                    <h5 className="text-xs font-semibold text-stone-900">
-                      Zero Handover Snags on Day 1
-                    </h5>
-                    <p className="text-stone-500 text-[11px] leading-relaxed">
-                      100% pre-commissioned AV, air balancing, and statutory fire compliance certification.
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            {/* Testimonial Quote Box */}
-            <div className="bg-[#F1F6F3] border border-[#D5E4DB] rounded-2xl p-4 sm:p-5">
-              <p className="italic text-xs sm:text-[13px] text-stone-700 leading-relaxed mb-3">
-                &ldquo;MapleRoc delivered our new corporate floor 10 days ahead of schedule with zero change-orders. The bespoke board table and acoustic detailing surpassed our global benchmarks.&rdquo;
-              </p>
-              <div className="flex items-center justify-between gap-2 pt-2 border-t border-[#D5E4DB]">
-                <span className="text-[11px] font-semibold text-stone-800">
-                  VP Corporate Real Estate, Enterprise Client
+          <div className="grid grid-cols-1 gap-10 p-6 sm:p-10 lg:grid-cols-12 lg:p-14">
+            <div className="lg:col-span-7">
+              <div className="flex flex-wrap items-center gap-3">
+                <span className="inline-flex items-center gap-1.5 rounded-full bg-gold px-3 py-1 text-[10px] font-bold uppercase tracking-widest text-[#06221A]">
+                  <Star className="h-3 w-3 fill-[#06221A]" /> Featured Turnkey Build
                 </span>
-                <a
-                  href="#contact"
-                  className="inline-flex items-center gap-1 text-[11px] font-semibold text-[#2F6146] hover:text-[#1F3D2B]"
-                >
-                  <span>Explore Full Case Study</span>
-                  <ArrowUpRight className="w-3.5 h-3.5" />
-                </a>
+                <span className="text-[11px] text-emerald-100/70">Single-Window Execution</span>
               </div>
+              <div className="mt-6 text-[11px] font-semibold uppercase tracking-[0.2em] text-gold">Corporate Workplace | Turnkey Fitout</div>
+              <h3 className="mt-2 font-serif text-3xl font-medium leading-tight sm:text-5xl">
+                Executive Boardroom & <span className="italic text-gold-gradient">High-Density Headquarters</span>
+              </h3>
+              <p className="mt-5 max-w-xl text-sm leading-relaxed text-emerald-50/80 sm:text-base">
+                Fully integrated project execution under one roof — from the first site survey to the final handover. Scope covers architectural layouts, civil and electrical works, false ceiling, custom furniture and audio-visual integration.
+              </p>
+
+              <div className="mt-8 flex gap-3">
+                {thumbs.map((src) => (
+                  <img key={src} src={src} alt="" loading="lazy" className="h-20 w-28 rounded-xl border border-white/20 object-cover transition-transform duration-300 hover:-translate-y-1 sm:h-24 sm:w-36" />
+                ))}
+              </div>
+
+              <figure className="mt-8 max-w-xl border-l-2 border-gold pl-5">
+                <blockquote className="font-serif text-base italic leading-relaxed text-white sm:text-lg">
+                  &ldquo;You don&apos;t need the light… perseverance will still take you to the top.&rdquo;
+                </blockquote>
+                <figcaption className="mt-2 text-[11px] uppercase tracking-widest text-gold">MapleRoc · Our Commitment</figcaption>
+              </figure>
             </div>
 
+            <div className="flex flex-col justify-end gap-3 lg:col-span-5">
+              {specs.map((s, i) => (
+                <Reveal key={s.t} delay={i * 120} className="rounded-2xl border border-white/20 bg-white/10 p-5 backdrop-blur-xl transition-colors duration-300 hover:border-gold/60">
+                  <div className="flex gap-3">
+                    <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-gold" />
+                    <div>
+                      <h5 className="font-serif text-base font-semibold">{s.t}</h5>
+                      <p className="mt-1 text-xs leading-relaxed text-emerald-50/75">{s.d}</p>
+                    </div>
+                  </div>
+                </Reveal>
+              ))}
+              <a href="#contact" className="group mt-2 inline-flex items-center justify-between rounded-full bg-gold px-6 py-3.5 text-sm font-semibold text-[#06221A] transition-all hover:bg-[#6ee7b7]">
+                Explore Full Case Study
+                <ArrowUpRight className="h-4 w-4 transition-transform group-hover:rotate-45" />
+              </a>
+            </div>
           </div>
-
-        </div>
-
+        </Reveal>
       </div>
     </section>
   );
 }
-

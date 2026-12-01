@@ -10,6 +10,39 @@ import ClientsPage from './pages/ClientsPage';
 import InsightsPage from './pages/InsightsPage';
 import ContactPage from './pages/ContactPage';
 
+const REVEAL_SELECTOR = [
+  'main > section:not(:first-child) h2',
+  'main > section:not(:first-child) .grid > *',
+].join(',');
+
+function useScrollReveal(page) {
+  useEffect(() => {
+    const targets = [...document.querySelectorAll(REVEAL_SELECTOR)].filter(
+      (el) => !el.classList.contains('reveal') && !el.closest('.reveal')
+    );
+    if (!targets.length) return undefined;
+    const io = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          const el = entry.target;
+          io.unobserve(el);
+          el.classList.remove('rv');
+          el.classList.add('rv-in');
+        });
+      },
+      { threshold: 0.1, rootMargin: '0px 0px -40px 0px' }
+    );
+    targets.forEach((el) => {
+      const idx = el.parentElement ? [...el.parentElement.children].indexOf(el) : 0;
+      el.style.setProperty('--rv-delay', `${Math.min(idx, 5) * 90}ms`);
+      el.classList.add('rv');
+      io.observe(el);
+    });
+    return () => io.disconnect();
+  }, [page]);
+}
+
 export default function App() {
   const [currentPage, setCurrentPage] = useState('home');
 
@@ -43,6 +76,8 @@ export default function App() {
     return () => window.removeEventListener('popstate', handleUrlRoute);
   }, []);
 
+  useScrollReveal(currentPage);
+
   const navigateTo = (page) => {
     setCurrentPage(page);
     if (page === 'about') {
@@ -67,6 +102,7 @@ export default function App() {
 
   return (
     <div className="min-h-screen bg-[#FAFCF9] flex flex-col font-sans overflow-x-hidden">
+      <div className="scroll-progress" aria-hidden="true" />
       <Navbar currentPage={currentPage} onNavigate={navigateTo} />
       <main className="flex-1">
         {currentPage === 'about' && <AboutPage onNavigate={navigateTo} />}

@@ -1,70 +1,82 @@
-import { ArrowRight, ArrowUpRight, Phone, MapPin, User } from 'lucide-react';
+import { ArrowRight, ArrowUpRight, Phone, MapPin, User, Sparkles } from 'lucide-react';
+import Reveal from '../../common/Reveal';
 
 export default function PartnerCtaBanner() {
   return (
-    <section className="py-12 sm:py-16">
+    <section className="py-16 sm:py-20 bg-[#FAFCF9]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="bg-[#132A1C] rounded-2xl sm:rounded-3xl p-8 sm:p-12 lg:p-16 text-white relative overflow-hidden shadow-xl border border-[#1d3d29]">
-          
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center relative z-10">
+        <Reveal
+          direction="zoom"
+          className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-[#0D3B2E] via-[#083327] to-[#041D16] p-8 sm:p-12 lg:p-16 text-white shadow-2xl border border-emerald-500/25"
+        >
+          {/* Subtle ambient lighting */}
+          <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10 overflow-hidden">
+            <div className="absolute -right-20 -top-20 h-72 w-72 rounded-full bg-emerald-400/15 blur-3xl" />
+            <div className="absolute -left-20 -bottom-20 h-72 w-72 rounded-full bg-emerald-950/60 blur-3xl" />
+          </div>
+
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center relative z-10">
             
             {/* Left Content */}
             <div className="lg:col-span-7">
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/20 text-emerald-300 text-[11px] font-semibold uppercase tracking-wider mb-4">
-                <span>Official Brand Partners</span>
+              <div className="inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-950/60 px-4 py-1.5 text-[11px] font-semibold uppercase tracking-[0.2em] text-emerald-300 backdrop-blur-md mb-5">
+                <span className="h-1.5 w-1.5 rounded-full bg-gold animate-pulse" />
+                Associate Brands
               </div>
 
-              <h2 className="font-serif text-3xl sm:text-4xl lg:text-[42px] font-normal tracking-tight mb-4 leading-tight">
-                Request Official Brand Catalogs & Spatial Mockup
+              <h2 className="font-serif text-3xl sm:text-4xl lg:text-[44px] font-medium tracking-tight mb-4 leading-tight">
+                Request Official Brand Catalogs &{' '}
+                <span className="italic font-normal text-gold-gradient">Spatial Mockup.</span>
               </h2>
 
-              <p className="text-stone-300 text-sm sm:text-base leading-relaxed mb-8 max-w-xl">
-                Looking to specify Haworth, HNI, or Okamura for your new corporate fitout? Speak with our senior product consultants for line-item pricing and physical sample delivery.
+              <p className="text-emerald-50/80 text-sm sm:text-base leading-relaxed mb-8 max-w-xl">
+                Looking for SOS, Haworth, or Geeken furniture for your new project? Speak with us — we fulfil ready made as well as customized ranges as per your choice and budget.
               </p>
 
-              <div className="flex flex-wrap items-center gap-4">
+              <div className="flex flex-wrap items-center gap-3.5">
                 <a
                   href="#contact"
-                  className="inline-flex items-center gap-2 px-7 py-3 rounded-full bg-white hover:bg-stone-100 text-[#132A1C] text-xs sm:text-sm font-semibold transition-colors shadow-xs"
+                  className="group inline-flex items-center gap-2 rounded-full bg-gold px-7 py-3.5 text-sm font-semibold text-[#04170F] shadow-[0_10px_35px_-10px_rgba(52,211,153,0.6)] transition-all duration-300 hover:bg-[#6ee7b7] hover:-translate-y-0.5"
                 >
                   <span>Request Official Catalog & Pricing</span>
-                  <ArrowRight className="w-4 h-4 text-[#132A1C]" />
+                  <ArrowRight className="w-4 h-4 text-[#04170F] transition-transform group-hover:translate-x-1" />
                 </a>
 
                 <a
                   href="#contact"
-                  className="inline-flex items-center gap-2 px-6 py-3 rounded-full border border-white/30 hover:border-white/60 bg-white/5 hover:bg-white/10 text-white text-xs sm:text-sm font-medium transition-colors"
+                  className="group inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/10 hover:bg-white/20 px-6 py-3.5 text-sm font-semibold text-white backdrop-blur-md transition-all duration-300 hover:border-gold/50 hover:-translate-y-0.5"
                 >
                   <span>Book In-Shell Spatial Mockup</span>
-                  <ArrowUpRight className="w-4 h-4 text-emerald-400" />
+                  <ArrowUpRight className="w-4 h-4 text-emerald-300 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                 </a>
               </div>
             </div>
 
             {/* Right Card: Direct Procurement Desk */}
-            <div className="lg:col-span-5 bg-white/5 backdrop-blur-md border border-white/15 rounded-2xl p-6 sm:p-7 space-y-4">
+            <div className="lg:col-span-5 bg-black/35 backdrop-blur-xl border border-white/15 rounded-3xl p-6 sm:p-8 space-y-5 shadow-2xl">
               <div>
-                <span className="text-[10px] font-bold uppercase tracking-widest text-emerald-400 block mb-1">
+                <span className="text-[10px] font-mono font-bold uppercase tracking-widest text-gold block mb-1.5 flex items-center gap-1.5">
+                  <Sparkles className="h-3 w-3 text-gold" />
                   Direct Procurement Desk
                 </span>
                 <a
                   href="tel:+917359551555"
-                  className="text-xl sm:text-2xl font-bold text-white hover:text-emerald-300 flex items-center gap-2.5 transition-colors"
+                  className="text-2xl sm:text-3xl font-bold font-serif text-white hover:text-gold flex items-center gap-2.5 transition-colors"
                 >
-                  <Phone className="w-5 h-5 text-emerald-400" />
+                  <Phone className="w-6 h-6 text-gold" />
                   <span>+91 73595 51555</span>
                 </a>
               </div>
 
-              <div className="pt-2 border-t border-white/10 space-y-2.5 text-xs text-stone-300">
-                <div className="flex items-center gap-2">
-                  <User className="w-3.5 h-3.5 text-emerald-400 shrink-0" />
+              <div className="pt-3 border-t border-white/15 space-y-3 text-xs text-emerald-100/80">
+                <div className="flex items-center gap-2.5">
+                  <User className="w-4 h-4 text-gold shrink-0" />
                   <span>
-                    Founder: <strong className="text-white font-medium">Dharmendra Surelia</strong>
+                    Founder &amp; Proprietor: <strong className="text-white font-medium">Dharmendra Surelia</strong>
                   </span>
                 </div>
-                <div className="flex items-start gap-2">
-                  <MapPin className="w-3.5 h-3.5 text-emerald-400 shrink-0 mt-0.5" />
+                <div className="flex items-start gap-2.5">
+                  <MapPin className="w-4 h-4 text-gold shrink-0 mt-0.5" />
                   <span className="leading-relaxed">
                     B-311, Alpha Arcades, MIPCO Chowkdi, G.I.D.C., Bharuch – 392015, Gujarat, India
                   </span>
@@ -74,9 +86,8 @@ export default function PartnerCtaBanner() {
 
           </div>
 
-        </div>
+        </Reveal>
       </div>
     </section>
   );
 }
-

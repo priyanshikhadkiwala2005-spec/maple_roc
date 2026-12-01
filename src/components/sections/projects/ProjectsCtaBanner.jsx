@@ -19,7 +19,7 @@ export default function ProjectsCtaBanner() {
 
             {/* Description */}
             <p className="text-stone-300 text-sm sm:text-base leading-relaxed mb-8 max-w-2xl">
-              Speak directly with our senior project directors. Receive a customized spatial feasibility assessment and line-item budget estimate within 48 hours.
+              Speak directly with our team. From first site survey to final handover, we offer single-point accountability for every project we undertake.
             </p>
 
             {/* Action Buttons */}
@@ -45,11 +45,11 @@ export default function ProjectsCtaBanner() {
             <div className="flex flex-wrap items-center gap-6 pt-6 border-t border-white/15">
               <div className="flex items-center gap-2 text-xs sm:text-[13px] text-stone-300 font-medium">
                 <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
-                <span>Fixed Price Handover Guarantee</span>
+                <span>Time-Bound Delivery</span>
               </div>
               <div className="flex items-center gap-2 text-xs sm:text-[13px] text-stone-300 font-medium">
                 <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
-                <span>Confidential NDA Protected Feasibility</span>
+                <span>Cost-Efficient Solutions</span>
               </div>
             </div>
 

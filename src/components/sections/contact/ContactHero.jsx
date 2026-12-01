@@ -1,104 +1,63 @@
-import { Clock, ShieldCheck, MapPin } from 'lucide-react';
+import { Phone, Mail, MessageSquare } from 'lucide-react';
 
 export default function ContactHero() {
-  const highlights = [
-    {
-      icon: Clock,
-      value: '24-Hour',
-      label: 'Fast-Track Feasibility Turnaround',
-    },
-    {
-      icon: ShieldCheck,
-      value: 'Director-Led',
-      label: 'Direct Technical Spatial Sessions',
-    },
-    {
-      icon: MapPin,
-      value: 'Bharuch HQ',
-      label: '& Regional Field Stations',
-    },
-  ];
-
   return (
-    <section className="relative pt-6 sm:pt-10 pb-10 sm:pb-14 overflow-hidden">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
-          
-          {/* Left Column: Heading, Subtitle & Highlights */}
-          <div className="lg:col-span-7 flex flex-col justify-center">
-            
-            {/* Top Pill Badge */}
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#EAF3EE] border border-[#D1E5D9] text-[#2F6146] text-[11px] sm:text-xs font-semibold tracking-wider uppercase mb-5 w-fit">
-              <span className="w-1.5 h-1.5 rounded-full bg-[#2F6146]"></span>
-              <span>Architectural Feasibility & Turnkey Consultation</span>
-            </div>
+    <section className="relative overflow-hidden bg-[#FAFCF9] pt-28 pb-8 sm:pt-36 sm:pb-10">
+      {/* Subtle ambient lighting */}
+      <div
+        className="pointer-events-none absolute -top-40 right-0 h-[400px] w-[400px] rounded-full opacity-30 blur-3xl"
+        style={{ background: 'radial-gradient(circle, rgba(52,211,153,0.2) 0%, rgba(13,59,46,0) 70%)' }}
+      />
 
-            {/* Main Headline */}
-            <h1 className="font-serif text-3xl sm:text-4xl lg:text-[46px] xl:text-[52px] font-normal tracking-tight text-[#132A1C] leading-[1.15] mb-5">
-              Begin Your Architectural Dialogue with MapleRoc.
-            </h1>
+      <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        {/* Top Badge */}
+        <div className="inline-flex items-center gap-2 rounded-full border border-emerald-800/20 bg-emerald-900/10 px-3.5 py-1 text-[11px] font-semibold uppercase tracking-wider text-emerald-800">
+          <span className="h-1.5 w-1.5 rounded-full bg-emerald-600 animate-pulse" />
+          Direct Executive Consultation
+        </div>
 
-            {/* Paragraph Subtitle */}
-            <p className="text-stone-600 text-sm sm:text-base leading-relaxed mb-8 max-w-2xl">
-              Whether commissioning a corporate turnkey headquarters, consulting on specialized MEP engineering, or procuring BIFMA-certified systems across Western India, our executive spatial directors are directly accessible.
-            </p>
+        {/* Headline: Single line on desktop */}
+        <h1 className="mt-2 font-serif text-2xl sm:text-3xl md:text-4xl lg:text-[34px] xl:text-[40px] 2xl:text-[44px] font-medium tracking-tight text-[#0D3B2E] leading-tight lg:leading-none whitespace-normal lg-force-nowrap">
+          Let&apos;s bring{' '}
+          <span className="italic text-emerald-700">
+            your vision to life.
+          </span>
+        </h1>
 
-            {/* 3 Highlight Badges */}
-            <div className="grid grid-cols-1 sm:grid-cols-3 gap-3.5 pt-6 border-t border-stone-200/80">
-              {highlights.map((item) => {
-                const IconComponent = item.icon;
-                return (
-                  <div
-                    key={item.value}
-                    className="p-3.5 rounded-xl bg-white border border-stone-200/80 shadow-2xs"
-                  >
-                    <div className="flex items-center gap-2 mb-1 text-[#2F6146]">
-                      <IconComponent className="w-4 h-4" />
-                      <span className="font-serif text-lg font-bold text-[#1F3D2B]">
-                        {item.value}
-                      </span>
-                    </div>
-                    <p className="text-[11px] text-stone-500 font-medium leading-snug">
-                      {item.label}
-                    </p>
-                  </div>
-                );
-              })}
-            </div>
+        {/* Subtitle: Single line on desktop */}
+        <p className="mt-3.5 text-sm sm:text-base lg:text-[15px] xl:text-[16px] 2xl:text-[17px] leading-relaxed text-stone-600 whitespace-normal lg-force-nowrap">
+          Planning a new office, renovating an existing facility, or need a complete turnkey solution? Our team is here to help.
+        </p>
 
-          </div>
+        {/* Quick Direct Touchpoint Chips */}
+        <div className="mt-6 flex flex-wrap items-center gap-3">
+          <a
+            href="tel:+917359551555"
+            className="group inline-flex items-center gap-2 rounded-full bg-[#0D3B2E] px-5 py-2.5 text-xs sm:text-sm font-semibold text-white shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#08281E]"
+          >
+            <Phone className="h-3.5 w-3.5 text-gold" />
+            <span>+91 73595 51555</span>
+          </a>
 
-          {/* Right Column: Hero Visual Card */}
-          <div className="lg:col-span-5">
-            <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden shadow-xl border border-stone-200/80 bg-stone-100 aspect-4/3 sm:aspect-5/4 lg:aspect-4/3">
-              <img
-                src="/images/image-1-meeting-room.jpg"
-                alt="MapleRoc Corporate Secretariat Conference Room"
-                className="w-full h-full object-cover"
-                loading="eager"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-stone-900/60 via-transparent to-transparent pointer-events-none" />
+          <a
+            href="https://wa.me/917359551555"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-50 px-5 py-2.5 text-xs sm:text-sm font-semibold text-emerald-800 transition-all duration-300 hover:-translate-y-0.5 hover:bg-emerald-100"
+          >
+            <MessageSquare className="h-3.5 w-3.5 text-emerald-600" />
+            <span>WhatsApp Direct</span>
+          </a>
 
-              {/* Floating Bottom Card */}
-              <div className="absolute bottom-4 left-4 right-4 sm:bottom-6 sm:left-6 sm:right-6 bg-white/95 backdrop-blur-md rounded-2xl p-4 border border-white/80 shadow-lg flex items-center gap-3">
-                <div className="w-9 h-9 rounded-xl bg-[#EAF3EE] text-[#2F6146] flex items-center justify-center shrink-0">
-                  <MapPin className="w-5 h-5 text-[#2F6146]" />
-                </div>
-                <div>
-                  <h4 className="text-xs sm:text-[13px] font-bold text-stone-900 leading-snug">
-                    Corporate Secretariat
-                  </h4>
-                  <p className="text-[11px] text-stone-500 leading-tight">
-                    B-311, Alpha Arcades, MIPCO Chowkdi, G.I.D.C., Bharuch
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
-
+          <a
+            href="mailto:contact@mapleroc.com"
+            className="inline-flex items-center gap-2 rounded-full border border-stone-200 bg-white px-5 py-2.5 text-xs sm:text-sm font-semibold text-stone-700 transition-all duration-300 hover:-translate-y-0.5 hover:border-emerald-600 hover:text-emerald-800"
+          >
+            <Mail className="h-3.5 w-3.5 text-stone-500" />
+            <span>contact@mapleroc.com</span>
+          </a>
         </div>
       </div>
     </section>
   );
 }
-

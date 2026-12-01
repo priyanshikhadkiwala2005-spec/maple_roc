@@ -1,24 +1,23 @@
 import ContactHero from '../components/sections/contact/ContactHero';
 import ContactLiaisonDesks from '../components/sections/contact/ContactLiaisonDesks';
 import ContactFormCard from '../components/sections/contact/ContactFormCard';
-import SpecializedDesksSection from '../components/sections/contact/SpecializedDesksSection';
 
 export default function ContactPage() {
   return (
-    <div className="w-full">
+    <div className="w-full bg-[#FAFCF9]">
       <ContactHero />
 
-      {/* Main Form & Liaison Desks 2-Column Section */}
-      <section id="contact-grid" className="py-8 sm:py-12">
+      {/* Main 2-Column Contact Section */}
+      <section id="contact-grid" className="pb-16 sm:pb-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
             
-            {/* Left Column: Liaison Desks, Address, Helplines & Real Map */}
+            {/* Left Column: Direct Helplines, Office Address, Map & Director */}
             <div className="lg:col-span-5">
               <ContactLiaisonDesks />
             </div>
 
-            {/* Right Column: Submit Project Brief Form */}
+            {/* Right Column: Clean, Elegant Inquiry Form */}
             <div className="lg:col-span-7">
               <ContactFormCard />
             </div>
@@ -26,9 +25,6 @@ export default function ContactPage() {
           </div>
         </div>
       </section>
-
-      <SpecializedDesksSection />
     </div>
   );
 }
-

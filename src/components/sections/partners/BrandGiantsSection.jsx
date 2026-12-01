@@ -1,107 +1,111 @@
 import { ArrowRight, ShieldCheck, Award } from 'lucide-react';
+import Reveal from '../../common/Reveal';
 
 export default function BrandGiantsSection() {
   const brands = [
     {
-      id: 'haworth',
-      name: 'HAWORTH',
-      tag: 'Global Architectural Leader',
-      origin: 'Headquarters: Holland, Michigan, USA | Founded 1948',
+      id: 'sos',
+      name: 'SOS',
+      tag: 'Spacewood Office Solutions',
+      origin: 'Office, Education & Government Sector Solutions · India',
       description:
-        'Renowned globally for performance seating, architectural walls, and collaborative workplace systems. Haworth combines cutting-edge research in ergonomic science with human-centric sustainable craftsmanship.',
+        'Spacewood Office Solutions has emerged over the last decade as a one-stop solutions provider in the business of office, education and government sector, with a comprehensive range of products for new age requirements.',
       features: [
         {
-          title: 'Ergonomic Seating Science',
-          text: 'Patented Pelvic Support Systems, 4D armrests, and certified weight-activated recline mechanisms.',
+          title: 'Furniture, Seating & Storage',
+          text: 'Furniture, seating, collaborative and storage solutions for offices, educational institutions and government workplaces.',
         },
         {
-          title: 'Sustainable Global Supply',
-          text: 'Zero-waste manufacturing, circular economy certification, and GREENGUARD Gold accredited indoor air quality.',
+          title: 'Technology, Wellness & Acoustic',
+          text: 'Technology, wellness and acoustic products that complement the furniture range for new age requirements.',
         },
       ],
       advantage:
-        'Direct factory procurement, original OEM warranty certificates, and white-glove trained assembly teams on-site.',
-      linkText: 'Explore Haworth Catalog & Workplace Systems',
-      image: '/images/image-19-doctor-consulting-cabin.jpg',
-      imageAlt: 'Haworth Ergonomic Executive Seating',
-      pills: ['Fern & Zody Series', 'Global 12-Year Warranty'],
+        'Brand furniture sourced, specified and installed under single-point accountability, coordinated with your interiors and turnkey works.',
+      linkText: 'Explore SOS Workstations & Modular Systems',
+      image: '/images/hd/image-12-open-workstations.jpg',
+      imageAlt: 'SOS Spacewood Modern Modular Office Workstations',
+      pills: ['Office & Education', 'Collaborative Hubs', 'Storage Solutions'],
       reversed: false,
     },
     {
-      id: 'hni',
-      name: 'HNI OFFICE',
-      tag: 'Commercial Seating Leader',
-      origin: 'World-Class Commercial Workstations & Performance Task Chairs',
+      id: 'haworth',
+      name: 'HAWORTH',
+      tag: 'Premium Workplace Furniture',
+      origin: 'Headquarters: Holland, Michigan, USA · Founded 1948',
       description:
-        'HNI Corporation is the second-largest office furniture manufacturer in the world. Their modular desking, acoustic panel systems, and high-density workstations deliver commercial durability for Fortune 500 tech campuses.',
+        'Haworth is a world leader in the development and manufacture of working worlds which can be integrated into any organisational structure. Its portfolio fills your space design needs.',
       features: [
         {
-          title: 'High-Density Workstations',
-          text: 'Engineered steel-and-laminate workstation frames with concealed high-capacity electrical conduits.',
+          title: 'Office & Social Spaces',
+          text: 'From the core elements that furnish an office floorplate, to all the elements that make up Social Spaces.',
         },
         {
-          title: 'Acoustic Screening & Pods',
-          text: 'Integrated PET acoustic panels offering high NRC sound dampening for busy open-plan floorplates.',
+          title: 'Hospitality to Healthcare',
+          text: 'From hospitality environments to healthcare, from the warmth of rugs to unique lighting designs that warm your space.',
         },
       ],
       advantage:
-        'Volume tier pricing, guaranteed shipping lead times, and seamless on-site installation by factory-trained crews.',
-      linkText: 'Download HNI Product Matrix & Spec Sheets',
-      image: '/images/image-12-open-workstations.jpg',
-      imageAlt: 'HNI Commercial Workstations & Modular Desking',
-      pills: ['Desking & Modular Pods', 'BIFMA Level 3 Certified'],
+        'Genuine brand furniture sourced, specified and installed under single-point accountability, alongside your interiors and turnkey works.',
+      linkText: 'Explore Haworth Ergonomic Seating & Systems',
+      image: '/images/hd/showroom-ergonomic-seating.jpg',
+      imageAlt: 'Haworth Premium Ergonomic Workplace Seating',
+      pills: ['Workplace Furniture', 'Social Spaces', 'Healthcare Environments'],
       reversed: true,
     },
     {
-      id: 'okamura',
-      name: 'OKAMURA',
-      tag: 'Japanese Precision Engineering',
-      origin: 'Headquarters: Yokohama, Japan | Founded 1945',
+      id: 'geeken',
+      name: 'Geeken',
+      tag: 'Seating Collection',
+      origin: 'Commercial & Institutional Furniture Manufacturer · India',
       description:
-        'Synonymous with Japanese precision engineering, Okamura crafts iconic seating and motorized executive desks that merge ultra-refined aesthetics with aerospace-grade structural integrity.',
+        'Geeken has become a name that people trust over 35+ years of delivering excellence, innovation, and ergonomic ideation. Having made a humble foray into furniture with chairs, it now offers a full spectrum of furniture solutions.',
       features: [
         {
-          title: 'Smart Operation Seating',
-          text: 'Patented lever-less armrest controls allowing posture adjustments while maintaining natural seated line of sight.',
+          title: 'Seating for Every Institution',
+          text: 'Seating solutions for stadiums, auditoriums, schools, and other institutions.',
         },
         {
-          title: 'Heavy-Duty Storage Systems',
-          text: 'Mobile compact shelving and architectural filing units built for high-security commercial records.',
+          title: 'Office, Home, Hospital & Lab',
+          text: 'Modular office & home furniture, plus hospital & lab furniture and much more.',
         },
       ],
       advantage:
-        'Original imported inventory, direct spare-parts availability, and certified installation compliance.',
-      linkText: 'View Okamura Precision Portfolio & Tech Specs',
-      image: '/images/image-8-heritage-arcade.jpg',
-      imageAlt: 'Okamura Precision Engineered Systems',
-      pills: ['Contessa Seconda & Legender', 'Precision Metalcraft'],
+        'Ready made as well as customized ranges as per your choice and budget, delivered with single-point accountability.',
+      linkText: 'Explore Geeken Seating Collection & Spec Sheets',
+      image: '/images/hd/showroom-collaboration-zone.jpg',
+      imageAlt: 'Geeken Seating Collection and Modular Solutions',
+      pills: ['Institutional Seating', 'Hospital & Lab Furniture', 'Modular Furniture'],
       reversed: false,
     },
   ];
 
   return (
-    <section id="brand-giants" className="py-12 sm:py-16">
+    <section id="brand-giants" className="py-16 sm:py-24 bg-[#FAFCF9]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
-        {/* Section Header */}
-        <div className="text-center max-w-3xl mx-auto mb-12 sm:mb-16">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#EAF3EE] text-[#2F6146] text-[11px] font-semibold uppercase tracking-wider mb-3">
-            <span>Direct Alliance Portfolio</span>
-          </div>
-          <h2 className="font-serif text-3xl sm:text-4xl text-[#1F3D2B] font-normal tracking-tight mb-3">
-            Three Manufacturing Giants, One Direct Delivery Protocol.
+        {/* Section Header: Headline & Paragraph in ONE single line on desktop */}
+        <Reveal className="mb-12 sm:mb-16">
+          <span className="text-[11px] font-semibold uppercase tracking-[0.25em] text-emerald-700">
+            Associate Brands
+          </span>
+          <h2 className="mt-2.5 font-serif text-3xl sm:text-4xl lg:text-[44px] font-medium leading-tight tracking-tight text-[#0D3B2E] whitespace-normal lg:whitespace-nowrap [text-wrap:nowrap]">
+            Three trusted brands,{' '}
+            <span className="italic text-emerald-700">one accountable partner.</span>
           </h2>
-          <p className="text-stone-600 text-sm sm:text-base">
-            Direct partnerships with Haworth, HNI Office, and Okamura give our clients unmatched manufacturing scale, certified ergonomics, and lifetime product warranties.
+          <p className="mt-3 text-sm sm:text-base leading-relaxed text-stone-600 whitespace-normal lg:whitespace-nowrap [text-wrap:nowrap]">
+            We are associated with SOS (Spacewood), Haworth, and Geeken for providing furniture solutions as per requirement.
           </p>
-        </div>
+        </Reveal>
 
         {/* 3 Large Brand Cards */}
-        <div className="space-y-10 sm:space-y-12">
-          {brands.map((brand) => (
-            <div
+        <div className="space-y-12 sm:space-y-16">
+          {brands.map((brand, idx) => (
+            <Reveal
               key={brand.id}
-              className="bg-white rounded-2xl sm:rounded-3xl border border-stone-200/90 shadow-xs p-6 sm:p-8 lg:p-10"
+              id={brand.id}
+              delay={idx * 100}
+              className="bg-white rounded-3xl border border-stone-200/90 shadow-md p-6 sm:p-8 lg:p-12 scroll-mt-28 transition-all duration-300 hover:shadow-xl hover:border-emerald-500/40"
             >
               <div
                 className={`grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center ${
@@ -115,21 +119,21 @@ export default function BrandGiantsSection() {
                     brand.reversed ? 'lg:order-1' : 'lg:order-2'
                   }`}
                 >
-                  <div className="relative rounded-2xl overflow-hidden aspect-4/3 sm:aspect-5/4 bg-stone-100 border border-stone-200/80 shadow-xs">
+                  <div className="group relative rounded-2xl overflow-hidden aspect-[4/3] sm:aspect-[5/4] bg-stone-100 border border-stone-200/80 shadow-md">
                     <img
                       src={brand.image}
                       alt={brand.imageAlt}
-                      className="w-full h-full object-cover"
+                      className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
                       loading="lazy"
                     />
-                    <div className="absolute inset-0 bg-gradient-to-t from-stone-900/50 via-transparent to-transparent pointer-events-none" />
+                    <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent pointer-events-none" />
 
                     {/* Bottom Feature Pills */}
-                    <div className="absolute bottom-3 left-3 right-3 flex flex-wrap gap-2">
+                    <div className="absolute bottom-3.5 left-3.5 right-3.5 flex flex-wrap gap-1.5">
                       {brand.pills.map((pill) => (
                         <span
                           key={pill}
-                          className="px-3 py-1 bg-white/95 backdrop-blur-xs rounded-full text-[10px] sm:text-[11px] font-semibold text-stone-900 border border-white/70 shadow-xs"
+                          className="px-2.5 py-1 bg-white/95 backdrop-blur-md rounded-full text-[10px] sm:text-[11px] font-semibold text-[#0D3B2E] border border-white/80 shadow-xs"
                         >
                           {pill}
                         </span>
@@ -147,10 +151,10 @@ export default function BrandGiantsSection() {
                   <div>
                     {/* Brand Badge & Origin */}
                     <div className="flex flex-wrap items-center gap-2.5 mb-2">
-                      <span className="font-serif text-2xl sm:text-3xl font-bold tracking-tight text-[#1F3D2B]">
+                      <span className="font-serif text-2xl sm:text-3xl font-bold tracking-tight text-[#0D3B2E]">
                         {brand.name}
                       </span>
-                      <span className="px-3 py-0.5 rounded-full bg-[#EAF3EE] text-[#2F6146] text-[11px] font-semibold tracking-wide">
+                      <span className="px-3 py-0.5 rounded-full bg-emerald-50 text-emerald-800 text-[11px] font-semibold tracking-wide border border-emerald-200/60">
                         {brand.tag}
                       </span>
                     </div>
@@ -159,7 +163,7 @@ export default function BrandGiantsSection() {
                       {brand.origin}
                     </p>
 
-                    <p className="text-stone-600 text-xs sm:text-[13.5px] leading-relaxed mb-6">
+                    <p className="text-stone-600 text-xs sm:text-[14px] leading-relaxed mb-6">
                       {brand.description}
                     </p>
 
@@ -168,11 +172,11 @@ export default function BrandGiantsSection() {
                       {brand.features.map((feat) => (
                         <div
                           key={feat.title}
-                          className="p-3.5 rounded-xl bg-[#F8FAF9] border border-stone-200/70"
+                          className="p-4 rounded-2xl bg-[#F8FAF9] border border-stone-200/80 transition-colors hover:border-emerald-300"
                         >
-                          <div className="flex items-center gap-1.5 mb-1 text-[#2F6146]">
-                            <ShieldCheck className="w-4 h-4" />
-                            <h4 className="text-xs font-semibold text-stone-900">
+                          <div className="flex items-center gap-1.5 mb-1.5 text-emerald-700">
+                            <ShieldCheck className="w-4 h-4 text-emerald-600" />
+                            <h4 className="text-xs sm:text-[13px] font-semibold text-[#0D3B2E]">
                               {feat.title}
                             </h4>
                           </div>
@@ -184,13 +188,13 @@ export default function BrandGiantsSection() {
                     </div>
 
                     {/* Green Callout Banner */}
-                    <div className="p-3.5 rounded-xl bg-[#F1F6F3] border border-[#D5E4DB] mb-6 flex items-start gap-2.5">
-                      <Award className="w-4 h-4 text-[#2F6146] shrink-0 mt-0.5" />
+                    <div className="p-4 rounded-2xl bg-[#F1F6F3] border border-[#D5E4DB] mb-6 flex items-start gap-3">
+                      <Award className="w-5 h-5 text-emerald-700 shrink-0 mt-0.5" />
                       <div>
-                        <span className="text-[11px] font-bold text-[#2F6146] block mb-0.5">
+                        <span className="text-xs font-bold text-[#0D3B2E] block mb-0.5">
                           The MapleRoc {brand.name} Advantage:
                         </span>
-                        <p className="text-stone-700 text-xs leading-relaxed">
+                        <p className="text-stone-700 text-xs sm:text-[13px] leading-relaxed">
                           {brand.advantage}
                         </p>
                       </div>
@@ -198,20 +202,20 @@ export default function BrandGiantsSection() {
                   </div>
 
                   {/* Action Link */}
-                  <div className="pt-2 border-t border-stone-100">
+                  <div className="pt-3 border-t border-stone-100 flex items-center justify-between">
                     <a
                       href="#contact"
-                      className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-[#2F6146] hover:text-[#1F3D2B] transition-colors"
+                      className="group inline-flex items-center gap-2 text-xs sm:text-sm font-semibold text-[#0D3B2E] hover:text-emerald-700 transition-colors"
                     >
                       <span>{brand.linkText}</span>
-                      <ArrowRight className="w-4 h-4" />
+                      <ArrowRight className="w-4 h-4 text-gold transition-transform group-hover:translate-x-1" />
                     </a>
                   </div>
 
                 </div>
 
               </div>
-            </div>
+            </Reveal>
           ))}
         </div>
 

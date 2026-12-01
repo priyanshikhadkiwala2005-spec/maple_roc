@@ -1,63 +1,73 @@
 import { ArrowRight, ArrowUpRight, CheckCircle2 } from 'lucide-react';
+import Reveal from '../../common/Reveal';
 
 export default function ClientsCtaBanner() {
   return (
-    <section className="py-12 sm:py-16">
+    <section className="py-16 sm:py-20 bg-[#FAFCF9]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="bg-[#132A1C] rounded-2xl sm:rounded-3xl p-8 sm:p-12 lg:p-16 text-white relative overflow-hidden shadow-xl border border-[#1d3d29]">
-          
+        <Reveal
+          direction="zoom"
+          className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-[#0D3B2E] via-[#083327] to-[#041D16] p-8 sm:p-12 lg:p-16 text-white shadow-2xl border border-emerald-500/25"
+        >
+          {/* Subtle ambient lighting */}
+          <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10 overflow-hidden">
+            <div className="absolute -right-20 -top-20 h-72 w-72 rounded-full bg-emerald-400/15 blur-3xl" />
+            <div className="absolute -left-20 -bottom-20 h-72 w-72 rounded-full bg-emerald-950/60 blur-3xl" />
+          </div>
+
           <div className="relative z-10 max-w-3xl">
             {/* Top Badge */}
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/20 text-emerald-300 text-[11px] font-semibold uppercase tracking-wider mb-4">
-              <span>Start A Collaboration</span>
+            <div className="inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-950/60 px-4 py-1.5 text-[11px] font-semibold uppercase tracking-[0.2em] text-emerald-300 backdrop-blur-md mb-5">
+              <span className="h-1.5 w-1.5 rounded-full bg-gold animate-pulse" />
+              Start A Collaboration
             </div>
 
             {/* Title */}
-            <h2 className="font-serif text-3xl sm:text-4xl lg:text-[44px] font-normal tracking-tight mb-4 leading-tight">
-              Have an Upcoming Architectural or Enterprise Commission?
+            <h2 className="font-serif text-3xl sm:text-4xl lg:text-[44px] font-medium tracking-tight mb-4 leading-tight">
+              Have an Upcoming Architectural or{' '}
+              <span className="italic font-normal text-gold-gradient">Enterprise Commission?</span>
             </h2>
 
             {/* Description */}
-            <p className="text-stone-300 text-sm sm:text-base leading-relaxed mb-8 max-w-2xl">
-              Whether you are a facility head planning a 50,000 sq.ft. corporate relocation or a principal architect seeking a reliable execution partner, our senior directors are ready to discuss feasibility and budgets.
+            <p className="text-emerald-50/80 text-sm sm:text-base leading-relaxed mb-8 max-w-2xl">
+              Whether you are planning a new office, renovating an existing facility, or need a complete turnkey solution, our team is here to help. Reach out to us and let us bring your vision to life.
             </p>
 
             {/* Action Buttons */}
-            <div className="flex flex-wrap items-center gap-4 mb-8">
+            <div className="flex flex-wrap items-center gap-3.5 mb-8">
               <a
                 href="#contact"
-                className="inline-flex items-center gap-2 px-7 py-3 rounded-full bg-white hover:bg-stone-100 text-[#132A1C] text-xs sm:text-sm font-semibold transition-colors shadow-xs"
+                className="group inline-flex items-center gap-2 rounded-full bg-gold px-7 py-3.5 text-sm font-semibold text-[#04170F] shadow-[0_10px_35px_-10px_rgba(52,211,153,0.6)] transition-all duration-300 hover:bg-[#6ee7b7] hover:-translate-y-0.5"
               >
                 <span>Initiate Collaboration Discussion</span>
-                <ArrowRight className="w-4 h-4 text-[#132A1C]" />
+                <ArrowRight className="w-4 h-4 text-[#04170F] transition-transform group-hover:translate-x-1" />
               </a>
 
               <a
                 href="#contact"
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-full border border-white/30 hover:border-white/60 bg-white/5 hover:bg-white/10 text-white text-xs sm:text-sm font-medium transition-colors"
+                className="group inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/10 hover:bg-white/20 px-6 py-3.5 text-sm font-semibold text-white backdrop-blur-md transition-all duration-300 hover:border-gold/50 hover:-translate-y-0.5"
               >
                 <span>Download Capability Deck</span>
-                <ArrowUpRight className="w-4 h-4 text-emerald-400" />
+                <ArrowUpRight className="w-4 h-4 text-emerald-300 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
               </a>
             </div>
 
             {/* Bottom 2 Checks */}
             <div className="flex flex-wrap items-center gap-6 pt-6 border-t border-white/15">
-              <div className="flex items-center gap-2 text-xs sm:text-[13px] text-stone-300 font-medium">
-                <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
-                <span>Confidential NDA Protected Dialogue</span>
+              <div className="flex items-center gap-2 text-xs sm:text-[13px] text-emerald-100/80 font-medium">
+                <CheckCircle2 className="w-4 h-4 text-gold shrink-0" />
+                <span>Single-Window Execution</span>
               </div>
-              <div className="flex items-center gap-2 text-xs sm:text-[13px] text-stone-300 font-medium">
-                <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
-                <span>Fixed Price Feasibility within 48 Hours</span>
+              <div className="flex items-center gap-2 text-xs sm:text-[13px] text-emerald-100/80 font-medium">
+                <CheckCircle2 className="w-4 h-4 text-gold shrink-0" />
+                <span>Time-Bound Delivery & Transparent Budgeting</span>
               </div>
             </div>
 
           </div>
 
-        </div>
+        </Reveal>
       </div>
     </section>
   );
 }
-

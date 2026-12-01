@@ -24,9 +24,9 @@ export default function AccountabilitySection() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Heading */}
-        <div className="max-w-3xl mb-8 sm:mb-14">
+        <div className="mb-8 sm:mb-14">
           <SectionBadge text="Accountability" className="mb-2 sm:mb-3" />
-          <h2 className="font-serif text-2xl sm:text-4xl lg:text-5xl text-[#0D3B2E] font-medium tracking-tight leading-tight">
+          <h2 className="font-serif text-2xl sm:text-3xl md:text-3xl lg:text-[32px] xl:text-[36px] 2xl:text-[40px] text-[#0D3B2E] font-medium tracking-tight leading-tight whitespace-normal lg:whitespace-nowrap [text-wrap:nowrap]">
             One partner, accountable from first survey to final handover.
           </h2>
         </div>

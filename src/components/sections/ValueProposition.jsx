@@ -18,7 +18,7 @@ export default function ValueProposition() {
             </h2>
 
             <p className="text-sm sm:text-base text-stone-600 leading-relaxed max-w-2xl">
-              Traditional interior procurement fragments responsibility across multiple independent contractors, architects, and furniture vendors—causing cost overruns, misaligned milestones, and compromised finishes. MapleRoc unifies space strategy, bespoke joinery, and turnkey site contracting under one single accountable roof.
+              Founded in 2000 as Shaleen Decor and now operating under the MapleRoc brand, we have grown from a furniture retailer into a fully integrated design and execution company. With strong brand partnerships and an in-house design and coordination team, we offer single-point accountability for every project we undertake.
             </p>
 
             {/* 2x2 Grid of Feature Cards (1 col on mobile, 2 col on sm) */}
@@ -68,10 +68,10 @@ export default function ValueProposition() {
                   TURNKEY EXCELLENCE
                 </div>
                 <h3 className="font-serif text-base sm:text-lg font-bold text-white mb-1 leading-snug">
-                  One Contract. One Delivery Date. Zero Excuses.
+                  One Partner. Every Solution.
                 </h3>
                 <p className="text-[11px] sm:text-xs text-emerald-100/80 leading-relaxed">
-                  We guarantee total accountability from initial measured surveys to key handover.
+                  Single-point accountability from the first site survey to the final handover.
                 </p>
               </div>
             </div>

@@ -5,10 +5,11 @@ import DisciplinesSection from '../components/sections/DisciplinesSection';
 import AccountabilitySection from '../components/sections/AccountabilitySection';
 import PortfolioSection from '../components/sections/PortfolioSection';
 import BrandPartnersSection from '../components/sections/BrandPartnersSection';
+import ShowroomSection from '../components/sections/ShowroomSection';
 import ClientsSection from '../components/sections/ClientsSection';
 import CtaBanner from '../components/sections/CtaBanner';
 
-export default function HomePage() {
+export default function HomePage({ onNavigate }) {
   return (
     <>
       <HeroSection />
@@ -18,6 +19,7 @@ export default function HomePage() {
       <AccountabilitySection />
       <PortfolioSection />
       <BrandPartnersSection />
+      <ShowroomSection onNavigate={onNavigate} />
       <ClientsSection />
       <CtaBanner />
     </>

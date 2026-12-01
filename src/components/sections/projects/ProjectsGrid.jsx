@@ -1,4 +1,5 @@
 import { ArrowUpRight } from 'lucide-react';
+import Reveal from '../../common/Reveal';
 
 export default function ProjectsGrid({ activeCategory }) {
   const allProjects = [
@@ -52,6 +53,66 @@ export default function ProjectsGrid({ activeCategory }) {
       image: '/images/image-35-cafeteria-dining-hall.jpg',
       specs: ['5,000 Sq. Ft.', 'Custom Seating'],
     },
+    {
+      id: 5,
+      categoryGroup: ['healthcare'],
+      sector: 'Hospital Reception & Atrium',
+      scope: 'Medical Facility',
+      tag: 'Healthcare Fitout',
+      title: 'Multispecialty Hospital Central Reception',
+      description:
+        'Double-height reception lobby, antimicrobial surface treatments, automated triage desks, and acoustic waiting zones.',
+      image: '/images/image-17-hospital-reception-vitrag.jpg',
+      specs: ['12,000 Sq. Ft.', 'Medical Grade Handover'],
+    },
+    {
+      id: 6,
+      categoryGroup: ['healthcare'],
+      sector: 'Clinical Diagnostic Suite',
+      scope: 'Consulting Cabins',
+      tag: 'Clinical Hygiene',
+      title: 'Specialized Clinical Consultation Facility Fitout',
+      description:
+        'Clean-room compliant consultation cabins, hygienic vinyl flooring, acoustic medical partitions, and doctor workstations.',
+      image: '/images/image-15-healthcare-clinic.jpg',
+      specs: ['4,800 Sq. Ft.', 'NABH Compliant'],
+    },
+    {
+      id: 7,
+      categoryGroup: ['institutional'],
+      sector: 'Academic Auditoria',
+      scope: '500 Seats',
+      tag: 'Acoustic Balcony',
+      title: 'Tiered 500-Seat Academic & Performing Arts Auditorium',
+      description:
+        'Custom acoustic red velvet seating, sound isolation ceilings, stage rigging, and comprehensive multi-channel audio setup.',
+      image: '/images/image-33-cinema-auditorium-red-seats.jpg',
+      specs: ['10,200 Sq. Ft.', 'Acoustic Isolation'],
+    },
+    {
+      id: 8,
+      categoryGroup: ['corporate', 'joinery'],
+      sector: 'Open-Plan Workspaces',
+      scope: 'Modular Desking',
+      tag: 'High-Density Workstations',
+      title: 'Modular High-Density Ergonomic Workstation Cluster',
+      description:
+        'Custom manufactured workstation clusters with cable raceways, acoustic dividers, and integrated pedestal storage.',
+      image: '/images/image-26-workstations-yellow-pedestal.jpg',
+      specs: ['18,000 Sq. Ft.', '180 Workstations'],
+    },
+    {
+      id: 9,
+      categoryGroup: ['executive', 'corporate'],
+      sector: 'Executive Boardroom',
+      scope: 'Boardroom AV & Seating',
+      tag: 'Executive Suite',
+      title: 'Executive Boardroom & Leadership Strategy Suite',
+      description:
+        'Solid timber board table with motorized AV popups, acoustic wood veneer wall paneling, and ergonomic executive seating.',
+      image: '/images/image-14-luxury-lounge-2.jpg',
+      specs: ['3,600 Sq. Ft.', 'Integrated AV'],
+    },
   ];
 
   const filteredProjects =
@@ -59,104 +120,60 @@ export default function ProjectsGrid({ activeCategory }) {
       ? allProjects
       : allProjects.filter((p) => p.categoryGroup.includes(activeCategory));
 
+  const ratios = ['aspect-[4/5]', 'aspect-[4/3]', 'aspect-square', 'aspect-[3/4]', 'aspect-[5/4]'];
+
   return (
-    <section className="py-10 sm:py-14">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
-        {/* Section Header */}
-        <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8 sm:mb-12">
-          <div>
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#EAF3EE] text-[#2F6146] text-[11px] font-semibold uppercase tracking-wider mb-3">
-              <span>Delivered Portfolio</span>
-            </div>
-            <h2 className="font-serif text-3xl sm:text-4xl text-[#1F3D2B] font-normal tracking-tight">
-              Rigorous execution across multi-sector mandates.
-            </h2>
-          </div>
-          <p className="text-stone-600 text-xs sm:text-sm max-w-md">
-            Every space reflects our commitment to uncompromising craft, verified engineering, and single-contract delivery.
+    <section className="bg-[#FAFCF9] py-12 sm:py-16">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <Reveal className="mb-10 sm:mb-12">
+          <span className="text-[11px] font-semibold uppercase tracking-[0.25em] text-emerald-700">
+            Delivered Portfolio
+          </span>
+          <h2 className="mt-2.5 font-serif text-3xl sm:text-4xl lg:text-5xl font-medium leading-tight tracking-tight text-[#0D3B2E] whitespace-normal lg:whitespace-nowrap [text-wrap:nowrap]">
+            Rigorous execution across <span className="italic text-emerald-700">multi-sector mandates.</span>
+          </h2>
+          <p className="mt-3 text-sm sm:text-base leading-relaxed text-stone-500 whitespace-normal lg:whitespace-nowrap [text-wrap:nowrap]">
+            Every space reflects uncompromising craft, verified engineering and single-contract delivery.
           </p>
-        </div>
+        </Reveal>
 
-        {/* Dynamic Project Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-7">
-          {filteredProjects.map((project) => {
-            const isWide = project.wide && activeCategory === 'all';
-
-            return (
-              <div
-                key={project.id}
-                className={`bg-white rounded-2xl sm:rounded-3xl border border-stone-200/90 shadow-xs hover:shadow-md transition-shadow p-5 sm:p-6 flex flex-col justify-between ${
-                  isWide ? 'md:col-span-2' : ''
-                }`}
-              >
-                <div>
-                  {/* Photo with Tag */}
-                  <div
-                    className={`relative rounded-xl sm:rounded-2xl overflow-hidden bg-stone-100 mb-5 ${
-                      isWide ? 'aspect-16/9 sm:aspect-21/9' : 'aspect-16/10'
-                    }`}
-                  >
-                    <img
-                      src={project.image}
-                      alt={project.title}
-                      className="w-full h-full object-cover"
-                      loading="lazy"
-                    />
-                    <div className="absolute top-3 left-3 flex items-center gap-2">
-                      <span className="px-3 py-1 bg-white/95 backdrop-blur-xs rounded-full text-[10px] sm:text-[11px] font-semibold text-stone-900 border border-white/60 shadow-xs">
-                        {project.tag}
-                      </span>
-                    </div>
-
-                    <div className="absolute bottom-3 right-3 bg-white/95 backdrop-blur-xs px-2.5 py-0.5 rounded-full text-[10px] font-medium text-[#2F6146] border border-white/60 flex items-center gap-1">
-                      <span className="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
-                      <span>Handover Certified</span>
-                    </div>
-                  </div>
-
-                  {/* Category Header */}
-                  <div className="text-[11px] font-semibold uppercase tracking-wider text-[#2F6146] mb-1.5">
-                    {project.sector} • <span className="text-stone-500">{project.scope}</span>
-                  </div>
-
-                  {/* Title */}
-                  <h3 className="font-serif text-lg sm:text-xl text-[#1F3D2B] font-normal mb-2 leading-snug">
-                    {project.title}
-                  </h3>
-
-                  {/* Description */}
-                  <p className="text-stone-600 text-xs sm:text-[13px] leading-relaxed mb-4">
-                    {project.description}
-                  </p>
+        <div key={activeCategory} className="columns-1 gap-5 sm:columns-2 lg:columns-3">
+          {filteredProjects.map((project, i) => (
+            <article
+              key={project.id}
+              className="animate-fade-up group relative mb-5 block break-inside-avoid overflow-hidden rounded-3xl bg-[#06221A] text-white shadow-lg"
+              style={{ animationDelay: `${Math.min(i, 8) * 70}ms` }}
+            >
+              <img
+                src={project.image.replace('/images/', '/images/hd/')}
+                alt={project.title}
+                loading="lazy"
+                className={`${ratios[i % ratios.length]} w-full object-cover transition-transform duration-[900ms] group-hover:scale-110`}
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#06221A] via-[#06221A]/40 to-transparent transition-colors duration-500 lg:group-hover:from-[#06221A]/95 lg:group-hover:via-[#06221A]/70" />
+              <span className="absolute left-4 top-4 rounded-full bg-gold px-3 py-1 text-[10px] font-bold uppercase tracking-widest text-[#06221A]">{project.tag}</span>
+              <div className="absolute inset-x-0 bottom-0 p-5">
+                <div className="text-[10px] font-semibold uppercase tracking-[0.18em] text-gold">
+                  {project.sector} • {project.scope}
                 </div>
-
-                {/* Bottom Specs & Link */}
-                <div className="pt-3 border-t border-stone-100 flex items-center justify-between gap-2">
-                  <div className="flex items-center gap-2">
-                    {project.specs.map((spec) => (
-                      <span
-                        key={spec}
-                        className="px-2.5 py-0.5 rounded-full bg-stone-100 text-stone-600 text-[11px] font-medium"
-                      >
-                        {spec}
-                      </span>
-                    ))}
+                <h3 className="mt-1.5 font-serif text-lg font-semibold leading-snug sm:text-xl">{project.title}</h3>
+                <div className="grid grid-rows-[1fr] transition-all duration-500 lg:grid-rows-[0fr] lg:group-hover:grid-rows-[1fr]">
+                  <div className="overflow-hidden">
+                    <p className="mt-2 text-xs leading-relaxed text-emerald-50/80">{project.description}</p>
+                    <div className="mt-3 flex flex-wrap items-center gap-2">
+                      {project.specs.map((spec) => (
+                        <span key={spec} className="rounded-full border border-white/25 bg-white/10 px-2.5 py-1 text-[10px] font-medium backdrop-blur">{spec}</span>
+                      ))}
+                      <a href="#contact" className="ml-auto flex h-9 w-9 items-center justify-center rounded-full bg-gold text-[#06221A] transition-transform hover:rotate-45" aria-label="Project details">
+                        <ArrowUpRight className="h-4 w-4" />
+                      </a>
+                    </div>
                   </div>
-
-                  <a
-                    href="#contact"
-                    className="inline-flex items-center gap-1 text-xs font-semibold text-[#2F6146] hover:text-[#1F3D2B] transition-colors shrink-0"
-                  >
-                    <span>Details</span>
-                    <ArrowUpRight className="w-3.5 h-3.5" />
-                  </a>
                 </div>
               </div>
-            );
-          })}
+            </article>
+          ))}
         </div>
-
       </div>
     </section>
   );

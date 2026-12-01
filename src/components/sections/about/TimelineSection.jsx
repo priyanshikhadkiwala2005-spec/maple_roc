@@ -1,133 +1,55 @@
-import SectionBadge from '../../common/SectionBadge';
-import { ArrowUpRight } from 'lucide-react';
+import Reveal from '../../common/Reveal';
+
+const milestones = [
+  { year: '2000', title: 'Founded as Shaleen Decor', desc: 'Founded by Dharmendra Surelia in Surat, pioneering RTA (Ready-to-Assemble) furniture in the region.', tag: 'Foundation' },
+  { year: 'Growth', title: 'Growth Phase', desc: 'Expanded brand partnerships across office, home, hospital, and institutional furniture.', tag: 'Brand Partnerships' },
+  { year: 'Turnkey', title: 'Turnkey Era', desc: 'Added civil, electrical, LAN cabling, fire safety, false ceiling, and AV integration.', tag: 'Turnkey Solutions' },
+  { year: '2026', title: '25+ Years of Experience', desc: 'In-house design, coordination, and single-point accountability — now operating under the MapleRoc brand.', tag: 'Today' },
+];
 
 export default function TimelineSection() {
-  const milestones = [
-    {
-      year: '2000',
-      title: 'Establishment and Furniture Pioneer',
-      desc: 'Founded by Dharmendra Surelia in Bharuch, establishing early benchmarks in commercial furniture retailing.',
-      tag: 'FOUNDATION',
-      isCurrent: false,
-    },
-    {
-      year: '2008',
-      title: 'Architectural Expansion',
-      desc: 'Expanding from furniture supply into full space planning and commercial interior architecture.',
-      tag: 'DESIGN EVOLUTION',
-      isCurrent: false,
-    },
-    {
-      year: '2016',
-      title: 'Turnkey Project Execution',
-      desc: 'Integrating in-house project management (PMC) and general contracting under one unified contract.',
-      tag: 'CONTRACTING',
-      isCurrent: false,
-    },
-    {
-      year: '2021',
-      title: 'Institutional Alliances',
-      desc: 'Delivering landmark projects for high-speed rail, healthcare hospitals and Fortune 500 corporations.',
-      tag: 'SCALE & GROWTH',
-      isCurrent: false,
-    },
-    {
-      year: 'Present',
-      title: 'Future-Ready Workplaces',
-      desc: 'Pioneering sustainable, ergonomic, and tech-integrated commercial environments across India.',
-      tag: 'OUR FUTURE VISION',
-      isCurrent: true,
-    },
-  ];
-
   return (
-    <section id="timeline" className="py-12 sm:py-16 md:py-24 bg-stone-50/70 border-y border-stone-200/60">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section id="timeline" className="relative isolate overflow-hidden bg-gradient-to-b from-[#E2F2E9] via-[#D5ECDF] to-[#E2F2E9] py-20 sm:py-28 border-y border-emerald-800/15">
+      <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         
         {/* Header */}
-        <div className="text-center max-w-2xl mx-auto mb-10 sm:mb-14">
-          <SectionBadge text="Milestones" className="mb-2 sm:mb-3" />
-          <h2 className="font-serif text-2xl sm:text-4xl lg:text-5xl text-[#0D3B2E] font-medium tracking-tight mb-3">
-            A quarter-century of design evolution.
+        <Reveal className="mx-auto mb-16 max-w-4xl text-center sm:mb-24">
+          <div className="inline-flex items-center gap-2 rounded-full border border-emerald-800/30 bg-emerald-900/15 px-3.5 py-1 text-[11px] font-semibold uppercase tracking-wider text-emerald-900 mb-3 backdrop-blur-xs">
+            <span className="h-1.5 w-1.5 rounded-full bg-emerald-700 animate-pulse" />
+            Milestones
+          </div>
+          <h2 className="mt-3 font-serif text-3xl sm:text-4xl lg:text-[44px] font-medium leading-tight tracking-tight text-[#0D3B2E] whitespace-normal lg:whitespace-nowrap [text-wrap:nowrap]">
+            A quarter-century of{' '}
+            <span className="italic text-emerald-800">design evolution.</span>
           </h2>
-          <p className="text-xs sm:text-sm text-stone-500 leading-relaxed">
-            From furniture retailing in Gujarat to national turnkey interior delivery: 25+ years of milestones.
-          </p>
-        </div>
+        </Reveal>
 
-        {/* 5 Milestone Cards Grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 sm:gap-5">
-          {milestones.map((item, idx) => (
-            <div
-              key={idx}
-              className={`rounded-2xl sm:rounded-3xl p-6 flex flex-col justify-between transition-all ${
-                idx === 4 ? 'sm:col-span-2 lg:col-span-1' : ''
-              } ${
-                item.isCurrent
-                  ? 'bg-[#0D3B2E] text-white shadow-md border border-emerald-900'
-                  : 'bg-white text-stone-900 border border-stone-200/80 shadow-xs hover:border-emerald-300'
-              }`}
-            >
-              <div>
-                {/* Year Header */}
-                <div className="flex items-center justify-between pb-3 mb-4 border-b border-stone-100/20">
-                  <span
-                    className={`font-serif text-2xl font-bold ${
-                      item.isCurrent ? 'text-white' : 'text-[#0D3B2E]'
-                    }`}
+        {/* Timeline Path & Items */}
+        <div className="relative">
+          <div className="absolute bottom-0 left-4 top-0 w-px bg-gradient-to-b from-transparent via-[#0D3B2E]/40 to-transparent lg:left-1/2" />
+
+          <div className="space-y-12 sm:space-y-16">
+            {milestones.map((m, i) => {
+              const left = i % 2 === 0;
+              return (
+                <div key={m.year} className="relative grid grid-cols-1 lg:grid-cols-2 lg:gap-24">
+                  <span className="absolute left-4 top-8 z-10 h-3.5 w-3.5 -translate-x-1/2 rounded-full bg-[#0D3B2E] ring-8 ring-emerald-700/25 lg:left-1/2" />
+                  <Reveal
+                    direction={left ? 'left' : 'right'}
+                    className={`pl-12 lg:pl-0 ${left ? 'lg:col-start-1 lg:text-right' : 'lg:col-start-2'}`}
                   >
-                    {item.year}
-                  </span>
-                  <span
-                    className={`text-[10px] font-semibold tracking-wider uppercase ${
-                      item.isCurrent ? 'text-emerald-300' : 'text-emerald-700'
-                    }`}
-                  >
-                    ▼
-                  </span>
+                    <div className="font-serif text-5xl sm:text-7xl lg:text-8xl font-semibold leading-none text-outline-green tracking-tight select-none">{m.year}</div>
+                    <div className="mt-3 text-[11px] font-bold uppercase tracking-[0.2em] text-emerald-800">{m.tag}</div>
+                    <h3 className="mt-2 font-serif text-xl font-bold sm:text-2xl text-[#0D3B2E]">{m.title}</h3>
+                    <p className={`mt-2 max-w-md text-sm leading-relaxed text-[#184638] ${left ? 'lg:ml-auto' : ''}`}>{m.desc}</p>
+                  </Reveal>
                 </div>
-
-                <h3
-                  className={`font-serif text-base font-bold mb-2 leading-snug ${
-                    item.isCurrent ? 'text-white' : 'text-[#0D3B2E]'
-                  }`}
-                >
-                  {item.title}
-                </h3>
-
-                <p
-                  className={`text-xs leading-relaxed mb-6 ${
-                    item.isCurrent ? 'text-emerald-100/80' : 'text-stone-500'
-                  }`}
-                >
-                  {item.desc}
-                </p>
-              </div>
-
-              <div
-                className={`pt-3 border-t flex items-center justify-between ${
-                  item.isCurrent ? 'border-emerald-900/60' : 'border-stone-100'
-                }`}
-              >
-                <span
-                  className={`text-[10px] font-bold uppercase tracking-wider ${
-                    item.isCurrent ? 'text-emerald-400' : 'text-emerald-700'
-                  }`}
-                >
-                  {item.tag}
-                </span>
-                <ArrowUpRight
-                  className={`w-3.5 h-3.5 ${
-                    item.isCurrent ? 'text-emerald-300' : 'text-[#0D3B2E]'
-                  }`}
-                />
-              </div>
-            </div>
-          ))}
+              );
+            })}
+          </div>
         </div>
 
       </div>
     </section>
   );
 }
-
