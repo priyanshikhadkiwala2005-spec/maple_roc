@@ -14,7 +14,7 @@ export default function ValueProposition() {
             <SectionBadge text="Our Approach" />
 
             <h2 className="font-serif text-2xl sm:text-4xl lg:text-5xl text-[#0D3B2E] font-medium tracking-tight leading-tight">
-              From a furniture retailer to one accountable partner for the whole space.
+               one accountable partner for the whole space.
             </h2>
 
             <p className="text-sm sm:text-base text-stone-600 leading-relaxed max-w-2xl">

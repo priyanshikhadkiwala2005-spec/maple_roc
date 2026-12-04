@@ -75,7 +75,7 @@ export default function Footer({ onNavigate }) {
             </p>
 
             <div className="text-xs text-emerald-400/80 font-medium">
-              Associate Brands: Haworth · Geeken · Spacewood (SOS)
+              Brands with ISO Certifications
             </div>
           </div>
 

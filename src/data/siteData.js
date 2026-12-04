@@ -114,7 +114,7 @@ export const accountabilityFeatures = [
   },
   {
     icon: 'Award',
-    title: 'Certified Brand Partners',
+    title: 'Brands with Certified Brand Partners',
     description: 'Our associate brands carry global certifications such as ISO 9001, ISO 14001, BIFMA, GREENGUARD and GREENPRO.',
   },
 ];

@@ -28,8 +28,8 @@ const disciplines = [
   },
   {
     id: '04',
-    tag: 'TURNKEY',
-    title: 'Turnkey Solutions',
+    tag: 'ON SITE WORK',
+    title: 'On Site Work',
     desc: 'End-to-end execution covering civil, electrical, fire safety, false ceiling, custom furniture and AV integration.',
     src: '/images/hd/image-2-pantry-breakout.jpg',
     href: '#disciplines-grid',

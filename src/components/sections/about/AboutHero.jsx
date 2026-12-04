@@ -5,7 +5,7 @@ import CountUp from '../../common/CountUp';
 const stats = [
   { v: '25+', l: 'Years Experience' },
   { v: '2000', l: 'Year Founded' },
-  { v: '3', l: 'Associate Brands' },
+  { v: '25+', l: 'Cities Reached' },
   { v: '4', l: 'Core Disciplines' },
 ];
 
@@ -64,7 +64,7 @@ export default function AboutHero() {
           </div>
 
           <h1 className="animate-fade-up font-serif text-3xl sm:text-5xl lg:text-[48px] xl:text-[52px] font-semibold leading-[1.12] tracking-tight text-[#0D3B2E]" style={{ animationDelay: '250ms' }}>
-            From a furniture pioneer to <span className="text-emerald-700 italic">one accountable partner</span> for the whole space.
+            From a RTA furniture pioneer to <span className="text-emerald-700 italic">one accountable partner</span> for the whole space.
           </h1>
 
           <p className="animate-fade-up max-w-xl text-sm sm:text-base leading-relaxed text-stone-600" style={{ animationDelay: '450ms' }}>
