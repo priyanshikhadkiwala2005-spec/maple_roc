@@ -16,16 +16,14 @@ export default function PortfolioSection() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Header with Title and Filter Tabs */}
-        <div className="flex flex-col lg:flex-row lg:items-end justify-between mb-8 sm:mb-12 gap-5 sm:gap-6">
-          <div>
-            <SectionBadge text="Portfolio" className="mb-2 sm:mb-3" />
-            <h2 className="font-serif text-2xl sm:text-4xl lg:text-5xl text-[#0D3B2E] font-medium tracking-tight">
-              Spaces we have delivered.
-            </h2>
-          </div>
+        <div className="mb-8 sm:mb-12">
+          <SectionBadge text="Portfolio" className="mb-3 sm:mb-4" />
+          <h2 className="font-serif text-2xl sm:text-3xl lg:text-[length:min(2.1vw,1.7rem)] text-[#0D3B2E] font-medium tracking-tight leading-tight sm:leading-tight lg:leading-snug text-balance lg:whitespace-nowrap">
+            Spaces designed, furnished and delivered with architecture work &amp; branded furniture.
+          </h2>
 
-          {/* Filter Pills */}
-          <div className="flex items-center gap-1.5 sm:gap-2 overflow-x-auto pb-1 scrollbar-none touch-pan-x -mx-4 px-4 sm:mx-0 sm:px-0">
+          {/* Filter Pills: swipeable on mobile, wrapping row on larger screens */}
+          <div className="mt-6 sm:mt-8 pt-5 sm:pt-6 border-t border-stone-200/80 flex items-center sm:flex-wrap gap-1.5 sm:gap-2 overflow-x-auto pb-1 scrollbar-none -mx-4 px-4 sm:mx-0 sm:px-0">
             {portfolioCategories.map((cat) => (
               <button
                 key={cat}

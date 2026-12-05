@@ -4,6 +4,7 @@ import ClientIndexSection from '../components/sections/clients/ClientIndexSectio
 import ArchitecturalEmpowermentSection from '../components/sections/clients/ArchitecturalEmpowermentSection';
 import InstitutionalTestimonialsSection from '../components/sections/clients/InstitutionalTestimonialsSection';
 import ClientsCtaBanner from '../components/sections/clients/ClientsCtaBanner';
+import ClientLogoWall from '../components/layout/ClientLogoWall';
 
 export default function ClientsPage() {
   return (
@@ -14,6 +15,7 @@ export default function ClientsPage() {
       <ArchitecturalEmpowermentSection />
       <InstitutionalTestimonialsSection />
       <ClientsCtaBanner />
+      <ClientLogoWall />
     </div>
   );
 }
