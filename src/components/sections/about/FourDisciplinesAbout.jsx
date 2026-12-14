@@ -1,5 +1,4 @@
 import { useState } from 'react';
-import { ArrowUpRight } from 'lucide-react';
 import Reveal from '../../common/Reveal';
 
 const items = [
@@ -110,14 +109,6 @@ export default function FourDisciplinesAbout() {
                   </div>
                 </div>
 
-                {/* Top-Right Arrow Action */}
-                <span
-                  className={`absolute right-5 top-5 flex h-10 w-10 items-center justify-center rounded-full bg-gold text-[#04170F] transition-all duration-500 shadow-md ${
-                    active ? 'scale-100 opacity-100' : 'scale-75 opacity-0'
-                  }`}
-                >
-                  <ArrowUpRight className="h-4 w-4" />
-                </span>
               </button>
             );
           })}

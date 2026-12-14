@@ -1,7 +1,6 @@
 import { useState } from 'react';
 import SectionBadge from '../common/SectionBadge';
 import { portfolioCategories, portfolioItems } from '../../data/siteData';
-import { ArrowUpRight } from 'lucide-react';
 
 export default function PortfolioSection() {
   const [activeCategory, setActiveCategory] = useState('All Projects');
@@ -85,17 +84,6 @@ export default function PortfolioSection() {
                       </p>
                     </div>
                   </div>
-
-                  <div className="px-6 sm:px-7 pb-6 pt-0">
-                    <div className="pt-4 border-t border-stone-100 flex items-center justify-between">
-                      <span className="text-xs font-semibold text-[#0D3B2E] uppercase tracking-wider group-hover:text-emerald-700 transition-colors">
-                        View Project Architecture
-                      </span>
-                      <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-[#EAF3EE] text-[#0D3B2E] group-hover:bg-[#0D3B2E] group-hover:text-white flex items-center justify-center transition-all duration-300 shrink-0 shadow-xs group-hover:scale-105">
-                        <ArrowUpRight className="w-4 h-4 sm:w-5 sm:h-5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-                      </div>
-                    </div>
-                  </div>
                 </div>
 
                 {/* 2. Lounge & Collaboration Zone */}
@@ -133,17 +121,6 @@ export default function PortfolioSection() {
                       <p className="text-xs sm:text-sm text-stone-500 leading-relaxed">
                         {portfolioItems[1].specs}
                       </p>
-                    </div>
-                  </div>
-
-                  <div className="px-6 sm:px-7 pb-6 pt-0">
-                    <div className="pt-4 border-t border-stone-100 flex items-center justify-between">
-                      <span className="text-xs font-semibold text-[#0D3B2E] uppercase tracking-wider group-hover:text-emerald-700 transition-colors">
-                        View Project Architecture
-                      </span>
-                      <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-[#EAF3EE] text-[#0D3B2E] group-hover:bg-[#0D3B2E] group-hover:text-white flex items-center justify-center transition-all duration-300 shrink-0 shadow-xs group-hover:scale-105">
-                        <ArrowUpRight className="w-4 h-4 sm:w-5 sm:h-5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-                      </div>
                     </div>
                   </div>
                 </div>
@@ -184,17 +161,6 @@ export default function PortfolioSection() {
                         <p className="text-xs sm:text-sm text-stone-500 leading-relaxed">
                           {portfolioItems[2].specs}
                         </p>
-                      </div>
-                    </div>
-
-                    <div className="px-6 sm:px-7 pb-6 pt-0">
-                      <div className="pt-4 border-t border-stone-100 flex items-center justify-between">
-                        <span className="text-xs font-semibold text-[#0D3B2E] uppercase tracking-wider group-hover:text-emerald-700 transition-colors">
-                          View Project Architecture
-                        </span>
-                        <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-[#EAF3EE] text-[#0D3B2E] group-hover:bg-[#0D3B2E] group-hover:text-white flex items-center justify-center transition-all duration-300 shrink-0 shadow-xs group-hover:scale-105">
-                          <ArrowUpRight className="w-4 h-4 sm:w-5 sm:h-5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-                        </div>
                       </div>
                     </div>
                   </div>
@@ -240,9 +206,6 @@ export default function PortfolioSection() {
                           {item.specs}
                         </p>
                       </div>
-                      <div className="w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-[#EAF3EE] text-[#0D3B2E] group-hover:bg-[#0D3B2E] group-hover:text-white flex items-center justify-center transition-all duration-300 shrink-0 shadow-xs group-hover:scale-105">
-                        <ArrowUpRight className="w-3.5 h-3.5 sm:w-4 sm:h-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-                      </div>
                     </div>
                   </div>
                 ))}
@@ -287,9 +250,6 @@ export default function PortfolioSection() {
                         <p className="text-xs text-stone-500 line-clamp-1">
                           {item.specs}
                         </p>
-                      </div>
-                      <div className="w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-[#EAF3EE] text-[#0D3B2E] group-hover:bg-[#0D3B2E] group-hover:text-white flex items-center justify-center transition-all duration-300 shrink-0 shadow-xs group-hover:scale-105">
-                        <ArrowUpRight className="w-3.5 h-3.5 sm:w-4 sm:h-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                       </div>
                     </div>
                   </div>

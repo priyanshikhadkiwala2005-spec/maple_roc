@@ -426,7 +426,6 @@ export default function ClientIndexSection() {
                       <span className="h-1.5 w-1.5 rounded-full bg-emerald-600" />
                       Trusted MapleRoc Client
                     </span>
-                    <ArrowUpRight className="h-3.5 w-3.5 text-emerald-700 opacity-60 group-hover:opacity-100 transition-opacity" />
                   </div>
                 </div>
               </div>

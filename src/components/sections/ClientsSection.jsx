@@ -1,6 +1,6 @@
 import { clientSectors } from '../../data/siteData';
 import Reveal from '../common/Reveal';
-import { ArrowUpRight, Check } from 'lucide-react';
+import { Check } from 'lucide-react';
 
 export default function ClientsSection() {
   return (
@@ -34,9 +34,6 @@ export default function ClientsSection() {
             >
               <div className="flex items-center justify-between pb-4 mb-5 border-b border-white/15">
                 <h3 className="font-serif text-lg sm:text-xl font-semibold">{sector.title}</h3>
-                <div className="w-7 h-7 rounded-full bg-gold/20 text-gold flex items-center justify-center shrink-0">
-                  <ArrowUpRight className="w-3.5 h-3.5" />
-                </div>
               </div>
               <ul className="space-y-3">
                 {sector.clients.map((client, i) => (

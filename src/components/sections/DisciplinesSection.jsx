@@ -1,6 +1,6 @@
 import { disciplines } from '../../data/siteData';
 import Reveal from '../common/Reveal';
-import { ArrowUpRight, ArrowRight } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
 
 export default function DisciplinesSection() {
   return (
@@ -53,18 +53,9 @@ export default function DisciplinesSection() {
                 <h3 className="font-serif text-xl sm:text-2xl font-semibold mb-3 leading-snug">
                   {item.title}
                 </h3>
-                <p className="text-xs sm:text-sm text-emerald-50/70 leading-relaxed mb-6">
+                <p className="text-xs sm:text-sm text-emerald-50/70 leading-relaxed">
                   {item.description}
                 </p>
-              </div>
-
-              <div className="pt-4 border-t border-white/15 flex items-center justify-between">
-                <span className="text-[11px] sm:text-xs font-bold uppercase tracking-wider text-emerald-100 group-hover:text-gold transition-colors">
-                  {item.linkText}
-                </span>
-                <div className="w-8 h-8 rounded-full bg-white/10 group-hover:bg-gold group-hover:text-[#06221A] flex items-center justify-center transition-all duration-300 group-hover:rotate-45">
-                  <ArrowUpRight className="w-4 h-4" />
-                </div>
               </div>
             </Reveal>
           ))}

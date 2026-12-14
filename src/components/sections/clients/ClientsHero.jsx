@@ -147,7 +147,6 @@ export default function ClientsHero() {
                     <span>View Client Engagements</span>
                     <ArrowDown className="h-3.5 w-3.5 transition-transform group-hover:translate-y-0.5" />
                   </a>
-                  <ArrowUpRight className="h-4 w-4 text-emerald-700 opacity-60 group-hover:opacity-100 transition-opacity" />
                 </div>
               </div>
             </div>
