@@ -25,7 +25,7 @@ export default function AboutStory() {
           <Reveal direction="left" className="relative lg:col-span-5">
             <div className="absolute -left-4 -top-4 h-full w-full rounded-3xl border-2 border-gold/60" />
             <img
-              src="/images/hd/image-13-luxury-lounge-1.jpg"
+              src="/images/hd/image-4-living-lounge.jpg"
               alt="MapleRoc Luxury Corporate Lounge and Precision Joinery"
               className="relative aspect-4/5 w-full rounded-3xl object-cover shadow-2xl"
               loading="lazy"

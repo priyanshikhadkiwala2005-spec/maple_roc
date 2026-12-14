@@ -11,7 +11,7 @@ export default function FurnitureArchitectureDetail() {
   return (
     <section id="furniture-detail" className="relative isolate overflow-hidden bg-[#06221A] py-20 text-white sm:py-28">
       <div aria-hidden="true" className="absolute inset-0 -z-10">
-        <img src="/images/hd/image-9-workshop-factory.jpg" alt="" className="h-full w-full object-cover opacity-30" loading="lazy" />
+        <img src="/images/hd/image-32-cubicle-fitout-installation.jpg" alt="" className="h-full w-full object-cover opacity-30" loading="lazy" />
         <div className="absolute inset-0 bg-gradient-to-b from-[#06221A] via-[#06221A]/85 to-[#06221A]" />
       </div>
 

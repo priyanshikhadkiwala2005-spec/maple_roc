@@ -55,7 +55,7 @@ export default function ValueProposition() {
           <div className="lg:col-span-5 relative">
             <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden shadow-xl border-2 sm:border-4 border-white bg-stone-100 aspect-4/5">
               <img
-                src="/images/image-22-amns-india-facade.jpg"
+                src="/images/image-27-office-reception-fitout.jpg"
                 alt="MapleRoc turnkey office interior fitout"
                 className="w-full h-full object-cover"
               />

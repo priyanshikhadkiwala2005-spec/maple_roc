@@ -13,12 +13,12 @@ const slides = [
     tag: 'Bespoke Interiors',
   },
   {
-    src: '/images/hd/image-14-luxury-lounge-2.jpg',
+    src: '/images/hd/image-3-conference-hall.jpg',
     title: 'Executive Boardroom & Leadership Suite',
     tag: 'Corporate Headquarters',
   },
   {
-    src: '/images/hd/image-11-reception-nhsrcl.jpg',
+    src: '/images/hd/image-27-office-reception-fitout.jpg',
     title: 'High-Speed Rail Corporate Secretariat',
     tag: 'Institutional Fitout',
   },

@@ -1,4 +1,4 @@
-import { MapPin, Phone, Mail, Clock, MessageSquare, ArrowUpRight, Navigation, ShieldCheck } from 'lucide-react';
+import { MapPin, Phone, Mail, Clock, MessageSquare, ArrowUpRight, Navigation } from 'lucide-react';
 
 export default function ContactLiaisonDesks() {
   const mapSearchUrl =
@@ -112,30 +112,17 @@ export default function ContactLiaisonDesks() {
 
       {/* 3. Essential Operating Details & Email */}
       <div className="rounded-2xl sm:rounded-3xl border border-stone-200/90 bg-white p-5 sm:p-6 shadow-xs">
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pb-4 mb-4 border-b border-stone-100">
+        <div className="pb-4 mb-4 border-b border-stone-100">
           <div>
             <div className="flex items-center gap-1.5 text-[10px] font-bold uppercase tracking-wider text-emerald-800 mb-1">
               <Mail className="h-3 w-3 text-emerald-700" />
               General Inquiries
             </div>
             <a
-              href="mailto:contact@mapleroc.com"
+              href="mailto:salesat@mapleroc.in"
               className="text-xs font-semibold text-[#0D3B2E] hover:text-emerald-700 break-all transition-colors"
             >
-              contact@mapleroc.com
-            </a>
-          </div>
-
-          <div>
-            <div className="flex items-center gap-1.5 text-[10px] font-bold uppercase tracking-wider text-emerald-800 mb-1">
-              <ShieldCheck className="h-3 w-3 text-emerald-700" />
-              Tenders & RFPs
-            </div>
-            <a
-              href="mailto:procurement@mapleroc.com"
-              className="text-xs font-semibold text-[#0D3B2E] hover:text-emerald-700 break-all transition-colors"
-            >
-              procurement@mapleroc.com
+              salesat@mapleroc.in
             </a>
           </div>
         </div>
@@ -143,7 +130,7 @@ export default function ContactLiaisonDesks() {
         <div className="flex items-center justify-between text-xs text-stone-600">
           <div className="flex items-center gap-1.5">
             <Clock className="h-3.5 w-3.5 text-emerald-700" />
-            <span>Mon – Sat: <strong>09:00 AM – 07:00 PM</strong></span>
+            <span>Mon – Sat: <strong>10:00 AM – 06:00 PM</strong></span>
           </div>
           <span className="text-[11px] text-stone-400 font-mono">IST (UTC+05:30)</span>
         </div>

@@ -3,18 +3,6 @@ import CountUp from '../../common/CountUp';
 
 const brandPartners = [
   {
-    id: 'sos',
-    name: 'SOS',
-    subtitle: 'Spacewood Office Solutions',
-    origin: 'Spacewood Office Solutions',
-    tag: 'MODULAR WORKSPACE',
-    specialty: 'Modern Modular Office Furniture & Workstations',
-    desc: 'A one-stop solutions provider for office, education and government sectors — furniture, seating, collaborative and storage solutions, plus technology, wellness and acoustic products.',
-    src: '/images/hd/image-12-open-workstations.jpg',
-    pills: ['Office & Education', 'Collaborative Hubs', 'Storage Systems'],
-    linkText: 'Explore SOS Systems',
-  },
-  {
     id: 'haworth',
     name: 'HAWORTH',
     subtitle: 'Workplace furniture',
@@ -22,9 +10,23 @@ const brandPartners = [
     tag: 'INTERNATIONAL LEADER',
     specialty: 'Workplace Furniture, Social Spaces & Healthcare Environments',
     desc: 'A world leader in developing and manufacturing working worlds that can be integrated into any organisational structure.',
-    src: '/images/hd/showroom-ergonomic-seating.jpg',
+    src: '/images/comapny/Haworth1.png',
     pills: ['Office Floorplates', 'Social Spaces', 'Hospitality & Healthcare'],
     linkText: 'Explore Haworth Systems',
+    website: 'https://www.haworth.com',
+  },
+  {
+    id: 'sos',
+    name: 'SOS',
+    subtitle: 'Spacewood Office Solutions',
+    origin: 'Spacewood Office Solutions',
+    tag: 'MODULAR WORKSPACE',
+    specialty: 'Modern Modular Office Furniture & Workstations',
+    desc: 'A one-stop solutions provider for office, education and government sectors — furniture, seating, collaborative and storage solutions, plus technology, wellness and acoustic products.',
+    src: '/images/comapny/sos1.png',
+    pills: ['Office & Education', 'Collaborative Hubs', 'Storage Systems'],
+    linkText: 'Explore SOS Systems',
+    website: 'https://www.sosoffice.in/',
   },
   {
     id: 'geeken',
@@ -34,16 +36,17 @@ const brandPartners = [
     tag: 'SEATING COLLECTION',
     specialty: 'Seating, Modular Office & Institutional Furniture',
     desc: 'Trusted for 35+ years — modular office & home furniture, seating for stadiums, auditoriums and schools, and hospital & lab furniture.',
-    src: '/images/hd/showroom-collaboration-zone.jpg',
+    src: '/images/comapny/geeken2.png',
     pills: ['Institutional Seating', 'Hospital & Lab Furniture', 'Modular Solutions'],
     linkText: 'Explore Geeken Systems',
+    website: 'https://geeken.in/',
   },
 ];
 
 const metrics = [
-  { value: '3', label: 'Associate Brands', sub: 'Haworth, Geeken & Spacewood (SOS)' },
-  { value: '35+', label: 'Years of Geeken Excellence', sub: 'Chairs to full modular furniture ranges' },
-  { value: '7', label: 'ISO Standards', sub: 'ISO 9001, 14001, 45001, 50001, 13485, 22301, 27001' },
+  { value: '78+', label: 'Years of Haworth Excellence', sub: 'Global workplace furniture & social spaces' },
+  { value: '39+', label: 'Years of SOS Excellence', sub: 'Spacewood Office Solutions modular systems' },
+  { value: '39+', label: 'Years of Geeken Excellence', sub: 'Chairs to full modular furniture ranges' },
   { value: '25+', label: 'Years of MapleRoc Experience', sub: 'Furniture solutions since 2000' },
 ];
 
@@ -106,7 +109,7 @@ export default function PartnerHero() {
                   src={brand.src}
                   alt={brand.name}
                   loading="lazy"
-                  className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
+                  className="h-full w-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-105"
                 />
                 <span className="absolute right-3.5 top-3.5 rounded-full border border-white/20 bg-black/60 px-3 py-1 text-[10px] font-bold uppercase tracking-wider text-emerald-200 backdrop-blur-md">
                   {brand.origin.split('·')[0].trim()}
@@ -150,13 +153,17 @@ export default function PartnerHero() {
                 {/* Action Footer */}
                 <div className="mt-5 flex items-center justify-between border-t border-stone-100 pt-3 text-xs font-semibold text-emerald-800">
                   <a
-                    href={`#${brand.id}`}
-                    className="flex items-center gap-1 hover:text-emerald-600 transition-colors"
+                    href={brand.website}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex w-full items-center justify-between gap-1 hover:text-emerald-600 transition-colors"
                   >
-                    <span>{brand.linkText}</span>
-                    <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" />
+                    <span className="flex items-center gap-1">
+                      <span>{brand.linkText}</span>
+                      <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" />
+                    </span>
+                    <ArrowUpRight className="h-4 w-4 text-emerald-700 opacity-60 group-hover:opacity-100 transition-opacity" />
                   </a>
-                  <ArrowUpRight className="h-4 w-4 text-emerald-700 opacity-60 group-hover:opacity-100 transition-opacity" />
                 </div>
               </div>
             </div>

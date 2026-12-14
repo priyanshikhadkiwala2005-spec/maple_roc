@@ -30,7 +30,7 @@ export default function AccountabilityAbout() {
             className="lg:col-span-5 group relative isolate flex flex-col justify-between overflow-hidden rounded-3xl bg-gradient-to-br from-[#06221A] via-[#0D3B2E] to-[#0A2E24] p-5 sm:p-8 lg:p-9 text-white shadow-xl border border-emerald-500/25"
           >
             <img
-              src="/images/hd/image-11-reception-nhsrcl.jpg"
+              src="/images/hd/image-27-office-reception-fitout.jpg"
               alt="MapleRoc Delivered Architectural Reception Fitout"
               loading="lazy"
               className="absolute inset-0 -z-10 h-full w-full object-cover opacity-25 transition-transform duration-1000 group-hover:scale-105"
@@ -85,8 +85,8 @@ export default function AccountabilityAbout() {
                 <div className="text-[10px] uppercase tracking-wider text-emerald-200/80 mt-0.5">Founded</div>
               </div>
               <div className="border-x border-white/15">
-                <div className="font-serif text-xl sm:text-2xl font-bold text-gold">3</div>
-                <div className="text-[10px] uppercase tracking-wider text-emerald-200/80 mt-0.5">Brands</div>
+                <div className="font-serif text-xl sm:text-2xl font-bold text-gold">300+</div>
+                <div className="text-[10px] uppercase tracking-wider text-emerald-200/80 mt-0.5">Locations</div>
               </div>
               <div>
                 <div className="font-serif text-xl sm:text-2xl font-bold text-gold">4</div>

@@ -37,7 +37,7 @@ export default function AboutCtaBanner() {
 
             <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-2">
               <a
-                href="mailto:contact@mapleroc.com"
+                href="mailto:salesat@mapleroc.in"
                 className="group inline-flex items-center justify-center gap-2 rounded-full bg-gold px-7 py-3.5 text-sm font-semibold text-[#06221A] shadow-[0_10px_40px_-10px_rgba(52,211,153,0.7)] transition-all hover:bg-[#6ee7b7] hover:-translate-y-0.5"
               >
                 <span>Schedule Consultation</span>

@@ -12,7 +12,7 @@ const projectSlides = [
     category: 'Institutional Turnkey',
     location: 'Pan-India Delivery',
     scale: 'Landmark Turnkey Fitout',
-    src: '/images/hd/image-11-reception-nhsrcl.jpg',
+    src: '/images/hd/image-27-office-reception-fitout.jpg',
     tagline: 'High-speed rail corporate secretariat featuring double-height acoustic reception and executive board suites.',
   },
   {
@@ -32,7 +32,7 @@ const projectSlides = [
     category: 'Institutional Architecture',
     location: 'Pan-India Delivery',
     scale: 'Civil & Interiors Turnkey',
-    src: '/images/hd/image-23-radial-campus-stupa.jpg',
+    src: '/images/hd/image-31-large-auditorium-balcony.jpg',
     tagline: 'Monumental architectural buildout blending structural civil engineering, stone masonry, and landscaped plazas.',
   },
   {
@@ -42,7 +42,7 @@ const projectSlides = [
     category: 'Executive Hospitality',
     location: 'Pan-India Delivery',
     scale: 'Custom Furniture & Interiors',
-    src: '/images/hd/image-14-luxury-lounge-2.jpg',
+    src: '/images/hd/image-4-living-lounge.jpg',
     tagline: 'Custom furniture manufacturing, acoustic timber baffle ceiling, and ergonomic modular seating.',
   },
 ];

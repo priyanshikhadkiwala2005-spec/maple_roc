@@ -12,7 +12,7 @@ const spotlightClients = [
     scope:
       'Highways, rail, nuclear and power, aviation, taxation, enforcement, broadcasting and oil & gas bodies — served with single-point accountability from first site survey to final handover.',
     scale: 'Government institutions across India',
-    src: '/images/hd/image-11-reception-nhsrcl.jpg',
+    src: '/images/hd/image-27-office-reception-fitout.jpg',
     deliverables: [
       'NHAI, IRB, NPCIL, GIPCL, NHSRCL (Bullet Train)',
       'Airport Authority of India, Air India Ltd., Powergrid Corp.',
@@ -30,7 +30,7 @@ const spotlightClients = [
     scope:
       'Industrial, energy, engineering, manufacturing, retail and travel enterprises — served with integrated furniture, interiors and turnkey execution.',
     scale: 'Corporate & industrial enterprises',
-    src: '/images/hd/image-12-open-workstations.jpg',
+    src: '/images/hd/image-30-blue-modular-workstations.jpg',
     deliverables: [
       'Reliance Industries Ltd., Cairn India Ltd., Adani Enterprises',
       'Larsen & Toubro Ltd., ThyssenKrupp Ind. Ltd., G.D.Waldner India Ltd.',
@@ -48,7 +48,7 @@ const spotlightClients = [
     scope:
       'Public sector, private and cooperative banks and finance companies — served with integrated interiors, furniture and turnkey execution.',
     scale: 'Banks & financial institutions',
-    src: '/images/hd/image-14-luxury-lounge-2.jpg',
+    src: '/images/hd/image-4-living-lounge.jpg',
     deliverables: [
       'SBI, HDFC Bank, Bank of Baroda',
       'Canara Bank, Union Bank, Federal Bank',
@@ -87,21 +87,21 @@ const categories = [
 
 const imagePool = {
   gov: [
-    '/images/hd/image-11-reception-nhsrcl.jpg',
+    '/images/hd/image-27-office-reception-fitout.jpg',
     '/images/hd/image-31-large-auditorium-balcony.jpg',
     '/images/hd/image-3-conference-hall.jpg',
     '/images/hd/image-10-office-cabin.jpg',
   ],
   corp: [
-    '/images/hd/image-12-open-workstations.jpg',
+    '/images/hd/image-30-blue-modular-workstations.jpg',
     '/images/hd/image-3-conference-hall.jpg',
     '/images/hd/image-27-office-reception-fitout.jpg',
     '/images/hd/image-30-blue-modular-workstations.jpg',
   ],
   bank: [
-    '/images/hd/image-14-luxury-lounge-2.jpg',
+    '/images/hd/image-4-living-lounge.jpg',
     '/images/hd/image-1-meeting-room.jpg',
-    '/images/hd/image-13-luxury-lounge-1.jpg',
+    '/images/hd/image-10-office-cabin.jpg',
   ],
   edu: [
     '/images/hd/image-31-large-auditorium-balcony.jpg',

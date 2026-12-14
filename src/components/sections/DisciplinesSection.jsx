@@ -7,7 +7,7 @@ export default function DisciplinesSection() {
     <section id="disciplines" className="relative isolate overflow-hidden py-16 sm:py-20 md:py-28 bg-[#06221A] text-white">
       {/* Background photo + overlays */}
       <div aria-hidden="true" className="absolute inset-0 -z-10">
-        <img src="/images/hd/image-9-workshop-factory.jpg" alt="" className="h-full w-full object-cover opacity-30 animate-kenburns" loading="lazy" />
+        <img src="/images/hd/image-32-cubicle-fitout-installation.jpg" alt="" className="h-full w-full object-cover opacity-30 animate-kenburns" loading="lazy" />
         <div className="absolute inset-0 bg-gradient-to-b from-[#06221A] via-[#06221A]/85 to-[#06221A]" />
         <div className="absolute inset-0 bg-grid-lines" />
         <div className="absolute -right-20 top-10 h-96 w-96 rounded-full bg-emerald-500/20 blur-3xl animate-glow" />

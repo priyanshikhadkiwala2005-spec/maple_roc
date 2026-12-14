@@ -2,7 +2,7 @@ import { useState } from 'react';
 import Reveal from '../../common/Reveal';
 
 const sectors = [
-  { num: '01', title: 'Corporate & Industrial', description: 'Modular office furniture, workstations, collaborative spaces, seating and storage for corporate, SME and industrial customers.', image: 'image-12-open-workstations' },
+  { num: '01', title: 'Corporate & Industrial', description: 'Modular office furniture, workstations, collaborative spaces, seating and storage for corporate, SME and industrial customers.', image: 'image-30-blue-modular-workstations' },
   { num: '02', title: 'Executive & Boardrooms', description: 'Executive desking, boardroom furniture and seating — ready made or customized as per your choice and budget.', image: 'image-3-conference-hall' },
   { num: '03', title: 'Healthcare & Labs', description: 'Hospital and laboratory furniture from our associate brands, backed by prompt post-sales service.', image: 'image-16-hospital-icu-ward' },
   { num: '04', title: 'Institutions & Education', description: 'Seating for stadiums, auditoriums and schools, along with furniture for education and government sectors.', image: 'image-31-large-auditorium-balcony' },

@@ -6,7 +6,7 @@ export default function SpatialDisciplinesSection() {
     {
       icon: Landmark,
       title: 'Government & Public Sector',
-      src: '/images/hd/image-11-reception-nhsrcl.jpg',
+      src: '/images/hd/image-27-office-reception-fitout.jpg',
       description:
         'Highways, rail, nuclear and power, aviation, taxation, enforcement, broadcasting and oil & gas bodies across India.',
       clients: ['NHAI', 'IRB', 'NPCIL', 'GIPCL', 'NHSRCL', 'ONGC', 'NTPC', 'IOCL'],
@@ -14,7 +14,7 @@ export default function SpatialDisciplinesSection() {
     {
       icon: Building2,
       title: 'Corporate & Industrial',
-      src: '/images/hd/image-12-open-workstations.jpg',
+      src: '/images/hd/image-30-blue-modular-workstations.jpg',
       description:
         'Energy, engineering, manufacturing, cement, solar, shipping, pharma, retail and travel enterprises.',
       clients: ['Reliance', 'Cairn India', 'L&T', 'Adani', 'Ultratech', 'Abbott', 'Make My Trip'],

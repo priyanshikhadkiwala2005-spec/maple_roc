@@ -30,7 +30,7 @@ export default function PartnerFinishesSection() {
           <Reveal direction="left" className="lg:col-span-5">
             <div className="group relative rounded-3xl overflow-hidden shadow-2xl border border-stone-200/90 bg-stone-100 aspect-[4/3] sm:aspect-[5/4]">
               <img
-                src="/images/hd/image-13-luxury-lounge-1.jpg"
+                src="/images/hd/image-4-living-lounge.jpg"
                 alt="MapleRoc architectural material finishes and craft library"
                 className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
                 loading="lazy"

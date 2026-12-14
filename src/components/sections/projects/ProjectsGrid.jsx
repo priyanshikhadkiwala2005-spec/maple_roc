@@ -14,7 +14,7 @@ export default function ProjectsGrid({ activeCategory }) {
       title: 'Integrated Enterprise Campus & Collaborative Tech Park',
       description:
         'Comprehensive turnkey execution covering master planning, high-density workspaces, acoustic circulation corridors, and executive management pavilions.',
-      image: '/images/image-6-aerial-architecture.jpg',
+      image: '/images/image-34-brick-arch-building-night.jpg',
       specs: ['85,000 Sq. Ft.', '120 Days Handover'],
     },
     {
@@ -38,7 +38,7 @@ export default function ProjectsGrid({ activeCategory }) {
       title: 'Private Leadership Courtyard & Executive Waiting Suite',
       description:
         'Architectural brickwork, handcrafted timber finishes, ambient illumination, and bespoke leather lounge seating.',
-      image: '/images/image-7-heritage-courtyard.jpg',
+      image: '/images/image-4-living-lounge.jpg',
       specs: ['6,200 Sq. Ft.', 'Bespoke Millwork'],
     },
     {
@@ -110,7 +110,7 @@ export default function ProjectsGrid({ activeCategory }) {
       title: 'Executive Boardroom & Leadership Strategy Suite',
       description:
         'Solid timber board table with motorized AV popups, acoustic wood veneer wall paneling, and ergonomic executive seating.',
-      image: '/images/image-14-luxury-lounge-2.jpg',
+      image: '/images/image-1-meeting-room.jpg',
       specs: ['3,600 Sq. Ft.', 'Integrated AV'],
     },
   ];

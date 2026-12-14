@@ -1,8 +1,8 @@
-import { DollarSign, ShieldCheck, Cpu, Box, Clock, HeartHandshake } from 'lucide-react';
+import { ShieldCheck, Cpu, Box, Clock, HeartHandshake } from 'lucide-react';
 import Reveal from '../../common/Reveal';
 
 const values = [
-  { icon: DollarSign, big: '3 Brands', title: 'Choice Across Premium Brands', description: 'Haworth, Geeken and Spacewood Office Solutions — we fulfil the majority of requirements for ready made as well as customized products, as per your choice and budget.' },
+  { big: '3 Brands', title: 'Choice Across Premium Brands', description: 'Haworth, Geeken and Spacewood Office Solutions — we fulfil the majority of requirements for ready made as well as customized products, as per your choice and budget.' },
   { icon: ShieldCheck, title: 'Global Certifications', description: 'The brands carry ISO 9001, ISO 14001, ISO 45001, ISO 50001, ISO 13485, ISO 22301, ISO 27001, BIS, Green Building, BIFMA, AIOTA, GREENGUARD and GREENPRO certifications.' },
   { icon: Cpu, title: 'Integrated Interiors & Turnkey', description: 'Furniture is coordinated with civil, electrical, LAN cabling, fire safety, false ceiling and AV works — all under one contract.' },
   { icon: Box, title: 'Furniture for Every Sector', description: 'Office, home, hospital, laboratory and institutional furniture, plus appliances, audio-video, security and storage systems.' },
@@ -30,11 +30,23 @@ export default function PartnerValueSection() {
         </Reveal>
 
         <div className="grid grid-cols-1 gap-4 md:grid-cols-6">
-          <Reveal direction="zoom" className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-gold to-[#059669] p-8 text-[#06221A] md:col-span-3 md:row-span-2 sm:p-10">
-            <lead.icon className="h-12 w-12" />
-            <div className="mt-24 font-serif text-6xl font-semibold sm:text-7xl">{lead.big}</div>
-            <h3 className="mt-2 font-serif text-2xl font-semibold">{lead.title}</h3>
-            <p className="mt-3 max-w-md text-sm leading-relaxed text-[#06221A]/80">{lead.description}</p>
+          <Reveal direction="zoom" className="relative flex flex-col justify-between gap-6 overflow-hidden rounded-3xl bg-gradient-to-br from-gold to-[#059669] p-8 text-[#06221A] md:col-span-3 md:row-span-2 sm:p-10">
+            <div className="inline-flex w-fit items-center gap-2 rounded-full border border-[#06221A]/20 bg-[#06221A]/10 px-3.5 py-1 text-[11px] font-bold uppercase tracking-wider text-[#06221A]">
+              <span className="h-1.5 w-1.5 rounded-full bg-[#06221A]" />
+              Authorized Brand Alliances
+            </div>
+            <div>
+              <div className="font-serif text-6xl font-semibold sm:text-7xl">{lead.big}</div>
+              <h3 className="mt-2 font-serif text-2xl font-semibold">{lead.title}</h3>
+              <p className="mt-3 max-w-md text-sm leading-relaxed text-[#06221A]/85">{lead.description}</p>
+            </div>
+            <div className="flex flex-wrap gap-2 pt-4 border-t border-[#06221A]/15">
+              {['HAWORTH', 'SOS (Spacewood)', 'GEEKEN'].map((brand) => (
+                <span key={brand} className="rounded-full bg-[#06221A]/10 px-3 py-1 text-xs font-semibold text-[#06221A]">
+                  {brand}
+                </span>
+              ))}
+            </div>
           </Reveal>
           {rest.map((v, i) => (
             <Reveal key={v.title} delay={(i + 1) * 90} className={`group rounded-3xl border border-white/15 bg-white/[0.06] p-6 backdrop-blur-md transition-all duration-300 hover:-translate-y-1.5 hover:border-gold/60 hover:bg-white/[0.12] ${i < 2 ? 'md:col-span-3' : 'md:col-span-2'}`}>

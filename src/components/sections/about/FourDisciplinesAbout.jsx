@@ -29,7 +29,7 @@ const items = [
     tag: 'Turnkey',
     title: 'Turnkey Solutions',
     desc: 'End-to-end project execution under one roof — from the first site survey to the final handover.',
-    image: '/images/hd/image-11-reception-nhsrcl.jpg',
+    image: '/images/hd/image-2-pantry-breakout.jpg',
   },
 ];
 

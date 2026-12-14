@@ -6,7 +6,7 @@ export default function FounderQuoteSection() {
     <section className="relative isolate overflow-hidden bg-gradient-to-br from-[#041B14] via-[#06221A] to-[#0A2E24] py-20 text-white sm:py-28 border-t border-emerald-950/80">
       <div aria-hidden="true" className="absolute inset-0 -z-10">
         <img
-          src="/images/hd/image-14-luxury-lounge-2.jpg"
+          src="/images/hd/image-4-living-lounge.jpg"
           alt=""
           className="h-full w-full object-cover opacity-15"
           loading="lazy"
@@ -68,7 +68,7 @@ export default function FounderQuoteSection() {
 
           {/* Narrative Paragraph */}
           <p className="mt-6 max-w-2xl text-sm leading-relaxed text-emerald-100/80 sm:text-base border-t border-emerald-900/60 pt-6">
-            At MapleRoc, our commitment is rooted in a simple yet powerful principle: delivering the best possible solutions backed by exceptional service. Founded in 2000 as Shaleen Decor in Surat, we approach every project with a deep sense of responsibility and dedication — your success is our success.
+            We founded MapleRoc in 2026, incorporating the experience of our sister concern Shaleen Decor, situated in Surat. Back in those years, commercial interiors were fragmented between multiple suppliers, local contractors, and disconnected consultants. Our vision was clear: one single access point where design intent, precision joinery, and turnkey contracting meet with total accountability, without compromising on quality.
           </p>
 
           {/* Key Credentials Strip */}
@@ -76,11 +76,6 @@ export default function FounderQuoteSection() {
             <div className="flex items-center gap-2">
               <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
               <span>25+ Years Industry Leadership</span>
-            </div>
-            <span className="hidden sm:inline text-emerald-700">•</span>
-            <div className="flex items-center gap-2">
-              <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
-              <span>In-House Design & Coordination Team</span>
             </div>
           </div>
 

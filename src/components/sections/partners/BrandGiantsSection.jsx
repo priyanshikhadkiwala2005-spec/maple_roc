@@ -4,31 +4,6 @@ import Reveal from '../../common/Reveal';
 export default function BrandGiantsSection() {
   const brands = [
     {
-      id: 'sos',
-      name: 'SOS',
-      tag: 'Spacewood Office Solutions',
-      origin: 'Office, Education & Government Sector Solutions · India',
-      description:
-        'Spacewood Office Solutions has emerged over the last decade as a one-stop solutions provider in the business of office, education and government sector, with a comprehensive range of products for new age requirements.',
-      features: [
-        {
-          title: 'Furniture, Seating & Storage',
-          text: 'Furniture, seating, collaborative and storage solutions for offices, educational institutions and government workplaces.',
-        },
-        {
-          title: 'Technology, Wellness & Acoustic',
-          text: 'Technology, wellness and acoustic products that complement the furniture range for new age requirements.',
-        },
-      ],
-      advantage:
-        'Brand furniture sourced, specified and installed under single-point accountability, coordinated with your interiors and turnkey works.',
-      linkText: 'Explore SOS Workstations & Modular Systems',
-      image: '/images/hd/image-12-open-workstations.jpg',
-      imageAlt: 'SOS Spacewood Modern Modular Office Workstations',
-      pills: ['Office & Education', 'Collaborative Hubs', 'Storage Solutions'],
-      reversed: false,
-    },
-    {
       id: 'haworth',
       name: 'HAWORTH',
       tag: 'Premium Workplace Furniture',
@@ -48,9 +23,36 @@ export default function BrandGiantsSection() {
       advantage:
         'Genuine brand furniture sourced, specified and installed under single-point accountability, alongside your interiors and turnkey works.',
       linkText: 'Explore Haworth Ergonomic Seating & Systems',
-      image: '/images/hd/showroom-ergonomic-seating.jpg',
+      website: 'https://www.haworth.com',
+      image: '/images/comapny/haworth.png',
       imageAlt: 'Haworth Premium Ergonomic Workplace Seating',
       pills: ['Workplace Furniture', 'Social Spaces', 'Healthcare Environments'],
+      reversed: false,
+    },
+    {
+      id: 'sos',
+      name: 'SOS',
+      tag: 'Spacewood Office Solutions',
+      origin: 'Office, Education & Government Sector Solutions · India',
+      description:
+        'Spacewood Office Solutions has emerged over the last decade as a one-stop solutions provider in the business of office, education and government sector, with a comprehensive range of products for new age requirements.',
+      features: [
+        {
+          title: 'Furniture, Seating & Storage',
+          text: 'Furniture, seating, collaborative and storage solutions for offices, educational institutions and government workplaces.',
+        },
+        {
+          title: 'Technology, Wellness & Acoustic',
+          text: 'Technology, wellness and acoustic products that complement the furniture range for new age requirements.',
+        },
+      ],
+      advantage:
+        'Brand furniture sourced, specified and installed under single-point accountability, coordinated with your interiors and turnkey works.',
+      linkText: 'Explore SOS Workstations & Modular Systems',
+      website: 'https://www.sosoffice.in/',
+      image: '/images/comapny/sos.png',
+      imageAlt: 'SOS Spacewood Modern Modular Office Workstations',
+      pills: ['Office & Education', 'Collaborative Hubs', 'Storage Solutions'],
       reversed: true,
     },
     {
@@ -73,7 +75,8 @@ export default function BrandGiantsSection() {
       advantage:
         'Ready made as well as customized ranges as per your choice and budget, delivered with single-point accountability.',
       linkText: 'Explore Geeken Seating Collection & Spec Sheets',
-      image: '/images/hd/showroom-collaboration-zone.jpg',
+      website: 'https://geeken.in/',
+      image: '/images/comapny/Geeken.png',
       imageAlt: 'Geeken Seating Collection and Modular Solutions',
       pills: ['Institutional Seating', 'Hospital & Lab Furniture', 'Modular Furniture'],
       reversed: false,
@@ -204,7 +207,9 @@ export default function BrandGiantsSection() {
                   {/* Action Link */}
                   <div className="pt-3 border-t border-stone-100 flex items-center justify-between">
                     <a
-                      href="#contact"
+                      href={brand.website}
+                      target="_blank"
+                      rel="noopener noreferrer"
                       className="group inline-flex items-center gap-2 text-xs sm:text-sm font-semibold text-[#0D3B2E] hover:text-emerald-700 transition-colors"
                     >
                       <span>{brand.linkText}</span>

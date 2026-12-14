@@ -37,7 +37,7 @@ export default function ShowroomSection({ onNavigate }) {
             <SectionBadge text="Experience Center" />
             <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-white text-[11px] font-medium text-stone-600 border border-stone-200/80 shadow-2xs">
               <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>
-              <span>Mon – Sat: 09:00 AM – 07:00 PM</span>
+              <span>Mon – Sat: 10:00 AM – 06:00 PM</span>
               <span className="text-stone-300">|</span>
               <span className="text-[#2F6146] font-semibold">Bharuch GIDC Studio</span>
             </div>
@@ -150,7 +150,7 @@ export default function ShowroomSection({ onNavigate }) {
 
               <div className="pt-4 border-t border-stone-100 flex items-center justify-between gap-3">
                 <div className="text-[11px] sm:text-xs text-stone-500">
-                  <span className="font-semibold text-stone-800 block">Mon – Sat: 09:00 AM – 07:00 PM</span>
+                  <span className="font-semibold text-stone-800 block">Mon – Sat: 10:00 AM – 06:00 PM</span>
                   <span>Hands-on trials for architects & corporate teams</span>
                 </div>
                 <a

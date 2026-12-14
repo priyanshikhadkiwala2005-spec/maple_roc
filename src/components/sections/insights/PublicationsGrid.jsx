@@ -28,7 +28,7 @@ const publications = [
     category: 'REGULATORY CODES',
     readTime: '9 min read',
     tag: 'Contracting Protocols',
-    src: '/images/hd/image-11-reception-nhsrcl.jpg',
+    src: '/images/hd/image-27-office-reception-fitout.jpg',
     title: 'Navigating CPWD & NBC Fire Codes: Material Integrity and Certification Protocols for Institutional Facilities',
     description:
       'A comprehensive checklist for statutory fire clearance, flame-retardant joinery specs, smoke damper positioning, and independent laboratory material test certification.',
