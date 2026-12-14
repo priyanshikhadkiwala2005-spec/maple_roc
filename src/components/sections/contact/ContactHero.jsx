@@ -50,11 +50,11 @@ export default function ContactHero() {
           </a>
 
           <a
-            href="mailto:salesat@mapleroc.in"
+            href="mailto:sales@mapleroc.in"
             className="inline-flex items-center gap-2 rounded-full border border-stone-200 bg-white px-5 py-2.5 text-xs sm:text-sm font-semibold text-stone-700 transition-all duration-300 hover:-translate-y-0.5 hover:border-emerald-600 hover:text-emerald-800"
           >
             <Mail className="h-3.5 w-3.5 text-stone-500" />
-            <span>salesat@mapleroc.in</span>
+            <span>sales@mapleroc.in</span>
           </a>
         </div>
       </div>

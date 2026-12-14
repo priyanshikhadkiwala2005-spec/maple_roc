@@ -119,10 +119,10 @@ export default function ContactLiaisonDesks() {
               General Inquiries
             </div>
             <a
-              href="mailto:salesat@mapleroc.in"
+              href="mailto:sales@mapleroc.in"
               className="text-xs font-semibold text-[#0D3B2E] hover:text-emerald-700 break-all transition-colors"
             >
-              salesat@mapleroc.in
+              sales@mapleroc.in
             </a>
           </div>
         </div>
