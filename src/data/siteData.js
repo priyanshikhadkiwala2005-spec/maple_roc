@@ -327,9 +327,14 @@ export const clientSectors = [
   {
     title: 'Banking & Financial',
     clients: [
-      'SBI, HDFC Bank, Bank of Baroda',
-      'Canara Bank, Union Bank, Federal Bank',
-      'South Indian Bank, Vijaya Bank',
+      'SBI',
+      'HDFC Bank',
+      'Bank of Baroda',
+      'Canara Bank',
+      'Union Bank',
+      'Federal Bank',
+      'South Indian Bank',
+      'Vijaya Bank',
       'Mannapuram Finance',
       'Muthoot Fincorp Ltd.',
     ],

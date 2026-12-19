@@ -68,7 +68,7 @@ export default function Footer({ onNavigate }) {
             </div>
 
             <p className="text-xs sm:text-sm text-stone-400 leading-relaxed max-w-sm">
-              One partner. Every solution. From concept to completion — fully integrated furniture, interiors, architecture and turnkey solutions since 2000 (formerly Shaleen Decor).
+              One partner. Every solution. From concept to completion — fully integrated furniture, interiors, architecture and turnkey solutions since 2000 (Established as Shaleen Decor).
             </p>
 
             <div className="text-xs text-emerald-400/80 font-medium">

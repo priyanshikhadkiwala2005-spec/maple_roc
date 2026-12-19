@@ -18,7 +18,7 @@ export default function ValueProposition() {
             </h2>
 
             <p className="text-sm sm:text-base text-stone-600 leading-relaxed max-w-2xl">
-              Founded in 2000 as Shaleen Decor and now operating under the MapleRoc brand, we have grown from a furniture retailer into a fully integrated design and execution company. With strong brand partnerships and an in-house design and coordination team, we offer single-point accountability for every project we undertake.
+              Founded in 2000 as Shaleen Decor and now scaling up under the MapleRoc brand, we have grown from a furniture retailer into a fully integrated design and execution company. With strong brand partnerships and an in-house design and coordination team, we offer single-point accountability for every project we undertake.
             </p>
 
             {/* 2x2 Grid of Feature Cards (1 col on mobile, 2 col on sm) */}

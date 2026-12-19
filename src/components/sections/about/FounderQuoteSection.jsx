@@ -68,7 +68,7 @@ export default function FounderQuoteSection() {
 
           {/* Narrative Paragraph */}
           <p className="mt-6 max-w-2xl text-sm leading-relaxed text-emerald-100/80 sm:text-base border-t border-emerald-900/60 pt-6">
-            We founded MapleRoc in 2026, incorporating the experience of our sister concern Shaleen Decor, situated in Surat. Back in those years, commercial interiors were fragmented between multiple suppliers, local contractors, and disconnected consultants. Our vision was clear: one single access point where design intent, precision joinery, and turnkey contracting meet with total accountability, without compromising on quality.
+            We founded MapleRoc in 2026, incorporating the experience of 25+ years withour sister concern Shaleen Decor, situated in Surat. Back in those years, commercial interiors were fragmented between multiple suppliers, local contractors, and disconnected consultants. Our vision was clear: one single access point where design intent, precision joinery, and turnkey contracting meet with total accountability, without compromising on quality.
           </p>
 
           {/* Key Credentials Strip */}
