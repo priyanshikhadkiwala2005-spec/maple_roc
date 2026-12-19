@@ -15,7 +15,7 @@ const heroProjects = [
     tag: 'Government Secretariat',
     title: 'High-Speed Rail Corporate Secretariat',
     specs: 'Turnkey interior architecture, Italian marble monolith reception & timber slat acoustic ceiling',
-    image: '/images/hd/image-27-office-reception-fitout.jpg',
+    image: '/images/hd/nhsrcl-logo-wall.jpg',
     metric: 'Turnkey Execution',
   },
   {

@@ -22,7 +22,7 @@ const projectSlides = [
     category: 'Corporate Headquarters',
     location: 'Pan-India Delivery',
     scale: 'Civil, Electrical & AV Turnkey',
-    src: '/images/hd/image-3-conference-hall.jpg',
+    src: '/images/hd/nhsrcl-boardroom-1.jpg',
     tagline: 'Precision motorized AV conference tables, acoustic walnut paneling, and calibrated multi-zone lighting.',
   },
   {

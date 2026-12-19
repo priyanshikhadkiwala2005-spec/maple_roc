@@ -143,7 +143,7 @@ export const portfolioItems = [
     category: 'Workplaces',
     tags: ['COLLABORATION', 'AGILE'],
     specs: 'Agile breakout alcoves & flexible collaborative community spaces',
-    image: '/images/image-4-living-lounge.jpg',
+    image: '/images/lounge-collaboration-zone.jpg',
     tall: true,
   },
   {
