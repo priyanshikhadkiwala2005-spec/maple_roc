@@ -12,12 +12,15 @@ export default function ProjectsPage() {
   return (
     <div className="w-full">
       <ProjectsHero />
-      <ProjectFilterTabs
-        activeCategory={activeCategory}
-        onSelectCategory={setActiveCategory}
-      />
       <FeaturedProjectCard />
-      <ProjectsGrid activeCategory={activeCategory} />
+      {/* wrapper keeps the sticky tabs limited to the portfolio grid */}
+      <div>
+        <ProjectFilterTabs
+          activeCategory={activeCategory}
+          onSelectCategory={setActiveCategory}
+        />
+        <ProjectsGrid activeCategory={activeCategory} />
+      </div>
       <ProjectsDeliveryAssurance />
       <ProjectsCtaBanner />
     </div>

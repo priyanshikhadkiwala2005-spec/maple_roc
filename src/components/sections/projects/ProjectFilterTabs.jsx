@@ -1,11 +1,16 @@
+import { projects } from '../../../data/projects';
+
 const categories = [
-  { id: 'all', label: 'All Projects', count: 24 },
-  { id: 'corporate', label: 'Corporate & Tech', count: 10 },
-  { id: 'executive', label: 'Executive Suites', count: 4 },
-  { id: 'institutional', label: 'Institutional & Campus', count: 5 },
-  { id: 'healthcare', label: 'Healthcare', count: 3 },
-  { id: 'joinery', label: 'Bespoke Joinery', count: 6 },
+  { id: 'all', label: 'All Projects' },
+  { id: 'corporate', label: 'Corporate & Tech' },
+  { id: 'executive', label: 'Executive Suites' },
+  { id: 'institutional', label: 'Institutional & Campus' },
+  { id: 'healthcare', label: 'Healthcare' },
+  { id: 'joinery', label: 'Bespoke Joinery' },
 ];
+
+const countFor = (id) =>
+  id === 'all' ? projects.length : projects.filter((p) => p.categoryGroup.includes(id)).length;
 
 export default function ProjectFilterTabs({ activeCategory, onSelectCategory }) {
   return (
@@ -26,7 +31,7 @@ export default function ProjectFilterTabs({ activeCategory, onSelectCategory }) 
                 }`}
               >
                 {c.label}
-                <span className={`rounded-full px-1.5 py-0.5 text-[10px] ${active ? 'bg-gold text-[#06221A]' : 'bg-stone-100 text-stone-500'}`}>{c.count}</span>
+                <span className={`rounded-full px-1.5 py-0.5 text-[10px] ${active ? 'bg-gold text-[#06221A]' : 'bg-stone-100 text-stone-500'}`}>{countFor(c.id)}</span>
               </button>
             );
           })}
